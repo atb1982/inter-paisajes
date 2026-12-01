@@ -47,7 +47,7 @@ photos:'Las fotografías',photos_i:'Fotografías de origen de los paneles, Andes
 const ICONS=[
 '<svg viewBox="0 0 48 48"><path d="M6 15h9l3-5h12l3 5h9v22H6z"/><circle cx="24" cy="25" r="7"/></svg>',
 '<svg viewBox="0 0 48 48"><rect x="7" y="7" width="14" height="14"/><rect x="27" y="7" width="14" height="14"/><rect x="7" y="27" width="14" height="14"/><rect x="27" y="27" width="14" height="14"/></svg>',
-'<svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="14" stroke-dasharray="2 3"/><rect x="19" y="4" width="10" height="10" fill="#e9e9e7"/><rect x="34" y="19" width="10" height="10" fill="#e9e9e7"/><rect x="19" y="34" width="10" height="10" fill="#e9e9e7"/><rect x="4" y="19" width="10" height="10" fill="#e9e9e7"/></svg>',
+'<svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="14" stroke-dasharray="2 3"/><rect x="19" y="4" width="10" height="10" fill="#f0f4f9"/><rect x="34" y="19" width="10" height="10" fill="#f0f4f9"/><rect x="19" y="34" width="10" height="10" fill="#f0f4f9"/><rect x="4" y="19" width="10" height="10" fill="#f0f4f9"/></svg>',
 '<svg viewBox="0 0 48 48"><path d="M40 24a16 16 0 1 1-5-11.6"/><path d="M36 5v8h-8"/><circle cx="24" cy="24" r="1.6"/><circle cx="17" cy="24" r="1.6"/><circle cx="31" cy="24" r="1.6"/></svg>',
 '<svg viewBox="0 0 48 48"><circle cx="9" cy="12" r="2.4"/><path d="M17 12h24"/><circle cx="9" cy="24" r="2.4"/><path d="M17 24h24"/><circle cx="9" cy="36" r="2.4"/><path d="M17 36h24"/></svg>',
 '<svg viewBox="0 0 48 48"><path d="M6 15h36a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-9l-4-5h-8l-4 5H6a2 2 0 0 1-2-2V17a2 2 0 0 1 2-2z"/><circle cx="15" cy="24" r="3"/><circle cx="33" cy="24" r="3"/></svg>',
