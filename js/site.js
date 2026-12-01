@@ -19,7 +19,7 @@ const T={
  foot:'Inter-paisajes | Inter-landscapes · NC State University',
  Andes:'Andes',Appalachia:'Apalaches',paisaje:'Paisaje',planta:'Planta',macro:'Macro',micro:'Micro',
  'línea':'Línea','patrón':'Patrón','forma':'Forma','punto':'Punto','textura':'Textura','plano':'Plano','análogo':'Análogo','complementario':'Complementario','monocromático':'Monocromático','policromo':'Policromo'}};
-let lang=(()=>{try{return localStorage.getItem('ip_lang')}catch(e){return null}})()||((navigator.language||'').startsWith('es')?'es':'en');
+let lang=(()=>{try{return localStorage.getItem('ip_lang')}catch(e){return null}})()||'en';
 const t=k=>(T[lang][k]||k);
 const BR={en:['Inter-landscapes','Inter-paisajes'],es:['Inter-paisajes','Inter-landscapes']};
 const brand=()=>BR[lang][0];
