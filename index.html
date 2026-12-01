@@ -4,22 +4,21 @@
 <meta name="description" content="A wraparound installation of the landscapes and native plants of the Andes and the Appalachians. Cyma Rubin Visualization Gallery, NC State University, December 1 to 3, 2026.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%230b0c0b%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%277%27 fill=%27none%27 stroke=%27%23ece9e1%27 stroke-width=%272.5%27/%3E%3C/svg%3E"><link rel="stylesheet" href="css/style.css"></head><body>
-<header class="top"><a class="mark" href="./">Inter-paisajes</a>
-<nav><a href="#exhibition" data-i="nav_exh"></a><a href="#panels" data-i="nav_panels"></a><span class="lang"><button data-l="en">EN</button><button data-l="es">ES</button></span></nav></header>
+<header class="top" id="hdr"></header>
 <section class="hero"><div class="rows" id="rows" aria-hidden="true"></div>
 <div class="title"><h1><b>Inter-paisajes</b><br>Inter-landscapes</h1>
 <p class="sub" data-i="sub"></p><p class="when" data-i="when"></p><a class="cta" href="#panels" data-i="enter"></a></div></section>
 <section class="paper" id="exhibition"><div class="wrap">
 <h2 data-i="h_exh"></h2>
-<div class="cols"><p class="lead" data-i="lead"></p><div><p data-i="p1"></p><p data-i="p2"></p></div></div>
+<div class="cols"><p class="lead" id="q"></p><div><p id="p0"></p><a class="more" href="exhibition.html" data-i="read_full"></a></div></div>
 <div class="facts"><div><span data-i="f_when"></span><b data-i="f_when_v" style="font-weight:400"></b></div><div><span data-i="f_where"></span><b data-i="f_where_v" style="font-weight:400"></b></div><div><span data-i="f_who"></span><b data-i="f_who_v" style="font-weight:400"></b></div></div>
 </div></section>
 <section class="dark" id="panels"><div class="wrap"><h2 data-i="h_pan"></h2><p class="intro" data-i="pan_intro"></p><div class="list" id="list"></div></div></section>
-<footer data-i="foot"></footer>
-<script src="js/site.js"></script>
+<footer id="ftr"></footer>
+<script src="js/text.js"></script><script src="js/site.js"></script>
 <script>
 let PANELS=[];
-window.render=function(){
+window.render=function(){document.getElementById('q').textContent=TEXT[lang].q;document.getElementById('p0').textContent=TEXT[lang].p[0];
  const L=document.getElementById('list');if(!PANELS.length)return;
  L.innerHTML=PANELS.map(p=>`<a class="card" href="panel.html?n=${p.n}"><div class="strip"><img loading="lazy" src="${p.strip}" alt="${name(p)}"></div><div class="meta"><span class="no">${pad(p.n)}</span><span class="nm">${name(p)}</span><span class="tags">${[...new Set(p.anchors.map(a=>a.region).filter(Boolean))].map(t).join(' · ')}</span></div></a>`).join('');
 };
