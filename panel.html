@@ -11,7 +11,7 @@
 let PANELS=[];const N=+(new URLSearchParams(location.search).get('n')||1);
 window.render=function(){
  if(!PANELS.length)return;const p=PANELS.find(x=>x.n===N)||PANELS[0];const pv=PANELS[(p.n-2+PANELS.length)%PANELS.length],nx=PANELS[p.n%PANELS.length];
- document.title=`${name(p)} | Inter-paisajes`;
+ document.title=`${name(p)} | ${brand()}`;
  const fr=a=>[a.region&&t(a.region),a.framing&&t(a.framing)].filter(Boolean).join(' · ');
  document.getElementById('m').innerHTML=`<a class="back" href="./#panels">← ${t('back')}</a>
  <div class="dtitle">${name(p)}</div><div class="dnum">${t('panel')} ${pad(p.n)} / ${PANELS.length}</div>

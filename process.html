@@ -11,7 +11,7 @@
 <script src="js/text.js"></script><script src="js/site.js"></script>
 <script>
 let PANELS=[];
-window.render=function(){const X=PROC[lang];document.title=X.h+' | Inter-paisajes';
+window.render=function(){const X=PROC[lang];document.title=X.h+' | '+brand();
  document.getElementById('intro').textContent=X.intro;
  document.getElementById('steps').innerHTML=X.steps.map((s,i)=>`<div class="step"><div class="ico">${ICONS[i]}</div><div><div class="num">${pad(i+1)}</div><h3>${s[0]}</h3><p>${s[1]}</p>${s[2]?`<a class="more" href="${s[2]}" target="_blank" rel="noopener">${s[3]} →</a>`:''}</div></div>`).join('');
  document.getElementById('ph').textContent=X.photos;document.getElementById('pi').textContent=X.photos_i;

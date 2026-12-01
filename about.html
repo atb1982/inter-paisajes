@@ -9,6 +9,6 @@
 <footer id="ftr"></footer>
 <script src="js/text.js"></script><script src="js/site.js"></script>
 <script>
-window.render=function(){document.title=t('nav_about')+' | Inter-paisajes';
+window.render=function(){document.title=t('nav_about')+' | '+brand();
  document.getElementById('c').innerHTML=BIOS[lang].map((b,i)=>`<div class="bio"><div class="portrait"><img src="assets/people/${['andres','sandra'][i]}.jpg" alt="${b.n}" onerror="this.parentNode.innerHTML='<span>'+this.alt.split(' ').map(w=>w[0]).slice(0,2).join('')+'</span>'"></div><div><h3>${b.n}</h3><div class="role">${b.r}</div></div><p>${b.t}</p></div>`).join('');};
 apply();</script></body></html>

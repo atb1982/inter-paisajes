@@ -6,7 +6,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%230b0c0b%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%277%27 fill=%27none%27 stroke=%27%23ece9e1%27 stroke-width=%272.5%27/%3E%3C/svg%3E"><link rel="stylesheet" href="css/style.css"></head><body>
 <header class="top" id="hdr"></header>
 <section class="hero"><div class="rows" id="rows" aria-hidden="true"></div>
-<div class="title"><h1><b>Inter-paisajes</b><br>Inter-landscapes</h1>
+<div class="title"><h1 id="h1"></h1>
 <p class="sub" data-i="sub"></p><p class="when" data-i="when"></p><a class="cta" href="#panels" data-i="enter"></a></div></section>
 <section class="paper" id="exhibition"><div class="wrap">
 <h2 data-i="h_exh"></h2>
@@ -18,7 +18,7 @@
 <script src="js/text.js"></script><script src="js/site.js"></script>
 <script>
 let PANELS=[];
-window.render=function(){document.getElementById('q').textContent=TEXT[lang].q;document.getElementById('p0').textContent=TEXT[lang].p[0];
+window.render=function(){document.getElementById('h1').innerHTML=`<b>${BR[lang][0]}</b><br>${BR[lang][1]}`;document.title=BR[lang][0]+' | '+BR[lang][1];document.getElementById('q').textContent=TEXT[lang].q;document.getElementById('p0').textContent=TEXT[lang].p[0];
  const L=document.getElementById('list');if(!PANELS.length)return;
  L.innerHTML=PANELS.map(p=>`<a class="card" href="panel.html?n=${p.n}"><div class="strip"><img loading="lazy" src="${p.strip}" alt="${name(p)}"></div><div class="meta"><span class="no">${pad(p.n)}</span><span class="nm">${name(p)}</span><span class="tags">${[...new Set(p.anchors.map(a=>a.region).filter(Boolean))].map(t).join(' · ')}</span></div></a>`).join('');
 };

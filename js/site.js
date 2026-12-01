@@ -21,7 +21,9 @@ const T={
  'línea':'Línea','patrón':'Patrón','forma':'Forma','punto':'Punto','textura':'Textura','plano':'Plano','análogo':'Análogo','complementario':'Complementario','monocromático':'Monocromático','policromo':'Policromo'}};
 let lang=(()=>{try{return localStorage.getItem('ip_lang')}catch(e){return null}})()||((navigator.language||'').startsWith('es')?'es':'en');
 const t=k=>(T[lang][k]||k);
-function chrome(){const h=document.getElementById('hdr');if(h)h.innerHTML=`<a class="mark" href="index.html">Inter-paisajes</a><nav><a href="exhibition.html" data-i="nav_exh"></a><a href="index.html#panels" data-i="nav_panels"></a><a href="process.html" data-i="nav_proc"></a><a href="about.html" data-i="nav_about"></a><span class="lang"><button data-l="en">EN</button><button data-l="es">ES</button></span></nav>`;const f=document.getElementById('ftr');if(f)f.innerHTML=`<span data-i="foot"></span>`;}
+const BR={en:['Inter-landscapes','Inter-paisajes'],es:['Inter-paisajes','Inter-landscapes']};
+const brand=()=>BR[lang][0];
+function chrome(){const h=document.getElementById('hdr');if(h)h.innerHTML=`<a class="mark" href="index.html">${brand()}</a><nav><a href="exhibition.html" data-i="nav_exh"></a><a href="index.html#panels" data-i="nav_panels"></a><a href="process.html" data-i="nav_proc"></a><a href="about.html" data-i="nav_about"></a><span class="lang"><button data-l="en">EN</button><button data-l="es">ES</button></span></nav>`;const f=document.getElementById('ftr');if(f)f.innerHTML=`${BR[lang][0]} | ${BR[lang][1]} · NC State University`;}
 function apply(){chrome();document.documentElement.lang=lang;document.querySelectorAll('[data-i]').forEach(e=>e.textContent=t(e.dataset.i));
  document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===lang));
  if(window.render)window.render();}

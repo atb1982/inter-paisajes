@@ -10,6 +10,6 @@
 <script src="js/text.js"></script><script src="js/site.js"></script>
 <script>
 window.render=function(){const X=TEXT[lang];
- document.title=(lang==='es'?'Exposición':'Exhibition')+' | Inter-paisajes';
- document.getElementById('c').innerHTML=`<h1 class="page-h"><b>Inter-paisajes</b> | Inter-landscapes</h1><p class="page-sub">${X.sub}</p><p class="page-by">${X.by}</p><p class="qq">${X.q}</p>${X.p.map(p=>`<p>${p}</p>`).join('')}`;};
+ document.title=(lang==='es'?'Exposición':'Exhibition')+' | '+brand();
+ document.getElementById('c').innerHTML=`<h1 class="page-h"><b>${BR[lang][0]}</b> | ${BR[lang][1]}</h1><p class="page-sub">${X.sub}</p><p class="page-by">${X.by}</p><p class="qq">${X.q}</p>${X.p.map(p=>`<p>${p}</p>`).join('')}`;};
 apply();</script></body></html>
