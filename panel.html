@@ -18,7 +18,7 @@ window.render=function(){
  <div class="scroller"><img src="${p.strip}" alt="${name(p)}"></div><p class="hint">${t('hint')}</p>
  <div class="anchors">${p.anchors.map(a=>`<figure><img src="${a.img}" alt="" loading="lazy"><figcaption><span>${fr(a)}</span>${a.subject||''}</figcaption></figure>`).join('')}</div>
  <div class="chips"><span class="tag" style="border:0;padding-left:0">${t('colors')}</span>${p.palette.map(c=>`<i class="chip" style="background:${c}" title="${c}"></i>`).join('')}</div>
- <div class="chips"><span class="tag" style="border:0;padding-left:0">${t('elems')}</span>${p.elements.map(e=>`<span class="tag">${t(e)}</span>`).join('')}<span class="tag" style="border:0;margin-left:14px">${t('scheme')}</span>${p.scheme.map(e=>`<span class="tag">${t(e)}</span>`).join('')}</div>
+ <div class="chips"><span class="tag" style="border:0;padding-left:0">${t('elems')}</span>${p.elements.map(e=>`<a class="tag" href="index.html?element=${encodeURIComponent(e)}#panels">${t(e)}</a>`).join('')}<span class="tag" style="border:0;margin-left:14px">${t('scheme')}</span>${p.scheme.map(e=>`<a class="tag" href="index.html?scheme=${encodeURIComponent(e)}#panels">${t(e)}</a>`).join('')}</div>
  <div class="pn"><a href="panel.html?n=${pv.n}">← ${t('prev')} · ${name(pv)}</a><a href="panel.html?n=${nx.n}">${name(nx)} · ${t('next')} →</a></div>`;
 };
 load().then(d=>{PANELS=d;apply();});apply();
