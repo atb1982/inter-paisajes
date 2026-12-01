@@ -13,7 +13,7 @@
 let PANELS=[];
 window.render=function(){const X=PROC[lang];document.title=X.h+' | Inter-paisajes';
  document.getElementById('intro').textContent=X.intro;
- document.getElementById('steps').innerHTML=X.steps.map((s,i)=>`<div class="step"><div class="num">${pad(i+1)}</div><div><h3>${s[0]}</h3><p>${s[1]}</p></div></div>`).join('');
+ document.getElementById('steps').innerHTML=X.steps.map((s,i)=>`<div class="step"><div class="ico">${ICONS[i]}</div><div><div class="num">${pad(i+1)}</div><h3>${s[0]}</h3><p>${s[1]}</p>${s[2]?`<a class="more" href="${s[2]}" target="_blank" rel="noopener">${s[3]} →</a>`:''}</div></div>`).join('');
  document.getElementById('ph').textContent=X.photos;document.getElementById('pi').textContent=X.photos_i;
  if(PANELS.length){const seen=new Set(),out=[];PANELS.forEach(p=>p.anchors.forEach(a=>{if(!seen.has(a.id)){seen.add(a.id);out.push([a,p])}}));
   document.getElementById('mos').innerHTML=out.map(([a,p])=>`<figure><a href="panel.html?n=${p.n}"><img loading="lazy" src="${a.img}" alt=""></a><figcaption>${[a.region&&t(a.region),a.framing&&t(a.framing)].filter(Boolean).join(' · ')}</figcaption></figure>`).join('');}};

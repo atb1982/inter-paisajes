@@ -30,6 +30,7 @@ steps:[
 ['Pair','Each panel starts from four real photographs, called anchors. We looked for combinations that mix the two ranges and several scales, and that share a color, a structure, or a design element. Together they build an impossible landscape.'],
 ['Transition','Generative artificial intelligence creates the images between one anchor and the next. The fourth anchor returns to the first, so every panel closes in a circle. The anchors are always real photographs. The transitions are imagined.'],
 ['Order','The thirty-eight panels were ordered with four rules: panoramic landscapes are spread through the sequence, panels that share photographs are kept apart, orange and green panels are not placed side by side, and panels with a similar dominant design element are separated.'],
+['Preview in VR','To test the images in 360 degrees before the installation, we built a VR preview of the gallery: a virtual room the size of the real one, with the panels wrapped around its wall. It runs in a web browser and in a VR headset.','https://atb1982.github.io/vr-preview/','Open the VR preview'],
 ['Install','Each panel is made for the gallery’s 15,360 by 1,080 pixel screen, which wraps the whole room. There is no front or back and no fixed beginning.']],
 photos:'The photographs',photos_i:'Source photographs from the panels, Andes and Appalachia.'},
 es:{h:'El proceso',intro:'De dos cordilleras a un círculo cerrado de imágenes: cómo se hicieron los paneles.',
@@ -39,5 +40,15 @@ steps:[
 ['Emparejar','Cada panel parte de cuatro fotografías reales, llamadas anclas. Buscamos combinaciones que mezclen las dos cordilleras y varias escalas, y que compartan un color, una estructura o un elemento de diseño. Juntas construyen un paisaje imposible.'],
 ['Transitar','La inteligencia artificial generativa crea las imágenes entre un ancla y la siguiente. La cuarta ancla regresa a la primera, de modo que cada panel se cierra en círculo. Las anclas son siempre fotografías reales. Las transiciones son imaginadas.'],
 ['Ordenar','Los treinta y ocho paneles se ordenaron con cuatro reglas: los paisajes panorámicos se reparten a lo largo de la secuencia, los paneles que comparten fotografías se mantienen separados, los paneles naranja y verde no quedan juntos, y se separan los paneles con un elemento de diseño dominante similar.'],
+['Probar en VR','Para probar las imágenes en 360 grados antes de la instalación, creamos una vista previa en realidad virtual de la sala: un espacio virtual del tamaño del real, con los paneles envolviendo su pared. Funciona en un navegador web y en un visor de realidad virtual.','https://atb1982.github.io/vr-preview/','Abrir la vista previa en VR'],
 ['Instalar','Cada panel está hecho para la pantalla de 15.360 por 1.080 píxeles de la sala, que envuelve todo el espacio. No hay frente ni atrás, ni un comienzo fijo.']],
 photos:'Las fotografías',photos_i:'Fotografías de origen de los paneles, Andes y Apalaches.'}};
+
+const ICONS=[
+'<svg viewBox="0 0 48 48"><path d="M6 15h9l3-5h12l3 5h9v22H6z"/><circle cx="24" cy="25" r="7"/></svg>',
+'<svg viewBox="0 0 48 48"><rect x="7" y="7" width="14" height="14"/><rect x="27" y="7" width="14" height="14"/><rect x="7" y="27" width="14" height="14"/><rect x="27" y="27" width="14" height="14"/></svg>',
+'<svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="14" stroke-dasharray="2 3"/><rect x="19" y="4" width="10" height="10" fill="#e9e9e7"/><rect x="34" y="19" width="10" height="10" fill="#e9e9e7"/><rect x="19" y="34" width="10" height="10" fill="#e9e9e7"/><rect x="4" y="19" width="10" height="10" fill="#e9e9e7"/></svg>',
+'<svg viewBox="0 0 48 48"><path d="M40 24a16 16 0 1 1-5-11.6"/><path d="M36 5v8h-8"/><circle cx="24" cy="24" r="1.6"/><circle cx="17" cy="24" r="1.6"/><circle cx="31" cy="24" r="1.6"/></svg>',
+'<svg viewBox="0 0 48 48"><circle cx="9" cy="12" r="2.4"/><path d="M17 12h24"/><circle cx="9" cy="24" r="2.4"/><path d="M17 24h24"/><circle cx="9" cy="36" r="2.4"/><path d="M17 36h24"/></svg>',
+'<svg viewBox="0 0 48 48"><path d="M6 15h36a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-9l-4-5h-8l-4 5H6a2 2 0 0 1-2-2V17a2 2 0 0 1 2-2z"/><circle cx="15" cy="24" r="3"/><circle cx="33" cy="24" r="3"/></svg>',
+'<svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="13" stroke-dasharray="1 3"/><circle cx="24" cy="24" r="2.6"/></svg>'];
