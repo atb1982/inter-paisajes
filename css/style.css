@@ -109,3 +109,8 @@ footer{border-top:1px solid var(--line);padding:36px 28px;color:var(--mute);font
 .ack h3{font-size:30px;font-weight:400;line-height:1.15;grid-column:2}
 .ack p{grid-column:3}
 @media(max-width:820px){.ack{grid-template-columns:1fr;gap:14px}.ack h3,.ack p{grid-column:1}}
+
+.concept .band{margin-top:0}.concept .band.top{margin-top:67px}
+.concept .band img{display:block;width:100%;height:auto}
+.concept .band a{display:block}
+.concept .page{padding-top:56px;padding-bottom:64px}
