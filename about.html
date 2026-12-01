@@ -3,11 +3,11 @@
 <title>Authors | Inter-paisajes</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%230b0c0b%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%277%27 fill=%27none%27 stroke=%27%23ece9e1%27 stroke-width=%272.5%27/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=20261201f"></head><body>
+<link rel="stylesheet" href="css/style.css?v=20261201g"></head><body>
 <header class="top" id="hdr"></header>
 <section class="paper"><div class="wrap page"><h2 data-i="nav_about"></h2><div id="c"></div></div></section>
 <footer id="ftr"></footer>
-<script src="js/text.js?v=20261201f"></script><script src="js/site.js?v=20261201f"></script>
+<script src="js/text.js?v=20261201g"></script><script src="js/site.js?v=20261201g"></script>
 <script>
 window.render=function(){document.title=t('nav_about')+' | '+brand();
  document.getElementById('c').innerHTML=BIOS[lang].map((b,i)=>`<div class="bio"><div class="portrait"><img src="assets/people/${['andres','sandra'][i]}.jpg" alt="${b.n}" onerror="this.parentNode.innerHTML='<span>'+this.alt.split(' ').map(w=>w[0]).slice(0,2).join('')+'</span>'"></div><div><h3>${b.n}</h3><div class="role">${b.r}</div></div><p>${b.t}</p></div>`).join('')+`<div class="ack"><h3>${ACK[lang][0]}</h3><p>${ACK[lang][1]}</p></div>`;};
