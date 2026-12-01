@@ -11,5 +11,5 @@
 <script>
 window.render=function(){const X=TEXT[lang];
  document.title=(lang==='es'?'Exposición':'Exhibition')+' | '+brand();
- document.getElementById('c').innerHTML=`<h1 class="page-h"><b>${BR[lang][0]}</b> | ${BR[lang][1]}</h1><p class="page-sub">${X.sub}</p><p class="page-by">${X.by}</p><p class="qq">${X.q}</p>${X.p.map(p=>`<p>${p}</p>`).join('')}`;};
+ document.getElementById('c').innerHTML=`<h1 class="page-h"><b>${BR[lang][0]}</b><span>${BR[lang][1]}</span></h1><p class="page-sub">${X.sub}</p><p class="page-by">${X.by}</p><p class="qq">${X.q}</p>${X.p.map(p=>`<p>${p}</p>`).join('')}`;};
 apply();</script></body></html>
