@@ -1,0 +1,2009 @@
+[
+ {
+  "n": 1,
+  "p": 4,
+  "en": "Pine Slope, Scales and Blue Ridge",
+  "es": "Ladera de pinos, escamas y Blue Ridge",
+  "strip": "assets/strips/panel-04.jpg",
+  "anchors": [
+   {
+    "id": "APP-0243",
+    "region": "Appalachia",
+    "framing": "paisaje",
+    "subject": "",
+    "img": "assets/anchors/p04_0.jpg"
+   },
+   {
+    "id": "AND-0024",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "",
+    "img": "assets/anchors/p04_1.jpg"
+   },
+   {
+    "id": "APP-0010",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "",
+    "img": "assets/anchors/p04_2.jpg"
+   },
+   {
+    "id": "APP-0244",
+    "region": "Appalachia",
+    "framing": "paisaje",
+    "subject": "",
+    "img": "assets/anchors/p04_3.jpg"
+   }
+  ],
+  "palette": [
+   "#3e4239",
+   "#747324",
+   "#75948b",
+   "#ce5a19",
+   "#b2d3ee"
+  ],
+  "elements": [
+   "textura",
+   "forma",
+   "punto"
+  ],
+  "scheme": [
+   "complementario",
+   "análogo"
+  ]
+ },
+ {
+  "n": 2,
+  "p": 5,
+  "en": "Lichen, Stars and Turkey Tail",
+  "es": "Liquen, estrellas y cola de pavo",
+  "strip": "assets/strips/panel-05.jpg",
+  "anchors": [
+   {
+    "id": "APP-0190",
+    "region": "Appalachia",
+    "framing": "planta",
+    "subject": "",
+    "img": "assets/anchors/p05_0.jpg"
+   },
+   {
+    "id": "AND-0003",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "",
+    "img": "assets/anchors/p05_1.jpg"
+   },
+   {
+    "id": "APP-0180",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "",
+    "img": "assets/anchors/p05_2.jpg"
+   },
+   {
+    "id": "AND-0002",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "",
+    "img": "assets/anchors/p05_3.jpg"
+   }
+  ],
+  "palette": [
+   "#414035",
+   "#5b5a57",
+   "#7c787a",
+   "#242214",
+   "#a29fa6"
+  ],
+  "elements": [
+   "línea",
+   "punto",
+   "patrón"
+  ],
+  "scheme": [
+   "complementario",
+   "monocromático"
+  ]
+ },
+ {
+  "n": 3,
+  "p": 35,
+  "en": "Red Maple, Splinters and Leaf Litter",
+  "es": "Arce rojo, astillas y hojarasca",
+  "strip": "assets/strips/panel-35.jpg",
+  "anchors": [
+   {
+    "id": "AND-0142",
+    "region": "Andes",
+    "framing": "macro",
+    "subject": "dried specimen on leaf",
+    "img": "assets/anchors/p35_0.jpg"
+   },
+   {
+    "id": "APP-0268",
+    "region": "Appalachia",
+    "framing": "paisaje",
+    "subject": "forest with leaf litter and shadows",
+    "img": "assets/anchors/p35_1.jpg"
+   },
+   {
+    "id": "APP-0001",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "wood splinters on soil",
+    "img": "assets/anchors/p35_2.jpg"
+   },
+   {
+    "id": "APP-0193",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "red maple leaf",
+    "img": "assets/anchors/p35_3.jpg"
+   }
+  ],
+  "palette": [
+   "#624025",
+   "#311d11",
+   "#d2804d",
+   "#96633d",
+   "#e4bd92"
+  ],
+  "elements": [
+   "línea",
+   "forma",
+   "textura"
+  ],
+  "scheme": [
+   "análogo",
+   "monocromático"
+  ]
+ },
+ {
+  "n": 4,
+  "p": 23,
+  "en": "Green Dots, Sporangia and Crustose Lichen",
+  "es": "Puntos verdes, esporangios y liquen costroso",
+  "strip": "assets/strips/panel-23.jpg",
+  "anchors": [
+   {
+    "id": "APP-0076",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "crustose lichen",
+    "img": "assets/anchors/p23_0.jpg"
+   },
+   {
+    "id": "AND-0019",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "sporangia",
+    "img": "assets/anchors/p23_1.jpg"
+   },
+   {
+    "id": "APP-0019",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "green leaf with dots",
+    "img": "assets/anchors/p23_2.jpg"
+   },
+   {
+    "id": "AND-0026",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "lichen surface",
+    "img": "assets/anchors/p23_3.jpg"
+   }
+  ],
+  "palette": [
+   "#8f934f",
+   "#666327",
+   "#b5ba85",
+   "#246808",
+   "#1e2509"
+  ],
+  "elements": [
+   "textura",
+   "punto",
+   "patrón"
+  ],
+  "scheme": [
+   "monocromático"
+  ]
+ },
+ {
+  "n": 5,
+  "p": 26,
+  "en": "Rivers, Rapids and Andean Lakes",
+  "es": "Ríos, rápidos y lagos andinos",
+  "strip": "assets/strips/panel-26.jpg",
+  "anchors": [
+   {
+    "id": "APP-0248",
+    "region": "Appalachia",
+    "framing": "paisaje",
+    "subject": "river and sloping rock",
+    "img": "assets/anchors/p26_0.jpg"
+   },
+   {
+    "id": "APP-0278",
+    "region": "Appalachia",
+    "framing": "paisaje",
+    "subject": "rapids with rocks and branches",
+    "img": "assets/anchors/p26_1.jpg"
+   },
+   {
+    "id": "AND-0112",
+    "region": "Andes",
+    "framing": "paisaje",
+    "subject": "Andean lake (Cucunubá)",
+    "img": "assets/anchors/p26_2.jpg"
+   },
+   {
+    "id": "AND-0115",
+    "region": "Andes",
+    "framing": "paisaje",
+    "subject": "Tominé reservoir",
+    "img": "assets/anchors/p26_3.jpg"
+   }
+  ],
+  "palette": [
+   "#8f94a2",
+   "#3a3c2e",
+   "#d3d7df",
+   "#65696e",
+   "#729fde"
+  ],
+  "elements": [
+   "línea",
+   "forma",
+   "textura"
+  ],
+  "scheme": [
+   "monocromático",
+   "complementario"
+  ]
+ },
+ {
+  "n": 6,
+  "p": 3,
+  "en": "Crimson Grain and Golden Hair",
+  "es": "Veta carmesí y vello dorado",
+  "strip": "assets/strips/panel-03.jpg",
+  "anchors": [
+   {
+    "id": "None",
+    "region": "",
+    "framing": "macro",
+    "subject": "",
+    "img": "assets/anchors/p03_0.jpg"
+   },
+   {
+    "id": "AND-0135",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "wood grain (backlit)",
+    "img": "assets/anchors/p03_1.jpg"
+   },
+   {
+    "id": "None",
+    "region": "",
+    "framing": "",
+    "subject": "",
+    "img": "assets/anchors/p03_2.jpg"
+   },
+   {
+    "id": "AND-0009",
+    "region": "Andes",
+    "framing": "",
+    "subject": "stem with trichomes",
+    "img": "assets/anchors/p03_3.jpg"
+   }
+  ],
+  "palette": [
+   "#502316",
+   "#a59d6c",
+   "#807132",
+   "#931a25",
+   "#c8c9ab"
+  ],
+  "elements": [
+   "línea",
+   "punto"
+  ],
+  "scheme": [
+   "monocromático",
+   "análogo"
+  ]
+ },
+ {
+  "n": 7,
+  "p": 2,
+  "en": "Maple Canopy and Green Veins",
+  "es": "Dosel de arce y nervaduras verdes",
+  "strip": "assets/strips/panel-02.jpg",
+  "anchors": [
+   {
+    "id": "APP-0135",
+    "region": "Appalachia",
+    "framing": "planta",
+    "subject": "",
+    "img": "assets/anchors/p02_0.jpg"
+   },
+   {
+    "id": "None",
+    "region": "",
+    "framing": "macro",
+    "subject": "",
+    "img": "assets/anchors/p02_1.jpg"
+   },
+   {
+    "id": "APP-0145",
+    "region": "Appalachia",
+    "framing": "micro",
+    "subject": "",
+    "img": "assets/anchors/p02_2.jpg"
+   },
+   {
+    "id": "AND-0001",
+    "region": "Andes",
+    "framing": "",
+    "subject": "leaf surface with veins",
+    "img": "assets/anchors/p02_3.jpg"
+   }
+  ],
+  "palette": [
+   "#934c18",
+   "#667b44",
+   "#493e0c",
+   "#c19830",
+   "#a8b3a1"
+  ],
+  "elements": [
+   "punto",
+   "línea",
+   "textura"
+  ],
+  "scheme": [
+   "análogo",
+   "complementario"
+  ]
+ },
+ {
+  "n": 8,
+  "p": 9,
+  "en": "Trunks, Vines and Bare Branches",
+  "es": "Troncos, enredaderas y ramas desnudas",
+  "strip": "assets/strips/panel-09.jpg",
+  "anchors": [
+   {
+    "id": "APP-0196",
+    "region": "Appalachia",
+    "framing": "planta",
+    "subject": "",
+    "img": "assets/anchors/p09_0.jpg"
+   },
+   {
+    "id": "APP-0124",
+    "region": "Appalachia",
+    "framing": "planta",
+    "subject": "",
+    "img": "assets/anchors/p09_1.jpg"
+   },
+   {
+    "id": "APP-0119",
+    "region": "Appalachia",
+    "framing": "paisaje",
+    "subject": "",
+    "img": "assets/anchors/p09_2.jpg"
+   },
+   {
+    "id": "APP-0118",
+    "region": "Appalachia",
+    "framing": "planta",
+    "subject": "",
+    "img": "assets/anchors/p09_3.jpg"
+   }
+  ],
+  "palette": [
+   "#a5cff4",
+   "#5a504d",
+   "#589be4",
+   "#637596",
+   "#242118"
+  ],
+  "elements": [
+   "línea",
+   "textura",
+   "punto"
+  ],
+  "scheme": [
+   "complementario",
+   "monocromático"
+  ]
+ },
+ {
+  "n": 9,
+  "p": 6,
+  "en": "Fern Dots, Violet Lichen and Yellow Leaf",
+  "es": "Puntos de helecho, liquen violeta y hoja amarilla",
+  "strip": "assets/strips/panel-06.jpg",
+  "anchors": [
+   {
+    "id": "AND-0012",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "",
+    "img": "assets/anchors/p06_0.jpg"
+   },
+   {
+    "id": "APP-0133",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "",
+    "img": "assets/anchors/p06_1.jpg"
+   },
+   {
+    "id": "AND-0029",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "",
+    "img": "assets/anchors/p06_2.jpg"
+   },
+   {
+    "id": "APP-0161",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "",
+    "img": "assets/anchors/p06_3.jpg"
+   }
+  ],
+  "palette": [
+   "#676e1d",
+   "#b66938",
+   "#592151",
+   "#d1ad14",
+   "#bd81c2"
+  ],
+  "elements": [
+   "línea",
+   "forma",
+   "punto"
+  ],
+  "scheme": [
+   "monocromático",
+   "análogo"
+  ]
+ },
+ {
+  "n": 10,
+  "p": 25,
+  "en": "Russet Sprigs, Moss and River",
+  "es": "Ramitas rojizas, musgo y río",
+  "strip": "assets/strips/panel-25.jpg",
+  "anchors": [
+   {
+    "id": "APP-0289",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "fallen russet sprigs",
+    "img": "assets/anchors/p25_0.jpg"
+   },
+   {
+    "id": "APP-0283",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "moss on bark",
+    "img": "assets/anchors/p25_1.jpg"
+   },
+   {
+    "id": "APP-0286",
+    "region": "Appalachia",
+    "framing": "paisaje",
+    "subject": "fern-covered branch over the river",
+    "img": "assets/anchors/p25_2.jpg"
+   },
+   {
+    "id": "APP-0277",
+    "region": "Appalachia",
+    "framing": "planta",
+    "subject": "water and mossy rock",
+    "img": "assets/anchors/p25_3.jpg"
+   }
+  ],
+  "palette": [
+   "#574b33",
+   "#2f271b",
+   "#656f65",
+   "#8d704e",
+   "#8594a3"
+  ],
+  "elements": [
+   "textura",
+   "línea"
+  ],
+  "scheme": [
+   "análogo",
+   "monocromático"
+  ]
+ },
+ {
+  "n": 11,
+  "p": 22,
+  "en": "Red Maple, Pine Seedling and Stamens",
+  "es": "Arce rojo, plántula de pino y estambres",
+  "strip": "assets/strips/panel-22.jpg",
+  "anchors": [
+   {
+    "id": "APP-0193",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "red maple leaf",
+    "img": "assets/anchors/p22_0.jpg"
+   },
+   {
+    "id": "APP-0178",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "pine seedling",
+    "img": "assets/anchors/p22_1.jpg"
+   },
+   {
+    "id": "AND-0020",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "star-shaped trichomes",
+    "img": "assets/anchors/p22_2.jpg"
+   },
+   {
+    "id": "APP-0039",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "flower stamens",
+    "img": "assets/anchors/p22_3.jpg"
+   }
+  ],
+  "palette": [
+   "#35281a",
+   "#68624c",
+   "#d9773f",
+   "#ae251a",
+   "#bba28e"
+  ],
+  "elements": [
+   "línea",
+   "punto",
+   "forma"
+  ],
+  "scheme": [
+   "análogo",
+   "policromo"
+  ]
+ },
+ {
+  "n": 12,
+  "p": 27,
+  "en": "Pine Slope, Rosette and Moss Leaf",
+  "es": "Ladera de pinos, roseta y hoja de musgo",
+  "strip": "assets/strips/panel-27.jpg",
+  "anchors": [
+   {
+    "id": "APP-0243",
+    "region": "Appalachia",
+    "framing": "paisaje",
+    "subject": "rocky slope with pines",
+    "img": "assets/anchors/p27_0.jpg"
+   },
+   {
+    "id": "APP-0007",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "succulent rosette",
+    "img": "assets/anchors/p27_1.jpg"
+   },
+   {
+    "id": "AND-0152",
+    "region": "Andes",
+    "framing": "paisaje",
+    "subject": "páramo with flowering frailejones (Guasca)",
+    "img": "assets/anchors/p27_2.jpg"
+   },
+   {
+    "id": "AND-0004",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "moss leaf",
+    "img": "assets/anchors/p27_3.jpg"
+   }
+  ],
+  "palette": [
+   "#373b1a",
+   "#607c17",
+   "#a0c121",
+   "#6f8473",
+   "#cdd0b8"
+  ],
+  "elements": [
+   "forma",
+   "textura",
+   "patrón"
+  ],
+  "scheme": [
+   "monocromático",
+   "complementario"
+  ]
+ },
+ {
+  "n": 13,
+  "p": 15,
+  "en": "Backlit Maple and Red Fibers",
+  "es": "Arce a contraluz y fibras rojas",
+  "strip": "assets/strips/panel-15.jpg",
+  "anchors": [
+   {
+    "id": "APP-0154",
+    "region": "Appalachia",
+    "framing": "planta",
+    "subject": "multicolor leaves and trunk",
+    "img": "assets/anchors/p15_0.jpg"
+   },
+   {
+    "id": "AND-0134",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "red-stained fibers (40x)",
+    "img": "assets/anchors/p15_1.jpg"
+   },
+   {
+    "id": "APP-0201",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "spotted red leaf",
+    "img": "assets/anchors/p15_2.jpg"
+   },
+   {
+    "id": "AND-0010",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "droplet on hairy leaf",
+    "img": "assets/anchors/p15_3.jpg"
+   }
+  ],
+  "palette": [
+   "#503b33",
+   "#7a7c8c",
+   "#c12c29",
+   "#df8144",
+   "#eee6d5"
+  ],
+  "elements": [
+   "punto",
+   "forma",
+   "textura"
+  ],
+  "scheme": [
+   "complementario",
+   "análogo"
+  ]
+ },
+ {
+  "n": 14,
+  "p": 17,
+  "en": "Red Leaves, Mist Branch and Fern Sori",
+  "es": "Hojas rojas, rama en la niebla y soros",
+  "strip": "assets/strips/panel-17.jpg",
+  "anchors": [
+   {
+    "id": "APP-0219",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "red leaves on branch",
+    "img": "assets/anchors/p17_0.jpg"
+   },
+   {
+    "id": "AND-0109",
+    "region": "Andes",
+    "framing": "paisaje",
+    "subject": "branch over mist",
+    "img": "assets/anchors/p17_1.jpg"
+   },
+   {
+    "id": "APP-0021",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "bark with spider web",
+    "img": "assets/anchors/p17_2.jpg"
+   },
+   {
+    "id": "AND-0014",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "fern sori",
+    "img": "assets/anchors/p17_3.jpg"
+   }
+  ],
+  "palette": [
+   "#5d6633",
+   "#3a2b19",
+   "#b2754c",
+   "#7e937b",
+   "#c5cac4"
+  ],
+  "elements": [
+   "forma",
+   "línea",
+   "textura"
+  ],
+  "scheme": [
+   "monocromático",
+   "análogo"
+  ]
+ },
+ {
+  "n": 15,
+  "p": 28,
+  "en": "Lichens, Seed Threads and Dry Sori",
+  "es": "Líquenes, hilos de semilla y soros secos",
+  "strip": "assets/strips/panel-28.jpg",
+  "anchors": [
+   {
+    "id": "AND-0028",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "foliose lichen",
+    "img": "assets/anchors/p28_0.jpg"
+   },
+   {
+    "id": "APP-0017",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "seed head with threads",
+    "img": "assets/anchors/p28_1.jpg"
+   },
+   {
+    "id": "AND-0027",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "fruticose lichen",
+    "img": "assets/anchors/p28_2.jpg"
+   },
+   {
+    "id": "APP-0028",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "dry fern sori",
+    "img": "assets/anchors/p28_3.jpg"
+   }
+  ],
+  "palette": [
+   "#866f43",
+   "#b29463",
+   "#5c4926",
+   "#281d0d",
+   "#bebda5"
+  ],
+  "elements": [
+   "textura",
+   "línea",
+   "forma"
+  ],
+  "scheme": [
+   "análogo",
+   "complementario"
+  ]
+ },
+ {
+  "n": 16,
+  "p": 10,
+  "en": "Cloudy Plateau and Pineapple Fiber",
+  "es": "Altiplano nublado y fibra de piña",
+  "strip": "assets/strips/panel-10.jpg",
+  "anchors": [
+   {
+    "id": "APP-0052",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "green leaf with pink vein",
+    "img": "assets/anchors/p10_0.jpg"
+   },
+   {
+    "id": "AND-0113",
+    "region": "Andes",
+    "framing": "paisaje",
+    "subject": "cloudy high plateau",
+    "img": "assets/anchors/p10_1.jpg"
+   },
+   {
+    "id": "APP-0085",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "hairy stem",
+    "img": "assets/anchors/p10_2.jpg"
+   },
+   {
+    "id": "AND-0124",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "pineapple fiber in profile (SEM)",
+    "img": "assets/anchors/p10_3.jpg"
+   }
+  ],
+  "palette": [
+   "#2d2d20",
+   "#685827",
+   "#a28b22",
+   "#cfd0d3",
+   "#919190"
+  ],
+  "elements": [
+   "línea",
+   "forma",
+   "patrón"
+  ],
+  "scheme": [
+   "análogo",
+   "monocromático"
+  ]
+ },
+ {
+  "n": 17,
+  "p": 37,
+  "en": "Pink Tissue, Orange Nets and Fern Dots",
+  "es": "Tejido rosado, redes naranjas y puntos de helecho",
+  "strip": "assets/strips/panel-37.jpg",
+  "anchors": [
+   {
+    "id": "AND-0146",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "wood tissue (fluorescence)",
+    "img": "assets/anchors/p37_0.jpg"
+   },
+   {
+    "id": "APP-0103",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "reticulate dry leaf",
+    "img": "assets/anchors/p37_1.jpg"
+   },
+   {
+    "id": "AND-0016",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "sori on frond",
+    "img": "assets/anchors/p37_2.jpg"
+   },
+   {
+    "id": "APP-0177",
+    "region": "Appalachia",
+    "framing": "planta",
+    "subject": "trunk toward red canopy",
+    "img": "assets/anchors/p37_3.jpg"
+   }
+  ],
+  "palette": [
+   "#67512d",
+   "#411216",
+   "#91162c",
+   "#b0642a",
+   "#8c916e"
+  ],
+  "elements": [
+   "patrón",
+   "textura",
+   "línea"
+  ],
+  "scheme": [
+   "análogo",
+   "complementario"
+  ]
+ },
+ {
+  "n": 18,
+  "p": 7,
+  "en": "Blue Ridge and Oak Branches",
+  "es": "Blue Ridge y ramas de roble",
+  "strip": "assets/strips/panel-07.jpg",
+  "anchors": [
+   {
+    "id": "APP-0119",
+    "region": "Appalachia",
+    "framing": "paisaje",
+    "subject": "",
+    "img": "assets/anchors/p07_0.jpg"
+   },
+   {
+    "id": "APP-0244",
+    "region": "Appalachia",
+    "framing": "paisaje",
+    "subject": "",
+    "img": "assets/anchors/p07_1.jpg"
+   },
+   {
+    "id": "AND-0026",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "",
+    "img": "assets/anchors/p07_2.jpg"
+   },
+   {
+    "id": "APP-0141",
+    "region": "Appalachia",
+    "framing": "planta",
+    "subject": "",
+    "img": "assets/anchors/p07_3.jpg"
+   }
+  ],
+  "palette": [
+   "#706054",
+   "#483b33",
+   "#76b1e9",
+   "#979289",
+   "#b7d9f4"
+  ],
+  "elements": [
+   "textura",
+   "forma",
+   "línea"
+  ],
+  "scheme": [
+   "complementario",
+   "monocromático"
+  ]
+ },
+ {
+  "n": 19,
+  "p": 12,
+  "en": "Cracked Red Leaf and Orange Net",
+  "es": "Hoja roja agrietada y red naranja",
+  "strip": "assets/strips/panel-12.jpg",
+  "anchors": [
+   {
+    "id": "AND-0011",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "red leaf with crack network",
+    "img": "assets/anchors/p12_0.jpg"
+   },
+   {
+    "id": "APP-0020",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "spider web on leaf",
+    "img": "assets/anchors/p12_1.jpg"
+   },
+   {
+    "id": "APP-0045",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "hairy orange leaf",
+    "img": "assets/anchors/p12_2.jpg"
+   },
+   {
+    "id": "AND-0131",
+    "region": "Andes",
+    "framing": "macro",
+    "subject": "leaf with hole (backlit)",
+    "img": "assets/anchors/p12_3.jpg"
+   }
+  ],
+  "palette": [
+   "#7d584b",
+   "#445d10",
+   "#9d6c88",
+   "#e26c1b",
+   "#9c5f13"
+  ],
+  "elements": [
+   "línea",
+   "patrón",
+   "forma"
+  ],
+  "scheme": [
+   "análogo",
+   "monocromático"
+  ]
+ },
+ {
+  "n": 20,
+  "p": 29,
+  "en": "Droplet, Dark Leaf and Silk Cocoon",
+  "es": "Gota, hoja oscura y capullo de seda",
+  "strip": "assets/strips/panel-29.jpg",
+  "anchors": [
+   {
+    "id": "AND-0010",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "droplet on hairy leaf",
+    "img": "assets/anchors/p29_0.jpg"
+   },
+   {
+    "id": "APP-0157",
+    "region": "Appalachia",
+    "framing": "planta",
+    "subject": "dark leaf against sky",
+    "img": "assets/anchors/p29_1.jpg"
+   },
+   {
+    "id": "AND-0121",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "silk cocoon (SEM)",
+    "img": "assets/anchors/p29_2.jpg"
+   },
+   {
+    "id": "APP-0148",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "fungi in trunk",
+    "img": "assets/anchors/p29_3.jpg"
+   }
+  ],
+  "palette": [
+   "#5b5041",
+   "#827262",
+   "#322b22",
+   "#a99d8c",
+   "#4f7cc0"
+  ],
+  "elements": [
+   "punto",
+   "forma",
+   "textura"
+  ],
+  "scheme": [
+   "monocromático",
+   "complementario"
+  ]
+ },
+ {
+  "n": 21,
+  "p": 18,
+  "en": "Violet Wood, Orange Leaf and Understory",
+  "es": "Madera violeta, hoja naranja y sotobosque",
+  "strip": "assets/strips/panel-18.jpg",
+  "anchors": [
+   {
+    "id": "AND-0137",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "algarrobo wood with markers",
+    "img": "assets/anchors/p18_0.jpg"
+   },
+   {
+    "id": "AND-0108",
+    "region": "Andes",
+    "framing": "planta",
+    "subject": "spider web in cloud forest",
+    "img": "assets/anchors/p18_1.jpg"
+   },
+   {
+    "id": "APP-0047",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "orange leaf",
+    "img": "assets/anchors/p18_2.jpg"
+   },
+   {
+    "id": "APP-0221",
+    "region": "Appalachia",
+    "framing": "paisaje",
+    "subject": "understory with trunk",
+    "img": "assets/anchors/p18_3.jpg"
+   }
+  ],
+  "palette": [
+   "#de600b",
+   "#7a7d4c",
+   "#5f4439",
+   "#3b161c",
+   "#949695"
+  ],
+  "elements": [
+   "línea",
+   "textura",
+   "patrón"
+  ],
+  "scheme": [
+   "análogo",
+   "monocromático"
+  ]
+ },
+ {
+  "n": 22,
+  "p": 34,
+  "en": "Cloud Forest, Oak Sky and Leaf Litter",
+  "es": "Bosque nublado, cielo de roble y hojarasca",
+  "strip": "assets/strips/panel-34.jpg",
+  "anchors": [
+   {
+    "id": "AND-0107",
+    "region": "Andes",
+    "framing": "planta",
+    "subject": "cloud forest (Chicaque)",
+    "img": "assets/anchors/p34_0.jpg"
+   },
+   {
+    "id": "APP-0152",
+    "region": "Appalachia",
+    "framing": "planta",
+    "subject": "oak leaves against sky",
+    "img": "assets/anchors/p34_1.jpg"
+   },
+   {
+    "id": "APP-0125",
+    "region": "Appalachia",
+    "framing": "planta",
+    "subject": "conifer and golden tree",
+    "img": "assets/anchors/p34_2.jpg"
+   },
+   {
+    "id": "APP-0272",
+    "region": "Appalachia",
+    "framing": "planta",
+    "subject": "backlit leaf litter",
+    "img": "assets/anchors/p34_3.jpg"
+   }
+  ],
+  "palette": [
+   "#3e3a20",
+   "#5f6844",
+   "#729ad7",
+   "#9d6723",
+   "#aa946f"
+  ],
+  "elements": [
+   "textura",
+   "forma",
+   "punto"
+  ],
+  "scheme": [
+   "análogo",
+   "complementario"
+  ]
+ },
+ {
+  "n": 23,
+  "p": 33,
+  "en": "Red Leaf, Plateau and Lake",
+  "es": "Hoja roja, altiplano y lago",
+  "strip": "assets/strips/panel-33.jpg",
+  "anchors": [
+   {
+    "id": "AND-0112",
+    "region": "Andes",
+    "framing": "paisaje",
+    "subject": "Andean lake (Cucunubá)",
+    "img": "assets/anchors/p33_0.jpg"
+   },
+   {
+    "id": "APP-0180",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "turkey tail",
+    "img": "assets/anchors/p33_1.jpg"
+   },
+   {
+    "id": "AND-0114",
+    "region": "Andes",
+    "framing": "paisaje",
+    "subject": "páramo in rain (Guasca)",
+    "img": "assets/anchors/p33_2.jpg"
+   },
+   {
+    "id": "APP-0078",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "red leaf edge",
+    "img": "assets/anchors/p33_3.jpg"
+   }
+  ],
+  "palette": [
+   "#373730",
+   "#858c9b",
+   "#5c5e67",
+   "#ca4826",
+   "#c3c4cd"
+  ],
+  "elements": [
+   "línea",
+   "forma",
+   "patrón"
+  ],
+  "scheme": [
+   "complementario",
+   "monocromático"
+  ]
+ },
+ {
+  "n": 24,
+  "p": 20,
+  "en": "Bark, Golden Hair and Green Fibers",
+  "es": "Corteza, vello dorado y fibras verdes",
+  "strip": "assets/strips/panel-20.jpg",
+  "anchors": [
+   {
+    "id": "APP-0018",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "rolled dry leaf",
+    "img": "assets/anchors/p20_0.jpg"
+   },
+   {
+    "id": "AND-0135",
+    "region": "Andes",
+    "framing": "macro",
+    "subject": "wood grain (backlit)",
+    "img": "assets/anchors/p20_1.jpg"
+   },
+   {
+    "id": "APP-0033",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "hairy green surface",
+    "img": "assets/anchors/p20_2.jpg"
+   },
+   {
+    "id": "APP-0035",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "wood grain",
+    "img": "assets/anchors/p20_3.jpg"
+   }
+  ],
+  "palette": [
+   "#b59257",
+   "#8f6636",
+   "#779d1c",
+   "#cfb188",
+   "#543b15"
+  ],
+  "elements": [
+   "línea",
+   "textura",
+   "punto"
+  ],
+  "scheme": [
+   "monocromático"
+  ]
+ },
+ {
+  "n": 25,
+  "p": 32,
+  "en": "Pine Trunks and Backlit Magnolia",
+  "es": "Troncos de pino y magnolia a contraluz",
+  "strip": "assets/strips/panel-32.jpg",
+  "anchors": [
+   {
+    "id": "APP-0237",
+    "region": "Appalachia",
+    "framing": "planta",
+    "subject": "backlit magnolia leaves",
+    "img": "assets/anchors/p32_0.jpg"
+   },
+   {
+    "id": "APP-0288",
+    "region": "Appalachia",
+    "framing": "paisaje",
+    "subject": "pine trunks in a row",
+    "img": "assets/anchors/p32_1.jpg"
+   },
+   {
+    "id": "AND-0056",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "moss shoot (fluorescence)",
+    "img": "assets/anchors/p32_2.jpg"
+   },
+   {
+    "id": "APP-0021",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "bark with spider web",
+    "img": "assets/anchors/p32_3.jpg"
+   }
+  ],
+  "palette": [
+   "#0f0d04",
+   "#402d13",
+   "#735026",
+   "#ac834b",
+   "#a5b2ca"
+  ],
+  "elements": [
+   "línea",
+   "forma",
+   "textura"
+  ],
+  "scheme": [
+   "complementario",
+   "análogo"
+  ]
+ },
+ {
+  "n": 26,
+  "p": 38,
+  "en": "Soil Fibers, Scorched Edge and Red Leaf",
+  "es": "Fibras de suelo, borde chamuscado y hoja roja",
+  "strip": "assets/strips/panel-38.jpg",
+  "anchors": [
+   {
+    "id": "AND-0097",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "soil grains with fiber (SEM)",
+    "img": "assets/anchors/p38_0.jpg"
+   },
+   {
+    "id": "APP-0105",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "red leaf with spots",
+    "img": "assets/anchors/p38_1.jpg"
+   },
+   {
+    "id": "APP-0025",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "scorched leaf edge",
+    "img": "assets/anchors/p38_2.jpg"
+   },
+   {
+    "id": "APP-0260",
+    "region": "Appalachia",
+    "framing": "micro",
+    "subject": "lichen apothecia",
+    "img": "assets/anchors/p38_3.jpg"
+   }
+  ],
+  "palette": [
+   "#e85920",
+   "#7b805e",
+   "#c1bd77",
+   "#3d352d",
+   "#8c6615"
+  ],
+  "elements": [
+   "línea",
+   "punto",
+   "textura"
+  ],
+  "scheme": [
+   "monocromático",
+   "análogo"
+  ]
+ },
+ {
+  "n": 27,
+  "p": 30,
+  "en": "Páramo, Sweetgum and Frailejón",
+  "es": "Páramo, liquidámbar y frailejón",
+  "strip": "assets/strips/panel-30.jpg",
+  "anchors": [
+   {
+    "id": "AND-0152",
+    "region": "Andes",
+    "framing": "paisaje",
+    "subject": "páramo with flowering frailejones (Guasca)",
+    "img": "assets/anchors/p30_0.jpg"
+   },
+   {
+    "id": "APP-0254",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "sweetgum seed ball",
+    "img": "assets/anchors/p30_1.jpg"
+   },
+   {
+    "id": "AND-0153",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "frailejón hairs",
+    "img": "assets/anchors/p30_2.jpg"
+   },
+   {
+    "id": "APP-0282",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "pink sweetgum leaf",
+    "img": "assets/anchors/p30_3.jpg"
+   }
+  ],
+  "palette": [
+   "#685531",
+   "#3e311a",
+   "#947955",
+   "#c29d78",
+   "#d9c8b2"
+  ],
+  "elements": [
+   "forma",
+   "textura",
+   "línea"
+  ],
+  "scheme": [
+   "análogo"
+  ]
+ },
+ {
+  "n": 28,
+  "p": 16,
+  "en": "Cypress, Lichen and Fern Fronds",
+  "es": "Ciprés, liquen y frondas de helecho",
+  "strip": "assets/strips/panel-16.jpg",
+  "anchors": [
+   {
+    "id": "APP-0067",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "dry and green cypress foliage",
+    "img": "assets/anchors/p16_0.jpg"
+   },
+   {
+    "id": "APP-0190",
+    "region": "Appalachia",
+    "framing": "planta",
+    "subject": "lichen on trunk",
+    "img": "assets/anchors/p16_1.jpg"
+   },
+   {
+    "id": "APP-0088",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "vein with hooks",
+    "img": "assets/anchors/p16_2.jpg"
+   },
+   {
+    "id": "AND-0012",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "fern frond",
+    "img": "assets/anchors/p16_3.jpg"
+   }
+  ],
+  "palette": [
+   "#12120b",
+   "#6e722f",
+   "#493f19",
+   "#d57a23",
+   "#beae64"
+  ],
+  "elements": [
+   "línea",
+   "punto",
+   "forma"
+  ],
+  "scheme": [
+   "monocromático",
+   "análogo"
+  ]
+ },
+ {
+  "n": 29,
+  "p": 14,
+  "en": "Mist Branches and Cypress",
+  "es": "Ramas en la niebla y ciprés",
+  "strip": "assets/strips/panel-14.jpg",
+  "anchors": [
+   {
+    "id": "AND-0109",
+    "region": "Andes",
+    "framing": "paisaje",
+    "subject": "branch over mist",
+    "img": "assets/anchors/p14_0.jpg"
+   },
+   {
+    "id": "APP-0118",
+    "region": "Appalachia",
+    "framing": "planta",
+    "subject": "bare branches",
+    "img": "assets/anchors/p14_1.jpg"
+   },
+   {
+    "id": "AND-0027",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "fruticose lichen",
+    "img": "assets/anchors/p14_2.jpg"
+   },
+   {
+    "id": "APP-0066",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "cypress foliage",
+    "img": "assets/anchors/p14_3.jpg"
+   }
+  ],
+  "palette": [
+   "#8e9a9f",
+   "#697261",
+   "#404a1a",
+   "#bac8d8",
+   "#a69c1e"
+  ],
+  "elements": [
+   "línea",
+   "patrón",
+   "forma"
+  ],
+  "scheme": [
+   "monocromático",
+   "análogo"
+  ]
+ },
+ {
+  "n": 30,
+  "p": 8,
+  "en": "Red Maple Canopy and Orange Net",
+  "es": "Dosel de arce rojo y red naranja",
+  "strip": "assets/strips/panel-08.jpg",
+  "anchors": [
+   {
+    "id": "APP-0135",
+    "region": "Appalachia",
+    "framing": "planta",
+    "subject": "",
+    "img": "assets/anchors/p08_0.jpg"
+   },
+   {
+    "id": "APP-0145",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "",
+    "img": "assets/anchors/p08_1.jpg"
+   },
+   {
+    "id": "APP-0177",
+    "region": "Appalachia",
+    "framing": "planta",
+    "subject": "",
+    "img": "assets/anchors/p08_2.jpg"
+   },
+   {
+    "id": "APP-0080",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "",
+    "img": "assets/anchors/p08_3.jpg"
+   }
+  ],
+  "palette": [
+   "#7b3519",
+   "#dc5110",
+   "#8c6650",
+   "#e5a348",
+   "#b6b6b6"
+  ],
+  "elements": [
+   "línea",
+   "textura",
+   "punto"
+  ],
+  "scheme": [
+   "análogo",
+   "complementario"
+  ]
+ },
+ {
+  "n": 31,
+  "p": 1,
+  "en": "Lake, Ridge and Pines",
+  "es": "Lago, cordillera y pinos",
+  "strip": "assets/strips/panel-01.jpg",
+  "anchors": [
+   {
+    "id": "APP-0243",
+    "region": "Appalachia",
+    "framing": "paisaje",
+    "subject": "rocky slope with pines",
+    "img": "assets/anchors/p01_0.jpg"
+   },
+   {
+    "id": "AND-0112",
+    "region": "Andes",
+    "framing": "paisaje",
+    "subject": "Andean lake (Cucunubá)",
+    "img": "assets/anchors/p01_1.jpg"
+   },
+   {
+    "id": "APP-0244",
+    "region": "Appalachia",
+    "framing": "paisaje",
+    "subject": "Blue Ridge Mountains",
+    "img": "assets/anchors/p01_2.jpg"
+   },
+   {
+    "id": "AND-0106",
+    "region": "Andes",
+    "framing": "paisaje",
+    "subject": "Andean valley",
+    "img": "assets/anchors/p01_3.jpg"
+   }
+  ],
+  "palette": [
+   "#4d5348",
+   "#323524",
+   "#c2d5ec",
+   "#71a0d5",
+   "#5b6e82"
+  ],
+  "elements": [
+   "forma",
+   "línea",
+   "textura"
+  ],
+  "scheme": [
+   "complementario",
+   "monocromático"
+  ]
+ },
+ {
+  "n": 32,
+  "p": 21,
+  "en": "Fungi, Capsule and Oak Galls",
+  "es": "Hongos, cápsula y agallas de roble",
+  "strip": "assets/strips/panel-21.jpg",
+  "anchors": [
+   {
+    "id": "APP-0148",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "fungi in trunk",
+    "img": "assets/anchors/p21_0.jpg"
+   },
+   {
+    "id": "AND-0139",
+    "region": "Andes",
+    "framing": "macro",
+    "subject": "woody capsule",
+    "img": "assets/anchors/p21_1.jpg"
+   },
+   {
+    "id": "AND-0010",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "droplet on hairy leaf",
+    "img": "assets/anchors/p21_2.jpg"
+   },
+   {
+    "id": "APP-0212",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "oak galls",
+    "img": "assets/anchors/p21_3.jpg"
+   }
+  ],
+  "palette": [
+   "#5a4630",
+   "#2e2219",
+   "#817668",
+   "#9d6630",
+   "#c9aa81"
+  ],
+  "elements": [
+   "punto",
+   "forma",
+   "línea"
+  ],
+  "scheme": [
+   "monocromático",
+   "análogo"
+  ]
+ },
+ {
+  "n": 33,
+  "p": 19,
+  "en": "Orange Diagonals and Green Hairs",
+  "es": "Diagonales naranjas y vellos verdes",
+  "strip": "assets/strips/panel-19.jpg",
+  "anchors": [
+   {
+    "id": "AND-0009",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "stem with trichomes",
+    "img": "assets/anchors/p19_0.jpg"
+   },
+   {
+    "id": "APP-0069",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "red and green leaf with stalk",
+    "img": "assets/anchors/p19_1.jpg"
+   },
+   {
+    "id": "AND-0001",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "leaf surface with veins",
+    "img": "assets/anchors/p19_2.jpg"
+   },
+   {
+    "id": "APP-0103",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "reticulate dry leaf",
+    "img": "assets/anchors/p19_3.jpg"
+   }
+  ],
+  "palette": [
+   "#b96d17",
+   "#53652c",
+   "#833b0e",
+   "#859747",
+   "#c7c57c"
+  ],
+  "elements": [
+   "línea",
+   "punto",
+   "patrón"
+  ],
+  "scheme": [
+   "análogo"
+  ]
+ },
+ {
+  "n": 34,
+  "p": 24,
+  "en": "Holly, Páramo and Frailejón Hairs",
+  "es": "Acebo, páramo y vellos de frailejón",
+  "strip": "assets/strips/panel-24.jpg",
+  "anchors": [
+   {
+    "id": "APP-0249",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "holly with red berries",
+    "img": "assets/anchors/p24_0.jpg"
+   },
+   {
+    "id": "AND-0152",
+    "region": "Andes",
+    "framing": "paisaje",
+    "subject": "páramo with flowering frailejones (Guasca)",
+    "img": "assets/anchors/p24_1.jpg"
+   },
+   {
+    "id": "APP-0253",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "pine cone with lichen on a twig",
+    "img": "assets/anchors/p24_2.jpg"
+   },
+   {
+    "id": "AND-0154",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "frailejón hairs and scales",
+    "img": "assets/anchors/p24_3.jpg"
+   }
+  ],
+  "palette": [
+   "#535130",
+   "#726e4d",
+   "#303017",
+   "#a6986e",
+   "#dddbd0"
+  ],
+  "elements": [
+   "forma",
+   "textura",
+   "punto"
+  ],
+  "scheme": [
+   "análogo",
+   "complementario"
+  ]
+ },
+ {
+  "n": 35,
+  "p": 31,
+  "en": "Russet Sprigs, Violet Wood and Oak Trunks",
+  "es": "Ramitas rojizas, madera violeta y troncos de roble",
+  "strip": "assets/strips/panel-31.jpg",
+  "anchors": [
+   {
+    "id": "APP-0267",
+    "region": "Appalachia",
+    "framing": "planta",
+    "subject": "oak with orange leaves",
+    "img": "assets/anchors/p31_0.jpg"
+   },
+   {
+    "id": "AND-0138",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "algarrobo wood",
+    "img": "assets/anchors/p31_1.jpg"
+   },
+   {
+    "id": "APP-0289",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "fallen russet sprigs",
+    "img": "assets/anchors/p31_2.jpg"
+   },
+   {
+    "id": "AND-0018",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "sporangia",
+    "img": "assets/anchors/p31_3.jpg"
+   }
+  ],
+  "palette": [
+   "#735a2b",
+   "#35251b",
+   "#6679d4",
+   "#4a4e7e",
+   "#a98d68"
+  ],
+  "elements": [
+   "textura",
+   "línea",
+   "punto"
+  ],
+  "scheme": [
+   "análogo",
+   "complementario"
+  ]
+ },
+ {
+  "n": 36,
+  "p": 13,
+  "en": "Violet Lichen, Pine Road and Scorched Leaf",
+  "es": "Liquen violeta, camino de pinos y hoja chamuscada",
+  "strip": "assets/strips/panel-13.jpg",
+  "anchors": [
+   {
+    "id": "AND-0029",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "lichen under UV light",
+    "img": "assets/anchors/p13_0.jpg"
+   },
+   {
+    "id": "AND-0020",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "star-shaped trichomes",
+    "img": "assets/anchors/p13_1.jpg"
+   },
+   {
+    "id": "APP-0240",
+    "region": "Appalachia",
+    "framing": "paisaje",
+    "subject": "road under trees",
+    "img": "assets/anchors/p13_2.jpg"
+   },
+   {
+    "id": "APP-0024",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "scorched leaf",
+    "img": "assets/anchors/p13_3.jpg"
+   }
+  ],
+  "palette": [
+   "#49362b",
+   "#d77728",
+   "#796c5e",
+   "#7c2396",
+   "#bd9ec2"
+  ],
+  "elements": [
+   "forma",
+   "línea",
+   "patrón"
+  ],
+  "scheme": [
+   "monocromático",
+   "análogo"
+  ]
+ },
+ {
+  "n": 37,
+  "p": 11,
+  "en": "Bare Branches and Coiled Soil",
+  "es": "Ramas desnudas y espirales de suelo",
+  "strip": "assets/strips/panel-11.jpg",
+  "anchors": [
+   {
+    "id": "APP-0118",
+    "region": "Appalachia",
+    "framing": "planta",
+    "subject": "bare branches",
+    "img": "assets/anchors/p11_0.jpg"
+   },
+   {
+    "id": "AND-0144",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "wood fibers (green fluorescence)",
+    "img": "assets/anchors/p11_1.jpg"
+   },
+   {
+    "id": "APP-0202",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "spotted red leaf",
+    "img": "assets/anchors/p11_2.jpg"
+   },
+   {
+    "id": "AND-0098",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "coiled rings in soil (SEM)",
+    "img": "assets/anchors/p11_3.jpg"
+   }
+  ],
+  "palette": [
+   "#3b3630",
+   "#0f2a0b",
+   "#58616f",
+   "#794547",
+   "#7e94bc"
+  ],
+  "elements": [
+   "línea",
+   "patrón",
+   "textura"
+  ],
+  "scheme": [
+   "monocromático"
+  ]
+ },
+ {
+  "n": 38,
+  "p": 36,
+  "en": "Web, Valley and Orange Bark",
+  "es": "Telaraña, valle y corteza naranja",
+  "strip": "assets/strips/panel-36.jpg",
+  "anchors": [
+   {
+    "id": "AND-0042",
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "large sori",
+    "img": "assets/anchors/p36_0.jpg"
+   },
+   {
+    "id": "APP-0064",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "decaying bark",
+    "img": "assets/anchors/p36_1.jpg"
+   },
+   {
+    "id": "AND-0113",
+    "region": "Andes",
+    "framing": "paisaje",
+    "subject": "cloudy high plateau",
+    "img": "assets/anchors/p36_2.jpg"
+   },
+   {
+    "id": "APP-0022",
+    "region": "Appalachia",
+    "framing": "macro",
+    "subject": "spider web with insect",
+    "img": "assets/anchors/p36_3.jpg"
+   }
+  ],
+  "palette": [
+   "#444a1f",
+   "#201f0a",
+   "#787d6c",
+   "#ba6023",
+   "#bdbfc1"
+  ],
+  "elements": [
+   "forma",
+   "línea",
+   "punto"
+  ],
+  "scheme": [
+   "monocromático",
+   "análogo"
+  ]
+ }
+]
