@@ -104,14 +104,3 @@ footer{border-top:1px solid var(--line);padding:36px 28px;color:var(--mute);font
 .paper .page-h b,.paper .page-h span{display:block;white-space:nowrap;font-size:inherit;line-height:1.05}
 .paper .page-h span{font-weight:300}
 .paper .page-h{margin-bottom:22px}
-
-.filters{margin:26px 0 30px}
-.frow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:10px}
-.frow .fl{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);min-width:92px}
-button.tag,a.tag{background:none;font-family:inherit;cursor:pointer;transition:.2s}
-button.tag:hover,a.tag:hover{border-color:#7a7b77;color:#fff}
-button.tag.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.fstat{font-size:13px;color:var(--mute);margin-top:6px}
-.fstat button{background:none;border:0;color:var(--ink);text-decoration:underline;cursor:pointer;font:inherit;padding:0}
-.fnone{color:var(--mute);padding:30px 0}
-@media(max-width:820px){.frow .fl{min-width:100%}}
