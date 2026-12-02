@@ -1,4 +1,4 @@
-const VERSION=28;
+const VERSION=29;
 const T={
  en:{nav_panels:'Exhibition',nav_exh:'Concept',nav_proc:'Process',nav_about:'Authors',read_full:'Read the full text',sub:'Optical and Postoptical Explorations across the Andes and the Appalachians',when:'Exhibited December 1 to 3, 2026',where:'Cyma Rubin Visualization Gallery, D. H. Hill Jr. Library, NC State University',enter:'Explore the exhibition',
  h_exh:'Concept',lead:'Inter-paisajes is a wraparound installation that brings the landscapes and native plants of the Andes and the Appalachians into view together.',
