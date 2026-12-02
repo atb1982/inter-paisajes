@@ -30,8 +30,7 @@ steps:[
 ['Pair','Each panel starts from four real photographs, called anchors. We looked for combinations that mix the two ranges and several scales, and that share a color, a structure, or a design element. Together they build an impossible landscape.'],
 ['Transition','Generative artificial intelligence creates the images between one anchor and the next. The fourth anchor returns to the first, so every panel closes in a circle. The anchors are always real photographs. The transitions are imagined.'],
 ['Order','The thirty-eight panels were ordered with four rules: panoramic landscapes are spread through the sequence, panels that share photographs are kept apart, orange and green panels are not placed side by side, and panels with a similar dominant design element are separated.'],
-['Preview in VR','To test the images in 360 degrees before the installation, we built a VR preview of the gallery: a virtual room the size of the real one, with the panels wrapped around its wall. It runs in a web browser and in a VR headset.','https://atb1982.github.io/vr-preview/','Open the VR preview'],
-['Install','Each panel is made for the gallery’s 15,360 by 1,080 pixel screen, which wraps the whole room. There is no front or back and no fixed beginning.']],
+['Preview in VR','To test the images in 360 degrees before the installation, we built a VR preview of the gallery: a virtual room the size of the real one, with the panels wrapped around its wall. It runs in a web browser and in a VR headset.','https://atb1982.github.io/vr-preview/','Open the VR preview']],
 photos:'The photographs',photos_i:'Source photographs from the panels, from the Andes and the Appalachians.'},
 es:{h:'El proceso',intro:'De dos cordilleras a un círculo cerrado de imágenes: cómo se hicieron los paneles.',
 steps:[
@@ -40,8 +39,7 @@ steps:[
 ['Emparejar','Cada panel parte de cuatro fotografías reales, llamadas anclas. Buscamos combinaciones que mezclen las dos cordilleras y varias escalas, y que compartan un color, una estructura o un elemento de diseño. Juntas construyen un paisaje imposible.'],
 ['Generar transiciones','La inteligencia artificial generativa crea las imágenes entre un ancla y la siguiente. La cuarta ancla regresa a la primera, de modo que cada panel se cierra en círculo. Las anclas son siempre fotografías reales. Las transiciones son imaginadas.'],
 ['Ordenar','Los treinta y ocho paneles se ordenaron con cuatro reglas: los paisajes panorámicos se reparten a lo largo de la secuencia, los paneles que comparten fotografías se mantienen separados, los paneles naranja y verde no quedan juntos, y se separan los paneles con un elemento de diseño dominante similar.'],
-['Probar en realidad virtual','Para probar las imágenes en 360 grados antes de la instalación, creamos una vista previa en realidad virtual de la sala: un espacio virtual del tamaño del real, con los paneles envolviendo su pared. Funciona en un navegador web y en un visor de realidad virtual.','https://atb1982.github.io/vr-preview/','Abrir la vista previa en realidad virtual'],
-['Instalar','Cada panel está hecho para la pantalla de 15.360 por 1.080 píxeles de la sala, que envuelve todo el espacio. No hay frente ni atrás, ni un comienzo fijo.']],
+['Probar en realidad virtual','Para probar las imágenes en 360 grados antes de la instalación, creamos una vista previa en realidad virtual de la sala: un espacio virtual del tamaño del real, con los paneles envolviendo su pared. Funciona en un navegador web y en un visor de realidad virtual.','https://atb1982.github.io/vr-preview/','Abrir la vista previa en realidad virtual']],
 photos:'Las fotografías',photos_i:'Fotografías de origen de los paneles, Andes y Apalaches.'}};
 
 const ICONS=[
@@ -70,7 +68,7 @@ how:[['A room without a front','The screen runs all the way around the room. A p
 ['Silence','This first version has no sound. Sound is a direction we want to keep exploring in future versions.']],
 made:'How a panel is made',anch:'Four photographs',strip:'32 images around the room',ai:'7 AI-generated transitions',back:'7 transitions back to photograph 1',ring:'Seen from above',you:'you',
 cap:'The outlined frames are the four photographs; the frames between them were generated with AI. In the room, the last frame meets the first.',
-scroll:'Scroll sideways to see all 32 images.',photos:'Panels on the wall'},
+scroll:'Scroll sideways to see all 32 images.',photos:'Panels on the wall',madelink:'See how a panel is made'},
 es:{h:'En la galería',
 lead:'Inter-paisajes fue diseñada para la Cyma Rubin Visualization Gallery, una sala circular en el tercer piso de la Biblioteca D. H. Hill Jr. de NC State University. Ocho proyectores funcionan como una sola pantalla de 15.360 por 1.080 píxeles, que rodea al visitante por todos los lados.',
 link:'Más sobre la Cyma Rubin Visualization Gallery',
@@ -81,6 +79,8 @@ how:[['Una sala sin frente','La pantalla recorre toda la sala. Un panel no tiene
 ['Silencio','Esta primera versión no tiene sonido. El sonido es una línea que queremos seguir explorando en próximas versiones.']],
 made:'Cómo se hace un panel',anch:'Cuatro fotografías',strip:'32 imágenes alrededor de la sala',ai:'7 transiciones generadas con IA',back:'7 transiciones de regreso a la fotografía 1',ring:'Vista desde arriba',you:'tú',
 cap:'Los cuadros resaltados son las cuatro fotografías; los cuadros entre ellas se generaron con IA. En la sala, el último cuadro se une con el primero.',
-scroll:'Desplázate hacia los lados para ver las 32 imágenes.',photos:'Paneles en la pared'}};
+scroll:'Desplázate hacia los lados para ver las 32 imágenes.',photos:'Paneles en la pared',madelink:'Ver cómo se hace un panel'}};
 const ROOMPH=[[20,'room-20.jpg'],[27,'room-27.jpg'],[37,'room-37.jpg'],[24,'room-24.jpg']];
 const AUTHPH={en:'Andrés Téllez and Sandra Suárez-Quintero in the Cyma Rubin Visualization Gallery, December 2026.',es:'Andrés Téllez y Sandra Suárez-Quintero en la Cyma Rubin Visualization Gallery, diciembre de 2026.'};
+
+const DOORS={en:['The room and the 38 panels.','How the panels were made, from photographs to AI-generated transitions.','The question behind the work and the full exhibition text.'],es:['La sala y los 38 paneles.','Cómo se hicieron los paneles, de las fotografías a las transiciones generadas con IA.','La pregunta detrás de la obra y el texto completo de la exposición.']};

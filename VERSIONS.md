@@ -1,0 +1,34 @@
+# Version log
+
+Each published change to the site gets a version number. The current number appears in the footer of every page ("Version N" / "Versión N").
+
+To return to an earlier version, ask Claude to restore it by number. Version 25, the last version before the new structure (Exhibition page, shorter home page), is also kept in the branch `backup-v25`.
+
+| Version | Commit | Date | Change |
+| --- | --- | --- | --- |
+| 1 | 622758d | 2026-12-01 | Initial site: home, bilingual toggle, 38 panels in Option B order, panel pages |
+| 2 | 2fadd9b | 2026-12-01 | Add full exhibition text, About, Process pages and shared navigation |
+| 3 | ab65263 | 2026-12-01 | Light gray reading background, process icons, VR preview step, About portraits |
+| 4 | 7f3b2fc | 2026-12-01 | Add Sandra's black and white portrait to About |
+| 5 | c055855 | 2026-12-01 | Language-dependent title order and header brand |
+| 6 | 775ac0a | 2026-12-01 | Circular portraits on About |
+| 7 | 207f2f1 | 2026-12-01 | Light background #f0f4f9 |
+| 8 | 19fe7d3 | 2026-12-01 | Exhibition title on two lines, same size |
+| 9 | 16f8d2f | 2026-12-01 | Rename nav: Concept and Artists |
+| 10 | 409cc45 | 2026-12-01 | Reorder nav: Exhibition, Process, Concept, Authors |
+| 11 | cb93ca1 | 2026-12-01 | Filter panels by design element and color scheme |
+| 12 | c469cf3 | 2026-12-01 | Revert panel filters by element and scheme |
+| 13 | 348709b | 2026-12-01 | Add acknowledgements to Authors page |
+| 14 | 56e1952 | 2026-12-01 | Fix surname spelling in acknowledgements |
+| 15 | ce8d405 | 2026-12-01 | Cache-bust scripts and styles |
+| 16 | 6969963 | 2026-12-01 | Default language is English |
+| 17 | c410993 | 2026-12-01 | Link the catalog tool in the Catalog step |
+| 18 | 9de8784 | 2026-12-01 | Add top and bottom panel strips to the Concept page |
+| 19 | bfb8511 | 2026-12-01 | Solid header so hero strips no longer show through |
+| 20 | 60e930e | 2026-12-01 | Restore semi-transparent header |
+| 21 | 85e0c7a | 2026-12-02 | Add In the gallery section, panel illustration, and authors photo |
+| 22 | b3599c0 | 2026-12-02 | Use IMG_0084 as the authors photo |
+| 23 | 56b1372 | 2026-12-02 | Remove exhibition hours |
+| 24 | fbff6fe | 2026-12-02 | Rounds 1 and 2: past-tense dates, consistent labels, Spanish fixes, marked photographs, bilingual descriptions |
+| 25 | ae39806 | 2026-12-02 | Version 25: region fixes, SEM in Spanish, version number in footer (backup before the new structure) |
+| 26 | (this commit) | 2026-12-02 | New structure: Exhibition page with the room and the 38 panels; shorter home page with three doors; Concept moved to concept.html; "How a panel is made" moved to Process; step 7 removed |

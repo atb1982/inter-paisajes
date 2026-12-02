@@ -3,47 +3,26 @@
 <title>Inter-paisajes | Inter-landscapes</title>
 <meta name="description" content="A wraparound installation of the landscapes and native plants of the Andes and the Appalachians. Cyma Rubin Visualization Gallery, NC State University, December 1 to 3, 2026.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%230b0c0b%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%277%27 fill=%27none%27 stroke=%27%23ece9e1%27 stroke-width=%272.5%27/%3E%3C/svg%3E"><link rel="stylesheet" href="css/style.css?v=25"></head><body>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%230b0c0b%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%277%27 fill=%27none%27 stroke=%27%23ece9e1%27 stroke-width=%272.5%27/%3E%3C/svg%3E"><link rel="stylesheet" href="css/style.css?v=26"></head><body>
 <header class="top" id="hdr"></header>
 <section class="hero"><div class="rows" id="rows" aria-hidden="true"></div>
 <div class="title"><h1 id="h1"></h1>
-<p class="sub" data-i="sub"></p><p class="when" data-i="when"></p><a class="cta" href="#panels" data-i="enter"></a></div></section>
+<p class="sub" data-i="sub"></p><p class="when" data-i="when"></p><a class="cta" href="exhibition.html#panels" data-i="enter"></a></div></section>
 <section class="paper" id="exhibition"><div class="wrap">
 <h2 data-i="h_exh"></h2>
-<div class="cols"><p class="lead" id="q"></p><div><p id="p0"></p><a class="more" href="exhibition.html" data-i="read_full"></a></div></div>
+<div class="cols"><p class="lead" id="q"></p><div><p id="p0"></p><a class="more" href="concept.html" data-i="read_full"></a></div></div>
 <div class="facts"><div><span data-i="f_when"></span><b data-i="f_when_v" style="font-weight:400"></b></div><div><span data-i="f_where"></span><b data-i="f_where_v" style="font-weight:400"></b></div><div><span data-i="f_who"></span><b data-i="f_who_v" style="font-weight:400"></b></div></div>
 </div></section>
-<section class="dark" id="panels"><div class="wrap"><div id="room"></div><h2 data-i="h_pan"></h2><p class="intro" data-i="pan_intro"></p><div class="list" id="list"></div></div></section>
+<section class="dark doors"><div class="wrap"><div class="dgrid" id="doors"></div></div></section>
 <footer id="ftr"></footer>
-<script src="js/text.js?v=25"></script><script src="js/site.js?v=25"></script>
+<script src="js/text.js?v=26"></script><script src="js/site.js?v=26"></script>
 <script>
 let PANELS=[];
-function ringSVG(R){const cx=150,cy=150,r=96,seg=360/32,pt=(a,rr)=>[cx+rr*Math.cos(a*Math.PI/180),cy+rr*Math.sin(a*Math.PI/180)];
- let s='';for(let i=0;i<32;i++){const a0=-90+i*seg,a1=a0+seg-0.6,[x0,y0]=pt(a0,r),[x1,y1]=pt(a1,r);s+=`<path d="M${x0.toFixed(1)} ${y0.toFixed(1)}A${r} ${r} 0 0 1 ${x1.toFixed(1)} ${y1.toFixed(1)}" stroke="${RING[i]}" stroke-width="22" fill="none"/>`;}
- [0,8,16,24].forEach((f,k)=>{const a=-90+(f+.5)*seg,[x,y]=pt(a,r),[lx,ly]=pt(a,r+32);s+=`<path d="M${pt(a,r-13).map(v=>v.toFixed(1)).join(' ')}L${pt(a,r+13).map(v=>v.toFixed(1)).join(' ')}" stroke="#ece9e1" stroke-width="3"/><circle cx="${lx.toFixed(1)}" cy="${ly.toFixed(1)}" r="13" fill="#ece9e1"/><text x="${lx.toFixed(1)}" y="${(ly+5).toFixed(1)}" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0c0b">${k+1}</text>`;});
- const [ax,ay]=pt(-100,r-30),[bx,by]=pt(-62,r-30);s+=`<path d="M${ax.toFixed(1)} ${ay.toFixed(1)}A${r-30} ${r-30} 0 0 1 ${bx.toFixed(1)} ${by.toFixed(1)}" stroke="#8d8b84" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>`;
- s+=`<circle cx="150" cy="140" r="7" fill="#8d8b84"/><path d="M137 168q13-22 26 0" fill="#8d8b84"/><text x="150" y="190" text-anchor="middle" font-size="13" fill="#8d8b84">${R.you}</text>`;
- return `<svg viewBox="0 0 300 300" role="img" aria-label="${R.ring}"><defs><marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8d8b84"/></marker></defs>${s}</svg>`;}
-function roomHTML(){const R=ROOM[lang],P=PANELS,p1=P[0],byN=n=>P.find(x=>x.n===n);
- const anch=p1.anchors.map((a,k)=>`<div class="ma"><div class="mi"><img loading="lazy" src="${a.img}" alt="${subj(a)}"><span class="nb">${k+1}</span></div><span class="ml">${[t(a.region),t(a.framing)].filter(Boolean).join(' · ')}</span></div>`).join('');
- const cells=Array.from({length:32},(_,i)=>i%8===0?`<div class="c a"><span class="nb">${i/8+1}</span></div>`:`<div class="c"></div>`).join('');
- const br=[0,1,2,3].map(k=>`<div class="br" style="grid-column:${k*8+2} / span 7"><i></i><span>${k===3?R.back:R.ai}</span></div>`).join('');
- const ph=ROOMPH.map(([n,f])=>{const p=byN(n);return p?`<a class="rp" href="panel.html?n=${n}"><img loading="lazy" src="assets/installation/${f}" alt="${name(p)}"><span><b>${pad(n)}</b> ${name(p)}</span></a>`:''}).join('');
- return `<h2>${R.h}</h2>
- <figure class="rwide"><img src="assets/installation/room-38.jpg" alt="${R.wide}"><figcaption>${R.wide}</figcaption></figure>
- <div class="rcols"><div><p class="rlead">${R.lead}</p><a class="more" href="${CYMA}" target="_blank" rel="noopener">${R.link} ↗</a></div>
- <ol class="how">${R.how.map(([a,b])=>`<li><b>${a}</b><span>${b}</span></li>`).join('')}</ol></div>
- <figure class="made"><h3>${R.made}</h3>
-  <p class="mh">${R.anch}</p><div class="manch">${anch}</div>
-  <div class="mrow"><div class="mleft"><p class="mh">${R.strip}</p><div class="mscroll"><div class="mstrip" style="background-image:url(${p1.strip})">${cells}</div><div class="mbr">${br}</div></div><p class="hint">${R.scroll}</p></div>
-  <div class="mring"><p class="mh">${R.ring}</p>${ringSVG(R)}</div></div>
-  <figcaption><a href="panel.html?n=1">${pad(1)} ${name(p1)}</a>. ${R.cap}</figcaption></figure>
- <p class="mh">${R.photos}</p><div class="rphotos">${ph}</div>`;}
-
 window.render=function(){document.getElementById('h1').innerHTML=`<b>${BR[lang][0]}</b><br>${BR[lang][1]}`;document.title=BR[lang][0]+' | '+BR[lang][1];document.getElementById('q').textContent=TEXT[lang].q;document.getElementById('p0').textContent=TEXT[lang].p[0];
- const L=document.getElementById('list');if(!PANELS.length)return;
- document.getElementById('room').innerHTML=roomHTML();
- L.innerHTML=PANELS.map(p=>`<a class="card" href="panel.html?n=${p.n}"><div class="strip"><img loading="lazy" src="${p.strip}" alt="${name(p)}"></div><div class="meta"><span class="no">${pad(p.n)}</span><span class="nm">${name(p)}</span><span class="tags">${[...new Set(p.anchors.map(a=>a.region).filter(Boolean))].map(t).join(' · ')}</span></div></a>`).join('');
+ if(!PANELS.length)return;const D=DOORS[lang];
+ const img=[ 'assets/installation/room-38.jpg', PANELS[0].strip, 'assets/anchors/p04_3.jpg'];
+ const href=['exhibition.html','process.html','concept.html'],key=['nav_panels','nav_proc','nav_exh'];
+ document.getElementById('doors').innerHTML=[0,1,2].map(i=>`<a class="door" href="${href[i]}"><div class="dimg"><img loading="lazy" src="${img[i]}" alt=""></div><h3>${t(key[i])} →</h3><p>${D[i]}</p></a>`).join('');
 };
 load().then(d=>{PANELS=d;
  const pick=[0,5,10,15,20,25,30].map(i=>d[i]||d[0]);const R=document.getElementById('rows');
