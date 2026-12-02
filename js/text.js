@@ -56,3 +56,31 @@ const ICONS=[
 const ACK={
 en:['Acknowledgements','We thank the College of Design at NC State University for hosting Sandra Suárez-Quintero as a visiting scholar and Universidad Jorge Tadeo Lozano for its support through the Offices of the Vice Presidents for Academic and Administrative Affairs, the Faculty of Arts and Design, the Visual and Interactive Design Academic Area, and the PhD Program in Design, Art, and Science. We thank Germán Gómez Uribe and Javier Barbosa for providing us with images of the Andes, D.A. Restrepo-Quevedo for contributing to the project, and Amelia Téllez Hernández for being part of this process with us.'],
 es:['Agradecimientos','Agradecemos al College of Design de NC State University por acoger a Sandra Suárez-Quintero como Visiting Scholar y a la Universidad Jorge Tadeo Lozano por su apoyo a través de las Vicerrectorías Académica y Administrativa, la Facultad de Artes y Diseño, el Área Académica de Diseño Visual e Interactivo y el Doctorado en Diseño, Arte y Ciencia. Gracias a Germán Gómez Uribe y Javier Barbosa por proporcionarnos registros visuales de los Andes, a D.A. Restrepo-Quevedo por sus aportes al proyecto y a Amelia Téllez Hernández por acompañarnos.']};
+
+const CYMA='https://www.lib.ncsu.edu/spaces/visualization-studio';
+const RING=['#424836','#47472e','#414228','#4a522f','#586e3f','#5f8051','#6e936d','#779e7a','#79997b','#73966c','#738c4a','#7d8627','#96851e','#a57510','#b76a13','#b56815','#b3691c','#b86715','#925a17','#7c5526','#665849','#626d81','#677d9e','#718aaf','#7183a0','#7894bd','#6682a6','#586b7b','#485148','#40442b','#3f3f23','#3d3f24'];
+const ROOM={
+en:{h:'In the gallery',
+lead:'Inter-landscapes was designed for the Cyma Rubin Visualization Gallery, a circular room on the third floor of the D. H. Hill Jr. Library at NC State University. Eight projectors work together as a single display of 15,360 by 1,080 pixels, on a screen that surrounds visitors on every side.',
+link:'About the Cyma Rubin Visualization Gallery',
+wide:'Panel 38 in the Cyma Rubin Visualization Gallery, December 2026.',
+how:[['A room without a front','The screen runs all the way around the room. A panel has no beginning or end, so every visitor chooses where to start looking.'],
+['Four photographs, one panel','Each panel joins four real photographs from the Andes and the Appalachians, from landscapes to electron microscopy. Between each pair, seven images generated with AI imagine the passage from one to the next. The fourth photograph leads back to the first, so the panel closes in a circle.'],
+['Thirty seconds, then darkness','Each of the 38 panels stays on the wall for 30 seconds. Then the room goes completely dark for a moment before the next panel appears, a pause that refreshes the eyes and the memory. The full sequence lasts about 20 minutes.'],
+['Silence','This first version has no sound. Sound is a direction we want to keep exploring in future versions.']],
+made:'How a panel is made',anch:'Four photographs',strip:'32 images around the room',ai:'7 AI-generated transitions',back:'7 transitions back to photograph 1',ring:'Seen from above',you:'you',
+cap:'The outlined frames are the four photographs; the frames between them were generated with AI. In the room, the last frame meets the first.',
+scroll:'Scroll sideways to see all 32 images.',photos:'Panels on the wall'},
+es:{h:'En la galería',
+lead:'Inter-paisajes fue diseñada para la Cyma Rubin Visualization Gallery, una sala circular en el tercer piso de la D. H. Hill Jr. Library de NC State University. Ocho proyectores funcionan como una sola pantalla de 15.360 por 1.080 píxeles, que rodea al visitante por todos los lados.',
+link:'Más sobre la Cyma Rubin Visualization Gallery',
+wide:'El panel 38 en la Cyma Rubin Visualization Gallery, diciembre de 2026.',
+how:[['Una sala sin frente','La pantalla recorre toda la sala. Un panel no tiene principio ni fin, así que cada visitante elige por dónde empezar a mirar.'],
+['Cuatro fotografías, un panel','Cada panel une cuatro fotografías reales de los Andes y los Apalaches, del paisaje a la microscopía electrónica. Entre cada par, siete imágenes generadas con IA imaginan el paso de una a otra. La cuarta fotografía regresa a la primera, de modo que el panel se cierra en un círculo.'],
+['Treinta segundos y oscuridad','Cada uno de los 38 paneles permanece 30 segundos en la pared. Luego la sala queda completamente a oscuras por un instante antes de que aparezca el siguiente, una pausa que refresca los ojos y la memoria. La secuencia completa dura unos 20 minutos.'],
+['Silencio','Esta primera versión no tiene sonido. El sonido es una línea que queremos seguir explorando en próximas versiones.']],
+made:'Cómo se hace un panel',anch:'Cuatro fotografías',strip:'32 imágenes alrededor de la sala',ai:'7 transiciones generadas con IA',back:'7 transiciones de regreso a la fotografía 1',ring:'Vista desde arriba',you:'tú',
+cap:'Los cuadros resaltados son las cuatro fotografías; los cuadros entre ellas se generaron con IA. En la sala, el último cuadro se une con el primero.',
+scroll:'Desplázate hacia los lados para ver las 32 imágenes.',photos:'Paneles en la pared'}};
+const ROOMPH=[[20,'room-20.jpg'],[27,'room-27.jpg'],[37,'room-37.jpg'],[24,'room-24.jpg']];
+const AUTHPH={en:'Andrés Téllez and Sandra Suárez-Quintero in the Cyma Rubin Visualization Gallery, December 2026.',es:'Andrés Téllez y Sandra Suárez-Quintero en la Cyma Rubin Visualization Gallery, diciembre de 2026.'};
