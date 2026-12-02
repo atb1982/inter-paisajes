@@ -1,18 +1,24 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Process | Inter-paisajes</title>
+<meta name="description" content="Optical and Postoptical Explorations across the Andes and the Appalachians. An installation by Andrés Téllez and Sandra Suárez-Quintero, Cyma Rubin Visualization Gallery, NC State University, December 2026.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Inter-paisajes | Inter-landscapes">
+<meta property="og:title" content="Process | Inter-paisajes | Inter-landscapes"><meta property="og:description" content="Optical and Postoptical Explorations across the Andes and the Appalachians. An installation by Andrés Téllez and Sandra Suárez-Quintero, Cyma Rubin Visualization Gallery, NC State University, December 2026.">
+<meta property="og:image" content="https://atb1982.github.io/inter-paisajes/assets/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%230b0c0b%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%277%27 fill=%27none%27 stroke=%27%23ece9e1%27 stroke-width=%272.5%27/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=27"></head><body>
+<link rel="stylesheet" href="css/style.css?v=28"></head><body>
 <header class="top" id="hdr"></header>
 <section class="paper"><div class="wrap page"><h2 data-i="nav_proc"></h2><div class="prose"><p class="lead" id="intro"></p></div><div class="steps" id="steps"></div></div></section>
 <section class="dark" id="made"><div class="wrap" id="madew"></div></section>
+<section class="paper" id="tech"><div class="wrap"><h2 id="th"></h2><p class="lead tlead" id="ti"></p><div class="tgrid" id="tg"></div></div></section>
 <section class="dark"><div class="wrap"><h2 id="ph"></h2><p class="intro" id="pi"></p><div class="mosaic" id="mos"></div></div></section>
 <footer id="ftr"></footer>
-<script src="js/text.js?v=27"></script><script src="js/site.js?v=27"></script><script src="js/room.js?v=27"></script>
+<script src="js/text.js?v=28"></script><script src="js/site.js?v=28"></script><script src="js/room.js?v=28"></script>
 <script>
 let PANELS=[];
-window.render=function(){const X=PROC[lang];document.title=X.h+' | '+brand();
+window.render=function(){const X=PROC[lang],TT=TECH[lang];document.getElementById('th').textContent=TT.h;document.getElementById('ti').textContent=TT.intro;document.getElementById('tg').innerHTML=TT.items.map(([a,b])=>`<div><h3>${a}</h3><p>${b}</p></div>`).join('');document.title=X.h+' | '+brand();
  document.getElementById('intro').textContent=X.intro;
  document.getElementById('steps').innerHTML=X.steps.map((s,i)=>`<div class="step"><div class="ico">${ICONS[i]}</div><div><div class="num">${pad(i+1)}</div><h3>${s[0]}</h3><p>${s[1]}</p>${s[2]?`<a class="more" href="${s[2]}" target="_blank" rel="noopener">${s[3]} →</a>`:''}</div></div>`).join('');
  document.getElementById('ph').textContent=X.photos;document.getElementById('pi').textContent=X.photos_i;

@@ -191,3 +191,22 @@ footer{border-top:1px solid var(--line);padding:36px 28px;color:var(--mute);font
 .vimg .pa{position:absolute;top:0;bottom:0;width:3.125%;outline:3px solid var(--ink);outline-offset:-3px}
 .vhint{text-align:center;color:var(--mute);font-size:13px;margin-top:18px;padding:0 28px}
 .ovbtn+.hint{margin-top:14px}
+
+footer .f2{margin-top:8px;font-size:12px;letter-spacing:.06em}
+footer a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.tlead{max-width:760px;margin-bottom:44px}
+.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:40px 56px}
+.tgrid h3{font-size:22px;font-weight:400;margin-bottom:10px}
+.tgrid p{line-height:1.7}
+.cite{font-size:15px;line-height:1.65;margin-bottom:14px;padding-left:22px;text-indent:-22px}
+.vtog{display:flex;gap:0;margin:-14px 0 30px}
+.vtog button{background:none;border:1px solid var(--line);color:var(--mute);font:inherit;font-size:12px;letter-spacing:.2em;text-transform:uppercase;padding:8px 16px;cursor:pointer}
+.vtog button+button{border-left:0}
+.vtog button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 18px}
+.gcard{display:block;color:var(--ink)}
+.gcard .ov{gap:3px}.gcard .ovr .nb{display:none}.gcard .ovr .pa{outline-width:1.5px;outline-offset:-1.5px}
+.gno{display:block;font-size:11px;letter-spacing:.2em;color:var(--mute);margin-top:10px}
+.gnm{display:block;font-size:15px;margin-top:2px;line-height:1.35}
+.gcard:hover .ovr{filter:brightness(1.1)}
+@media(max-width:820px){.tgrid{grid-template-columns:1fr}.pgrid{grid-template-columns:1fr 1fr}}

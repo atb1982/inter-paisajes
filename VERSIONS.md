@@ -32,4 +32,5 @@ To return to an earlier version, ask Claude to restore it by number. Version 25,
 | 24 | fbff6fe | 2026-12-02 | Rounds 1 and 2: past-tense dates, consistent labels, Spanish fixes, marked photographs, bilingual descriptions |
 | 25 | ae39806 | 2026-12-02 | Version 25: region fixes, SEM in Spanish, version number in footer (backup before the new structure) |
 | 26 | 8709040 | 2026-12-02 | New structure: Exhibition page with the room and the 38 panels; shorter home page with three doors; Concept moved to concept.html; "How a panel is made" moved to Process; step 7 removed |
-| 27 | (this commit) | 2026-12-02 | Home button reads "Explore the exhibition"; panel pages show the whole panel at a glance, and open a full-size looping viewer on click |
+| 27 | d3352ca | 2026-12-02 | Home button reads "Explore the exhibition"; panel pages show the whole panel at a glance, and open a full-size looping viewer on click |
+| 28 | (this commit) | 2026-12-02 | Round 4: Technology and AI on Process; footer with contact, short link, reuse note and citation link; How to cite on Authors; link previews; ?lang=es links; grid view of the panels |
