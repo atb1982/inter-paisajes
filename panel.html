@@ -2,11 +2,11 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Panel | Inter-paisajes</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%230b0c0b%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%277%27 fill=%27none%27 stroke=%27%23ece9e1%27 stroke-width=%272.5%27/%3E%3C/svg%3E"><link rel="stylesheet" href="css/style.css?v=20261202e"></head><body>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%230b0c0b%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%277%27 fill=%27none%27 stroke=%27%23ece9e1%27 stroke-width=%272.5%27/%3E%3C/svg%3E"><link rel="stylesheet" href="css/style.css?v=20261202f"></head><body>
 <header class="top" id="hdr"></header>
 <main class="wrap dwrap" id="m"></main>
 <footer id="ftr"></footer>
-<script src="js/site.js?v=20261202e"></script>
+<script src="js/site.js?v=20261202f"></script>
 <script>
 let PANELS=[];const N=+(new URLSearchParams(location.search).get('n')||1);
 window.render=function(){
@@ -15,10 +15,10 @@ window.render=function(){
  const fr=a=>[a.region&&t(a.region),a.framing&&t(a.framing)].filter(Boolean).join(' · ');
  document.getElementById('m').innerHTML=`<a class="back" href="./#panels">← ${t('back')}</a>
  <div class="dtitle">${name(p)}</div><div class="dnum">${t('panel')} ${pad(p.n)} / ${PANELS.length}</div>
- <div class="scroller"><img src="${p.strip}" alt="${name(p)}"></div><p class="hint">${t('hint')}</p>
- <div class="anchors">${p.anchors.map(a=>`<figure><img src="${a.img}" alt="" loading="lazy"><figcaption><span>${fr(a)}</span>${a.subject||''}</figcaption></figure>`).join('')}</div>
+ <div class="scroller"><div class="pstrip"><img src="${p.strip}" alt="${name(p)}">${[0,1,2,3].map(k=>`<span class="pa" style="left:${k*25}%"><span class="nb">${k+1}</span></span>`).join('')}</div></div><p class="hint">${t('legend')} ${t('hint')}</p>
+ <div class="anchors">${p.anchors.map((a,k)=>`<figure><div class="ai"><img src="${a.img}" alt="${subj(a)}" loading="lazy"><span class="nb">${k+1}</span></div><figcaption><span>${fr(a)}</span>${subj(a)}</figcaption></figure>`).join('')}</div>
+ <p class="hint fdef">${t('framedef')}</p>
  <div class="chips"><span class="tag" style="border:0;padding-left:0">${t('colors')}</span>${p.palette.map(c=>`<i class="chip" style="background:${c}" title="${c}"></i>`).join('')}</div>
- <div class="chips"><span class="tag" style="border:0;padding-left:0">${t('elems')}</span>${p.elements.map(e=>`<span class="tag">${t(e)}</span>`).join('')}<span class="tag" style="border:0;margin-left:14px">${t('scheme')}</span>${p.scheme.map(e=>`<span class="tag">${t(e)}</span>`).join('')}</div>
  <div class="pn"><a href="panel.html?n=${pv.n}">← ${t('prev')} · ${name(pv)}</a><a href="panel.html?n=${nx.n}">${name(nx)} · ${t('next')} →</a></div>`;
 };
 load().then(d=>{PANELS=d;apply();});apply();

@@ -3,7 +3,7 @@
 <title>Inter-paisajes | Inter-landscapes</title>
 <meta name="description" content="A wraparound installation of the landscapes and native plants of the Andes and the Appalachians. Cyma Rubin Visualization Gallery, NC State University, December 1 to 3, 2026.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%230b0c0b%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%277%27 fill=%27none%27 stroke=%27%23ece9e1%27 stroke-width=%272.5%27/%3E%3C/svg%3E"><link rel="stylesheet" href="css/style.css?v=20261202e"></head><body>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%230b0c0b%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%277%27 fill=%27none%27 stroke=%27%23ece9e1%27 stroke-width=%272.5%27/%3E%3C/svg%3E"><link rel="stylesheet" href="css/style.css?v=20261202f"></head><body>
 <header class="top" id="hdr"></header>
 <section class="hero"><div class="rows" id="rows" aria-hidden="true"></div>
 <div class="title"><h1 id="h1"></h1>
@@ -15,7 +15,7 @@
 </div></section>
 <section class="dark" id="panels"><div class="wrap"><div id="room"></div><h2 data-i="h_pan"></h2><p class="intro" data-i="pan_intro"></p><div class="list" id="list"></div></div></section>
 <footer id="ftr"></footer>
-<script src="js/text.js?v=20261202e"></script><script src="js/site.js?v=20261202e"></script>
+<script src="js/text.js?v=20261202f"></script><script src="js/site.js?v=20261202f"></script>
 <script>
 let PANELS=[];
 function ringSVG(R){const cx=150,cy=150,r=96,seg=360/32,pt=(a,rr)=>[cx+rr*Math.cos(a*Math.PI/180),cy+rr*Math.sin(a*Math.PI/180)];
@@ -25,7 +25,7 @@ function ringSVG(R){const cx=150,cy=150,r=96,seg=360/32,pt=(a,rr)=>[cx+rr*Math.c
  s+=`<circle cx="150" cy="140" r="7" fill="#8d8b84"/><path d="M137 168q13-22 26 0" fill="#8d8b84"/><text x="150" y="190" text-anchor="middle" font-size="13" fill="#8d8b84">${R.you}</text>`;
  return `<svg viewBox="0 0 300 300" role="img" aria-label="${R.ring}"><defs><marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8d8b84"/></marker></defs>${s}</svg>`;}
 function roomHTML(){const R=ROOM[lang],P=PANELS,p1=P[0],byN=n=>P.find(x=>x.n===n);
- const anch=p1.anchors.map((a,k)=>`<div class="ma"><div class="mi"><img loading="lazy" src="${a.img}" alt="${a.subject||''}"><span class="nb">${k+1}</span></div><span class="ml">${[t(a.region),t(a.framing)].filter(Boolean).join(' · ')}</span></div>`).join('');
+ const anch=p1.anchors.map((a,k)=>`<div class="ma"><div class="mi"><img loading="lazy" src="${a.img}" alt="${subj(a)}"><span class="nb">${k+1}</span></div><span class="ml">${[t(a.region),t(a.framing)].filter(Boolean).join(' · ')}</span></div>`).join('');
  const cells=Array.from({length:32},(_,i)=>i%8===0?`<div class="c a"><span class="nb">${i/8+1}</span></div>`:`<div class="c"></div>`).join('');
  const br=[0,1,2,3].map(k=>`<div class="br" style="grid-column:${k*8+2} / span 7"><i></i><span>${k===3?R.back:R.ai}</span></div>`).join('');
  const ph=ROOMPH.map(([n,f])=>{const p=byN(n);return p?`<a class="rp" href="panel.html?n=${n}"><img loading="lazy" src="assets/installation/${f}" alt="${name(p)}"><span><b>${pad(n)}</b> ${name(p)}</span></a>`:''}).join('');

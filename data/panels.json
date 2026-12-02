@@ -10,29 +10,33 @@
     "id": "APP-0243",
     "region": "Appalachia",
     "framing": "paisaje",
-    "subject": "",
-    "img": "assets/anchors/p04_0.jpg"
+    "subject": "rocky slope with pines",
+    "img": "assets/anchors/p04_0.jpg",
+    "subject_es": "ladera rocosa con pinos"
    },
    {
     "id": "AND-0024",
     "region": "Andes",
     "framing": "micro",
-    "subject": "",
-    "img": "assets/anchors/p04_1.jpg"
+    "subject": "scales on a leaf",
+    "img": "assets/anchors/p04_1.jpg",
+    "subject_es": "escamas sobre una hoja"
    },
    {
     "id": "APP-0010",
     "region": "Appalachia",
     "framing": "macro",
-    "subject": "",
-    "img": "assets/anchors/p04_2.jpg"
+    "subject": "red and green leaf with vein",
+    "img": "assets/anchors/p04_2.jpg",
+    "subject_es": "hoja roja y verde con nervadura"
    },
    {
     "id": "APP-0244",
     "region": "Appalachia",
     "framing": "paisaje",
-    "subject": "",
-    "img": "assets/anchors/p04_3.jpg"
+    "subject": "Blue Ridge Mountains",
+    "img": "assets/anchors/p04_3.jpg",
+    "subject_es": "montañas Blue Ridge"
    }
   ],
   "palette": [
@@ -63,29 +67,33 @@
     "id": "APP-0190",
     "region": "Appalachia",
     "framing": "planta",
-    "subject": "",
-    "img": "assets/anchors/p05_0.jpg"
+    "subject": "lichen on trunk",
+    "img": "assets/anchors/p05_0.jpg",
+    "subject_es": "liquen en un tronco"
    },
    {
     "id": "AND-0003",
     "region": "Andes",
     "framing": "micro",
-    "subject": "",
-    "img": "assets/anchors/p05_1.jpg"
+    "subject": "star-shaped trichomes",
+    "img": "assets/anchors/p05_1.jpg",
+    "subject_es": "tricomas estrellados"
    },
    {
     "id": "APP-0180",
     "region": "Appalachia",
     "framing": "macro",
-    "subject": "",
-    "img": "assets/anchors/p05_2.jpg"
+    "subject": "turkey tail",
+    "img": "assets/anchors/p05_2.jpg",
+    "subject_es": "cola de pavo"
    },
    {
     "id": "AND-0002",
     "region": "Andes",
     "framing": "micro",
-    "subject": "",
-    "img": "assets/anchors/p05_3.jpg"
+    "subject": "droplet on hairy leaf",
+    "img": "assets/anchors/p05_3.jpg",
+    "subject_es": "gota sobre una hoja vellosa"
    }
   ],
   "palette": [
@@ -117,28 +125,32 @@
     "region": "Andes",
     "framing": "macro",
     "subject": "dried specimen on leaf",
-    "img": "assets/anchors/p35_0.jpg"
+    "img": "assets/anchors/p35_0.jpg",
+    "subject_es": "espécimen seco sobre una hoja"
    },
    {
     "id": "APP-0268",
     "region": "Appalachia",
     "framing": "paisaje",
     "subject": "forest with leaf litter and shadows",
-    "img": "assets/anchors/p35_1.jpg"
+    "img": "assets/anchors/p35_1.jpg",
+    "subject_es": "bosque con hojarasca y sombras"
    },
    {
     "id": "APP-0001",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "wood splinters on soil",
-    "img": "assets/anchors/p35_2.jpg"
+    "img": "assets/anchors/p35_2.jpg",
+    "subject_es": "astillas de madera en el suelo"
    },
    {
     "id": "APP-0193",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "red maple leaf",
-    "img": "assets/anchors/p35_3.jpg"
+    "img": "assets/anchors/p35_3.jpg",
+    "subject_es": "hoja de arce rojo"
    }
   ],
   "palette": [
@@ -170,28 +182,32 @@
     "region": "Appalachia",
     "framing": "macro",
     "subject": "crustose lichen",
-    "img": "assets/anchors/p23_0.jpg"
+    "img": "assets/anchors/p23_0.jpg",
+    "subject_es": "liquen costroso"
    },
    {
     "id": "AND-0019",
     "region": "Andes",
     "framing": "micro",
     "subject": "sporangia",
-    "img": "assets/anchors/p23_1.jpg"
+    "img": "assets/anchors/p23_1.jpg",
+    "subject_es": "esporangios"
    },
    {
     "id": "APP-0019",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "green leaf with dots",
-    "img": "assets/anchors/p23_2.jpg"
+    "img": "assets/anchors/p23_2.jpg",
+    "subject_es": "hoja verde con puntos"
    },
    {
     "id": "AND-0026",
     "region": "Andes",
     "framing": "micro",
     "subject": "lichen surface",
-    "img": "assets/anchors/p23_3.jpg"
+    "img": "assets/anchors/p23_3.jpg",
+    "subject_es": "superficie de liquen"
    }
   ],
   "palette": [
@@ -222,28 +238,32 @@
     "region": "Appalachia",
     "framing": "paisaje",
     "subject": "river and sloping rock",
-    "img": "assets/anchors/p26_0.jpg"
+    "img": "assets/anchors/p26_0.jpg",
+    "subject_es": "río y roca inclinada"
    },
    {
     "id": "APP-0278",
     "region": "Appalachia",
     "framing": "paisaje",
     "subject": "rapids with rocks and branches",
-    "img": "assets/anchors/p26_1.jpg"
+    "img": "assets/anchors/p26_1.jpg",
+    "subject_es": "rápidos con rocas y ramas"
    },
    {
     "id": "AND-0112",
     "region": "Andes",
     "framing": "paisaje",
     "subject": "Andean lake (Cucunubá)",
-    "img": "assets/anchors/p26_2.jpg"
+    "img": "assets/anchors/p26_2.jpg",
+    "subject_es": "laguna andina (Cucunubá)"
    },
    {
     "id": "AND-0115",
     "region": "Andes",
     "framing": "paisaje",
     "subject": "Tominé reservoir",
-    "img": "assets/anchors/p26_3.jpg"
+    "img": "assets/anchors/p26_3.jpg",
+    "subject_es": "embalse de Tominé"
    }
   ],
   "palette": [
@@ -274,29 +294,33 @@
     "id": "None",
     "region": "",
     "framing": "macro",
-    "subject": "",
-    "img": "assets/anchors/p03_0.jpg"
+    "subject": "red-stained fibers",
+    "img": "assets/anchors/p03_0.jpg",
+    "subject_es": "fibras teñidas de rojo"
    },
    {
     "id": "AND-0135",
     "region": "Andes",
     "framing": "micro",
     "subject": "wood grain (backlit)",
-    "img": "assets/anchors/p03_1.jpg"
+    "img": "assets/anchors/p03_1.jpg",
+    "subject_es": "veta de madera (a contraluz)"
    },
    {
     "id": "None",
-    "region": "",
-    "framing": "",
-    "subject": "",
-    "img": "assets/anchors/p03_2.jpg"
+    "region": "Andes",
+    "framing": "micro",
+    "subject": "wood tissue (fluorescence)",
+    "img": "assets/anchors/p03_2.jpg",
+    "subject_es": "tejido de madera (fluorescencia)"
    },
    {
     "id": "AND-0009",
     "region": "Andes",
-    "framing": "",
+    "framing": "micro",
     "subject": "stem with trichomes",
-    "img": "assets/anchors/p03_3.jpg"
+    "img": "assets/anchors/p03_3.jpg",
+    "subject_es": "tallo con tricomas"
    }
   ],
   "palette": [
@@ -326,29 +350,33 @@
     "id": "APP-0135",
     "region": "Appalachia",
     "framing": "planta",
-    "subject": "",
-    "img": "assets/anchors/p02_0.jpg"
+    "subject": "red maple canopy",
+    "img": "assets/anchors/p02_0.jpg",
+    "subject_es": "dosel de arce rojo"
    },
    {
     "id": "None",
     "region": "",
     "framing": "macro",
-    "subject": "",
-    "img": "assets/anchors/p02_1.jpg"
+    "subject": "bright green leaves",
+    "img": "assets/anchors/p02_1.jpg",
+    "subject_es": "hojas de verde intenso"
    },
    {
     "id": "APP-0145",
     "region": "Appalachia",
-    "framing": "micro",
-    "subject": "",
-    "img": "assets/anchors/p02_2.jpg"
+    "framing": "macro",
+    "subject": "backlit oak leaves",
+    "img": "assets/anchors/p02_2.jpg",
+    "subject_es": "hojas de roble a contraluz"
    },
    {
     "id": "AND-0001",
     "region": "Andes",
-    "framing": "",
+    "framing": "micro",
     "subject": "leaf surface with veins",
-    "img": "assets/anchors/p02_3.jpg"
+    "img": "assets/anchors/p02_3.jpg",
+    "subject_es": "superficie de hoja con nervaduras"
    }
   ],
   "palette": [
@@ -379,29 +407,33 @@
     "id": "APP-0196",
     "region": "Appalachia",
     "framing": "planta",
-    "subject": "",
-    "img": "assets/anchors/p09_0.jpg"
+    "subject": "broken trunk against sky",
+    "img": "assets/anchors/p09_0.jpg",
+    "subject_es": "tronco quebrado contra el cielo"
    },
    {
     "id": "APP-0124",
     "region": "Appalachia",
     "framing": "planta",
-    "subject": "",
-    "img": "assets/anchors/p09_1.jpg"
+    "subject": "hanging vine against sky",
+    "img": "assets/anchors/p09_1.jpg",
+    "subject_es": "enredadera colgante contra el cielo"
    },
    {
     "id": "APP-0119",
     "region": "Appalachia",
     "framing": "paisaje",
-    "subject": "",
-    "img": "assets/anchors/p09_2.jpg"
+    "subject": "autumn hillside with conifers",
+    "img": "assets/anchors/p09_2.jpg",
+    "subject_es": "ladera otoñal con coníferas"
    },
    {
     "id": "APP-0118",
     "region": "Appalachia",
     "framing": "planta",
-    "subject": "",
-    "img": "assets/anchors/p09_3.jpg"
+    "subject": "bare branches",
+    "img": "assets/anchors/p09_3.jpg",
+    "subject_es": "ramas desnudas"
    }
   ],
   "palette": [
@@ -432,29 +464,33 @@
     "id": "AND-0012",
     "region": "Andes",
     "framing": "micro",
-    "subject": "",
-    "img": "assets/anchors/p06_0.jpg"
+    "subject": "sori on frond",
+    "img": "assets/anchors/p06_0.jpg",
+    "subject_es": "soros en una fronda"
    },
    {
     "id": "APP-0133",
     "region": "Appalachia",
     "framing": "macro",
-    "subject": "",
-    "img": "assets/anchors/p06_1.jpg"
+    "subject": "dry leaf with white crust",
+    "img": "assets/anchors/p06_1.jpg",
+    "subject_es": "hoja seca con costra blanca"
    },
    {
     "id": "AND-0029",
     "region": "Andes",
     "framing": "micro",
-    "subject": "",
-    "img": "assets/anchors/p06_2.jpg"
+    "subject": "lichen under UV light",
+    "img": "assets/anchors/p06_2.jpg",
+    "subject_es": "liquen bajo luz ultravioleta"
    },
    {
     "id": "APP-0161",
     "region": "Appalachia",
     "framing": "macro",
-    "subject": "",
-    "img": "assets/anchors/p06_3.jpg"
+    "subject": "yellow leaf with hole",
+    "img": "assets/anchors/p06_3.jpg",
+    "subject_es": "hoja amarilla con un agujero"
    }
   ],
   "palette": [
@@ -486,28 +522,32 @@
     "region": "Appalachia",
     "framing": "macro",
     "subject": "fallen russet sprigs",
-    "img": "assets/anchors/p25_0.jpg"
+    "img": "assets/anchors/p25_0.jpg",
+    "subject_es": "ramitas rojizas caídas"
    },
    {
     "id": "APP-0283",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "moss on bark",
-    "img": "assets/anchors/p25_1.jpg"
+    "img": "assets/anchors/p25_1.jpg",
+    "subject_es": "musgo sobre corteza"
    },
    {
     "id": "APP-0286",
     "region": "Appalachia",
     "framing": "paisaje",
     "subject": "fern-covered branch over the river",
-    "img": "assets/anchors/p25_2.jpg"
+    "img": "assets/anchors/p25_2.jpg",
+    "subject_es": "rama cubierta de helechos sobre el río"
    },
    {
     "id": "APP-0277",
     "region": "Appalachia",
     "framing": "planta",
     "subject": "water and mossy rock",
-    "img": "assets/anchors/p25_3.jpg"
+    "img": "assets/anchors/p25_3.jpg",
+    "subject_es": "agua y roca con musgo"
    }
   ],
   "palette": [
@@ -538,28 +578,32 @@
     "region": "Appalachia",
     "framing": "macro",
     "subject": "red maple leaf",
-    "img": "assets/anchors/p22_0.jpg"
+    "img": "assets/anchors/p22_0.jpg",
+    "subject_es": "hoja de arce rojo"
    },
    {
     "id": "APP-0178",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "pine seedling",
-    "img": "assets/anchors/p22_1.jpg"
+    "img": "assets/anchors/p22_1.jpg",
+    "subject_es": "plántula de pino"
    },
    {
     "id": "AND-0020",
     "region": "Andes",
     "framing": "micro",
     "subject": "star-shaped trichomes",
-    "img": "assets/anchors/p22_2.jpg"
+    "img": "assets/anchors/p22_2.jpg",
+    "subject_es": "tricomas estrellados"
    },
    {
     "id": "APP-0039",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "flower stamens",
-    "img": "assets/anchors/p22_3.jpg"
+    "img": "assets/anchors/p22_3.jpg",
+    "subject_es": "estambres de flor"
    }
   ],
   "palette": [
@@ -591,28 +635,32 @@
     "region": "Appalachia",
     "framing": "paisaje",
     "subject": "rocky slope with pines",
-    "img": "assets/anchors/p27_0.jpg"
+    "img": "assets/anchors/p27_0.jpg",
+    "subject_es": "ladera rocosa con pinos"
    },
    {
     "id": "APP-0007",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "succulent rosette",
-    "img": "assets/anchors/p27_1.jpg"
+    "img": "assets/anchors/p27_1.jpg",
+    "subject_es": "roseta suculenta"
    },
    {
     "id": "AND-0152",
     "region": "Andes",
     "framing": "paisaje",
     "subject": "páramo with flowering frailejones (Guasca)",
-    "img": "assets/anchors/p27_2.jpg"
+    "img": "assets/anchors/p27_2.jpg",
+    "subject_es": "páramo con frailejones en flor (Guasca)"
    },
    {
     "id": "AND-0004",
     "region": "Andes",
     "framing": "micro",
     "subject": "moss leaf",
-    "img": "assets/anchors/p27_3.jpg"
+    "img": "assets/anchors/p27_3.jpg",
+    "subject_es": "hoja de musgo"
    }
   ],
   "palette": [
@@ -644,28 +692,32 @@
     "region": "Appalachia",
     "framing": "planta",
     "subject": "multicolor leaves and trunk",
-    "img": "assets/anchors/p15_0.jpg"
+    "img": "assets/anchors/p15_0.jpg",
+    "subject_es": "hojas multicolores y tronco"
    },
    {
     "id": "AND-0134",
     "region": "Andes",
     "framing": "micro",
     "subject": "red-stained fibers (40x)",
-    "img": "assets/anchors/p15_1.jpg"
+    "img": "assets/anchors/p15_1.jpg",
+    "subject_es": "fibras teñidas de rojo (40x)"
    },
    {
     "id": "APP-0201",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "spotted red leaf",
-    "img": "assets/anchors/p15_2.jpg"
+    "img": "assets/anchors/p15_2.jpg",
+    "subject_es": "hoja roja moteada"
    },
    {
     "id": "AND-0010",
     "region": "Andes",
     "framing": "micro",
     "subject": "droplet on hairy leaf",
-    "img": "assets/anchors/p15_3.jpg"
+    "img": "assets/anchors/p15_3.jpg",
+    "subject_es": "gota sobre una hoja vellosa"
    }
   ],
   "palette": [
@@ -697,28 +749,32 @@
     "region": "Appalachia",
     "framing": "macro",
     "subject": "red leaves on branch",
-    "img": "assets/anchors/p17_0.jpg"
+    "img": "assets/anchors/p17_0.jpg",
+    "subject_es": "hojas rojas en una rama"
    },
    {
     "id": "AND-0109",
     "region": "Andes",
     "framing": "paisaje",
     "subject": "branch over mist",
-    "img": "assets/anchors/p17_1.jpg"
+    "img": "assets/anchors/p17_1.jpg",
+    "subject_es": "rama sobre la niebla"
    },
    {
     "id": "APP-0021",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "bark with spider web",
-    "img": "assets/anchors/p17_2.jpg"
+    "img": "assets/anchors/p17_2.jpg",
+    "subject_es": "corteza con telaraña"
    },
    {
     "id": "AND-0014",
     "region": "Andes",
     "framing": "micro",
     "subject": "fern sori",
-    "img": "assets/anchors/p17_3.jpg"
+    "img": "assets/anchors/p17_3.jpg",
+    "subject_es": "soros de helecho"
    }
   ],
   "palette": [
@@ -750,28 +806,32 @@
     "region": "Andes",
     "framing": "micro",
     "subject": "foliose lichen",
-    "img": "assets/anchors/p28_0.jpg"
+    "img": "assets/anchors/p28_0.jpg",
+    "subject_es": "liquen foliáceo"
    },
    {
     "id": "APP-0017",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "seed head with threads",
-    "img": "assets/anchors/p28_1.jpg"
+    "img": "assets/anchors/p28_1.jpg",
+    "subject_es": "cabezuela de semillas con hilos"
    },
    {
     "id": "AND-0027",
     "region": "Andes",
     "framing": "micro",
     "subject": "fruticose lichen",
-    "img": "assets/anchors/p28_2.jpg"
+    "img": "assets/anchors/p28_2.jpg",
+    "subject_es": "liquen fruticoso"
    },
    {
     "id": "APP-0028",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "dry fern sori",
-    "img": "assets/anchors/p28_3.jpg"
+    "img": "assets/anchors/p28_3.jpg",
+    "subject_es": "soros secos de helecho"
    }
   ],
   "palette": [
@@ -803,28 +863,32 @@
     "region": "Appalachia",
     "framing": "macro",
     "subject": "green leaf with pink vein",
-    "img": "assets/anchors/p10_0.jpg"
+    "img": "assets/anchors/p10_0.jpg",
+    "subject_es": "hoja verde con nervadura rosada"
    },
    {
     "id": "AND-0113",
     "region": "Andes",
     "framing": "paisaje",
     "subject": "cloudy high plateau",
-    "img": "assets/anchors/p10_1.jpg"
+    "img": "assets/anchors/p10_1.jpg",
+    "subject_es": "altiplano nublado"
    },
    {
     "id": "APP-0085",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "hairy stem",
-    "img": "assets/anchors/p10_2.jpg"
+    "img": "assets/anchors/p10_2.jpg",
+    "subject_es": "tallo velloso"
    },
    {
     "id": "AND-0124",
     "region": "Andes",
     "framing": "micro",
     "subject": "pineapple fiber in profile (SEM)",
-    "img": "assets/anchors/p10_3.jpg"
+    "img": "assets/anchors/p10_3.jpg",
+    "subject_es": "fibra de piña de perfil (MEB)"
    }
   ],
   "palette": [
@@ -856,28 +920,32 @@
     "region": "Andes",
     "framing": "micro",
     "subject": "wood tissue (fluorescence)",
-    "img": "assets/anchors/p37_0.jpg"
+    "img": "assets/anchors/p37_0.jpg",
+    "subject_es": "tejido de madera (fluorescencia)"
    },
    {
     "id": "APP-0103",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "reticulate dry leaf",
-    "img": "assets/anchors/p37_1.jpg"
+    "img": "assets/anchors/p37_1.jpg",
+    "subject_es": "hoja seca reticulada"
    },
    {
     "id": "AND-0016",
     "region": "Andes",
     "framing": "micro",
     "subject": "sori on frond",
-    "img": "assets/anchors/p37_2.jpg"
+    "img": "assets/anchors/p37_2.jpg",
+    "subject_es": "soros en una fronda"
    },
    {
     "id": "APP-0177",
     "region": "Appalachia",
     "framing": "planta",
     "subject": "trunk toward red canopy",
-    "img": "assets/anchors/p37_3.jpg"
+    "img": "assets/anchors/p37_3.jpg",
+    "subject_es": "tronco hacia un dosel rojo"
    }
   ],
   "palette": [
@@ -908,29 +976,33 @@
     "id": "APP-0119",
     "region": "Appalachia",
     "framing": "paisaje",
-    "subject": "",
-    "img": "assets/anchors/p07_0.jpg"
+    "subject": "autumn hillside with conifers",
+    "img": "assets/anchors/p07_0.jpg",
+    "subject_es": "ladera otoñal con coníferas"
    },
    {
     "id": "APP-0244",
     "region": "Appalachia",
     "framing": "paisaje",
-    "subject": "",
-    "img": "assets/anchors/p07_1.jpg"
+    "subject": "Blue Ridge Mountains",
+    "img": "assets/anchors/p07_1.jpg",
+    "subject_es": "montañas Blue Ridge"
    },
    {
     "id": "AND-0026",
     "region": "Andes",
     "framing": "micro",
-    "subject": "",
-    "img": "assets/anchors/p07_2.jpg"
+    "subject": "granular plant tissue",
+    "img": "assets/anchors/p07_2.jpg",
+    "subject_es": "tejido vegetal granular"
    },
    {
     "id": "APP-0141",
     "region": "Appalachia",
     "framing": "planta",
-    "subject": "",
-    "img": "assets/anchors/p07_3.jpg"
+    "subject": "oak branches against sky",
+    "img": "assets/anchors/p07_3.jpg",
+    "subject_es": "ramas de roble contra el cielo"
    }
   ],
   "palette": [
@@ -962,28 +1034,32 @@
     "region": "Andes",
     "framing": "micro",
     "subject": "red leaf with crack network",
-    "img": "assets/anchors/p12_0.jpg"
+    "img": "assets/anchors/p12_0.jpg",
+    "subject_es": "hoja roja con red de grietas"
    },
    {
     "id": "APP-0020",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "spider web on leaf",
-    "img": "assets/anchors/p12_1.jpg"
+    "img": "assets/anchors/p12_1.jpg",
+    "subject_es": "telaraña sobre una hoja"
    },
    {
     "id": "APP-0045",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "hairy orange leaf",
-    "img": "assets/anchors/p12_2.jpg"
+    "img": "assets/anchors/p12_2.jpg",
+    "subject_es": "hoja naranja vellosa"
    },
    {
     "id": "AND-0131",
     "region": "Andes",
     "framing": "macro",
     "subject": "leaf with hole (backlit)",
-    "img": "assets/anchors/p12_3.jpg"
+    "img": "assets/anchors/p12_3.jpg",
+    "subject_es": "hoja con un agujero (a contraluz)"
    }
   ],
   "palette": [
@@ -1015,28 +1091,32 @@
     "region": "Andes",
     "framing": "micro",
     "subject": "droplet on hairy leaf",
-    "img": "assets/anchors/p29_0.jpg"
+    "img": "assets/anchors/p29_0.jpg",
+    "subject_es": "gota sobre una hoja vellosa"
    },
    {
     "id": "APP-0157",
     "region": "Appalachia",
     "framing": "planta",
     "subject": "dark leaf against sky",
-    "img": "assets/anchors/p29_1.jpg"
+    "img": "assets/anchors/p29_1.jpg",
+    "subject_es": "hoja oscura contra el cielo"
    },
    {
     "id": "AND-0121",
     "region": "Andes",
     "framing": "micro",
     "subject": "silk cocoon (SEM)",
-    "img": "assets/anchors/p29_2.jpg"
+    "img": "assets/anchors/p29_2.jpg",
+    "subject_es": "capullo de seda (MEB)"
    },
    {
     "id": "APP-0148",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "fungi in trunk",
-    "img": "assets/anchors/p29_3.jpg"
+    "img": "assets/anchors/p29_3.jpg",
+    "subject_es": "hongos en un tronco"
    }
   ],
   "palette": [
@@ -1068,28 +1148,32 @@
     "region": "Andes",
     "framing": "micro",
     "subject": "algarrobo wood with markers",
-    "img": "assets/anchors/p18_0.jpg"
+    "img": "assets/anchors/p18_0.jpg",
+    "subject_es": "madera de algarrobo con marcadores"
    },
    {
     "id": "AND-0108",
     "region": "Andes",
     "framing": "planta",
     "subject": "spider web in cloud forest",
-    "img": "assets/anchors/p18_1.jpg"
+    "img": "assets/anchors/p18_1.jpg",
+    "subject_es": "telaraña en el bosque de niebla"
    },
    {
     "id": "APP-0047",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "orange leaf",
-    "img": "assets/anchors/p18_2.jpg"
+    "img": "assets/anchors/p18_2.jpg",
+    "subject_es": "hoja naranja"
    },
    {
     "id": "APP-0221",
     "region": "Appalachia",
     "framing": "paisaje",
     "subject": "understory with trunk",
-    "img": "assets/anchors/p18_3.jpg"
+    "img": "assets/anchors/p18_3.jpg",
+    "subject_es": "sotobosque con tronco"
    }
   ],
   "palette": [
@@ -1121,28 +1205,32 @@
     "region": "Andes",
     "framing": "planta",
     "subject": "cloud forest (Chicaque)",
-    "img": "assets/anchors/p34_0.jpg"
+    "img": "assets/anchors/p34_0.jpg",
+    "subject_es": "bosque de niebla (Chicaque)"
    },
    {
     "id": "APP-0152",
     "region": "Appalachia",
     "framing": "planta",
     "subject": "oak leaves against sky",
-    "img": "assets/anchors/p34_1.jpg"
+    "img": "assets/anchors/p34_1.jpg",
+    "subject_es": "hojas de roble contra el cielo"
    },
    {
     "id": "APP-0125",
     "region": "Appalachia",
     "framing": "planta",
     "subject": "conifer and golden tree",
-    "img": "assets/anchors/p34_2.jpg"
+    "img": "assets/anchors/p34_2.jpg",
+    "subject_es": "conífera y árbol dorado"
    },
    {
     "id": "APP-0272",
     "region": "Appalachia",
     "framing": "planta",
     "subject": "backlit leaf litter",
-    "img": "assets/anchors/p34_3.jpg"
+    "img": "assets/anchors/p34_3.jpg",
+    "subject_es": "hojarasca a contraluz"
    }
   ],
   "palette": [
@@ -1174,28 +1262,32 @@
     "region": "Andes",
     "framing": "paisaje",
     "subject": "Andean lake (Cucunubá)",
-    "img": "assets/anchors/p33_0.jpg"
+    "img": "assets/anchors/p33_0.jpg",
+    "subject_es": "laguna andina (Cucunubá)"
    },
    {
     "id": "APP-0180",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "turkey tail",
-    "img": "assets/anchors/p33_1.jpg"
+    "img": "assets/anchors/p33_1.jpg",
+    "subject_es": "cola de pavo"
    },
    {
     "id": "AND-0114",
     "region": "Andes",
     "framing": "paisaje",
     "subject": "páramo in rain (Guasca)",
-    "img": "assets/anchors/p33_2.jpg"
+    "img": "assets/anchors/p33_2.jpg",
+    "subject_es": "páramo bajo la lluvia (Guasca)"
    },
    {
     "id": "APP-0078",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "red leaf edge",
-    "img": "assets/anchors/p33_3.jpg"
+    "img": "assets/anchors/p33_3.jpg",
+    "subject_es": "borde de una hoja roja"
    }
   ],
   "palette": [
@@ -1227,28 +1319,32 @@
     "region": "Appalachia",
     "framing": "macro",
     "subject": "rolled dry leaf",
-    "img": "assets/anchors/p20_0.jpg"
+    "img": "assets/anchors/p20_0.jpg",
+    "subject_es": "hoja seca enrollada"
    },
    {
     "id": "AND-0135",
     "region": "Andes",
     "framing": "macro",
     "subject": "wood grain (backlit)",
-    "img": "assets/anchors/p20_1.jpg"
+    "img": "assets/anchors/p20_1.jpg",
+    "subject_es": "veta de madera (a contraluz)"
    },
    {
     "id": "APP-0033",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "hairy green surface",
-    "img": "assets/anchors/p20_2.jpg"
+    "img": "assets/anchors/p20_2.jpg",
+    "subject_es": "superficie verde vellosa"
    },
    {
     "id": "APP-0035",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "wood grain",
-    "img": "assets/anchors/p20_3.jpg"
+    "img": "assets/anchors/p20_3.jpg",
+    "subject_es": "veta de madera"
    }
   ],
   "palette": [
@@ -1279,28 +1375,32 @@
     "region": "Appalachia",
     "framing": "planta",
     "subject": "backlit magnolia leaves",
-    "img": "assets/anchors/p32_0.jpg"
+    "img": "assets/anchors/p32_0.jpg",
+    "subject_es": "hojas de magnolia a contraluz"
    },
    {
     "id": "APP-0288",
     "region": "Appalachia",
     "framing": "paisaje",
     "subject": "pine trunks in a row",
-    "img": "assets/anchors/p32_1.jpg"
+    "img": "assets/anchors/p32_1.jpg",
+    "subject_es": "troncos de pino en fila"
    },
    {
     "id": "AND-0056",
     "region": "Andes",
     "framing": "micro",
     "subject": "moss shoot (fluorescence)",
-    "img": "assets/anchors/p32_2.jpg"
+    "img": "assets/anchors/p32_2.jpg",
+    "subject_es": "brote de musgo (fluorescencia)"
    },
    {
     "id": "APP-0021",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "bark with spider web",
-    "img": "assets/anchors/p32_3.jpg"
+    "img": "assets/anchors/p32_3.jpg",
+    "subject_es": "corteza con telaraña"
    }
   ],
   "palette": [
@@ -1332,28 +1432,32 @@
     "region": "Andes",
     "framing": "micro",
     "subject": "soil grains with fiber (SEM)",
-    "img": "assets/anchors/p38_0.jpg"
+    "img": "assets/anchors/p38_0.jpg",
+    "subject_es": "granos de suelo con fibra (MEB)"
    },
    {
     "id": "APP-0105",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "red leaf with spots",
-    "img": "assets/anchors/p38_1.jpg"
+    "img": "assets/anchors/p38_1.jpg",
+    "subject_es": "hoja roja con manchas"
    },
    {
     "id": "APP-0025",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "scorched leaf edge",
-    "img": "assets/anchors/p38_2.jpg"
+    "img": "assets/anchors/p38_2.jpg",
+    "subject_es": "borde de hoja chamuscado"
    },
    {
     "id": "APP-0260",
     "region": "Appalachia",
     "framing": "micro",
     "subject": "lichen apothecia",
-    "img": "assets/anchors/p38_3.jpg"
+    "img": "assets/anchors/p38_3.jpg",
+    "subject_es": "apotecios de liquen"
    }
   ],
   "palette": [
@@ -1385,28 +1489,32 @@
     "region": "Andes",
     "framing": "paisaje",
     "subject": "páramo with flowering frailejones (Guasca)",
-    "img": "assets/anchors/p30_0.jpg"
+    "img": "assets/anchors/p30_0.jpg",
+    "subject_es": "páramo con frailejones en flor (Guasca)"
    },
    {
     "id": "APP-0254",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "sweetgum seed ball",
-    "img": "assets/anchors/p30_1.jpg"
+    "img": "assets/anchors/p30_1.jpg",
+    "subject_es": "fruto de liquidámbar"
    },
    {
     "id": "AND-0153",
     "region": "Andes",
     "framing": "micro",
     "subject": "frailejón hairs",
-    "img": "assets/anchors/p30_2.jpg"
+    "img": "assets/anchors/p30_2.jpg",
+    "subject_es": "vellos de frailejón"
    },
    {
     "id": "APP-0282",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "pink sweetgum leaf",
-    "img": "assets/anchors/p30_3.jpg"
+    "img": "assets/anchors/p30_3.jpg",
+    "subject_es": "hoja rosada de liquidámbar"
    }
   ],
   "palette": [
@@ -1437,28 +1545,32 @@
     "region": "Appalachia",
     "framing": "macro",
     "subject": "dry and green cypress foliage",
-    "img": "assets/anchors/p16_0.jpg"
+    "img": "assets/anchors/p16_0.jpg",
+    "subject_es": "follaje de ciprés seco y verde"
    },
    {
     "id": "APP-0190",
     "region": "Appalachia",
     "framing": "planta",
     "subject": "lichen on trunk",
-    "img": "assets/anchors/p16_1.jpg"
+    "img": "assets/anchors/p16_1.jpg",
+    "subject_es": "liquen en un tronco"
    },
    {
     "id": "APP-0088",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "vein with hooks",
-    "img": "assets/anchors/p16_2.jpg"
+    "img": "assets/anchors/p16_2.jpg",
+    "subject_es": "nervadura con ganchos"
    },
    {
     "id": "AND-0012",
     "region": "Andes",
     "framing": "micro",
     "subject": "fern frond",
-    "img": "assets/anchors/p16_3.jpg"
+    "img": "assets/anchors/p16_3.jpg",
+    "subject_es": "fronda de helecho"
    }
   ],
   "palette": [
@@ -1490,28 +1602,32 @@
     "region": "Andes",
     "framing": "paisaje",
     "subject": "branch over mist",
-    "img": "assets/anchors/p14_0.jpg"
+    "img": "assets/anchors/p14_0.jpg",
+    "subject_es": "rama sobre la niebla"
    },
    {
     "id": "APP-0118",
     "region": "Appalachia",
     "framing": "planta",
     "subject": "bare branches",
-    "img": "assets/anchors/p14_1.jpg"
+    "img": "assets/anchors/p14_1.jpg",
+    "subject_es": "ramas desnudas"
    },
    {
     "id": "AND-0027",
     "region": "Andes",
     "framing": "micro",
     "subject": "fruticose lichen",
-    "img": "assets/anchors/p14_2.jpg"
+    "img": "assets/anchors/p14_2.jpg",
+    "subject_es": "liquen fruticoso"
    },
    {
     "id": "APP-0066",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "cypress foliage",
-    "img": "assets/anchors/p14_3.jpg"
+    "img": "assets/anchors/p14_3.jpg",
+    "subject_es": "follaje de ciprés"
    }
   ],
   "palette": [
@@ -1542,29 +1658,33 @@
     "id": "APP-0135",
     "region": "Appalachia",
     "framing": "planta",
-    "subject": "",
-    "img": "assets/anchors/p08_0.jpg"
+    "subject": "red maple canopy",
+    "img": "assets/anchors/p08_0.jpg",
+    "subject_es": "dosel de arce rojo"
    },
    {
     "id": "APP-0145",
     "region": "Appalachia",
     "framing": "macro",
-    "subject": "",
-    "img": "assets/anchors/p08_1.jpg"
+    "subject": "backlit oak leaves",
+    "img": "assets/anchors/p08_1.jpg",
+    "subject_es": "hojas de roble a contraluz"
    },
    {
     "id": "APP-0177",
     "region": "Appalachia",
     "framing": "planta",
-    "subject": "",
-    "img": "assets/anchors/p08_2.jpg"
+    "subject": "trunk toward red canopy",
+    "img": "assets/anchors/p08_2.jpg",
+    "subject_es": "tronco hacia un dosel rojo"
    },
    {
     "id": "APP-0080",
     "region": "Appalachia",
     "framing": "macro",
-    "subject": "",
-    "img": "assets/anchors/p08_3.jpg"
+    "subject": "orange leaf with vein network",
+    "img": "assets/anchors/p08_3.jpg",
+    "subject_es": "hoja naranja con red de nervaduras"
    }
   ],
   "palette": [
@@ -1596,28 +1716,32 @@
     "region": "Appalachia",
     "framing": "paisaje",
     "subject": "rocky slope with pines",
-    "img": "assets/anchors/p01_0.jpg"
+    "img": "assets/anchors/p01_0.jpg",
+    "subject_es": "ladera rocosa con pinos"
    },
    {
     "id": "AND-0112",
     "region": "Andes",
     "framing": "paisaje",
     "subject": "Andean lake (Cucunubá)",
-    "img": "assets/anchors/p01_1.jpg"
+    "img": "assets/anchors/p01_1.jpg",
+    "subject_es": "laguna andina (Cucunubá)"
    },
    {
     "id": "APP-0244",
     "region": "Appalachia",
     "framing": "paisaje",
     "subject": "Blue Ridge Mountains",
-    "img": "assets/anchors/p01_2.jpg"
+    "img": "assets/anchors/p01_2.jpg",
+    "subject_es": "montañas Blue Ridge"
    },
    {
     "id": "AND-0106",
     "region": "Andes",
     "framing": "paisaje",
     "subject": "Andean valley",
-    "img": "assets/anchors/p01_3.jpg"
+    "img": "assets/anchors/p01_3.jpg",
+    "subject_es": "valle andino"
    }
   ],
   "palette": [
@@ -1649,28 +1773,32 @@
     "region": "Appalachia",
     "framing": "macro",
     "subject": "fungi in trunk",
-    "img": "assets/anchors/p21_0.jpg"
+    "img": "assets/anchors/p21_0.jpg",
+    "subject_es": "hongos en un tronco"
    },
    {
     "id": "AND-0139",
     "region": "Andes",
     "framing": "macro",
     "subject": "woody capsule",
-    "img": "assets/anchors/p21_1.jpg"
+    "img": "assets/anchors/p21_1.jpg",
+    "subject_es": "cápsula leñosa"
    },
    {
     "id": "AND-0010",
     "region": "Andes",
     "framing": "micro",
     "subject": "droplet on hairy leaf",
-    "img": "assets/anchors/p21_2.jpg"
+    "img": "assets/anchors/p21_2.jpg",
+    "subject_es": "gota sobre una hoja vellosa"
    },
    {
     "id": "APP-0212",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "oak galls",
-    "img": "assets/anchors/p21_3.jpg"
+    "img": "assets/anchors/p21_3.jpg",
+    "subject_es": "agallas de roble"
    }
   ],
   "palette": [
@@ -1702,28 +1830,32 @@
     "region": "Andes",
     "framing": "micro",
     "subject": "stem with trichomes",
-    "img": "assets/anchors/p19_0.jpg"
+    "img": "assets/anchors/p19_0.jpg",
+    "subject_es": "tallo con tricomas"
    },
    {
     "id": "APP-0069",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "red and green leaf with stalk",
-    "img": "assets/anchors/p19_1.jpg"
+    "img": "assets/anchors/p19_1.jpg",
+    "subject_es": "hoja roja y verde con pecíolo"
    },
    {
     "id": "AND-0001",
     "region": "Andes",
     "framing": "micro",
     "subject": "leaf surface with veins",
-    "img": "assets/anchors/p19_2.jpg"
+    "img": "assets/anchors/p19_2.jpg",
+    "subject_es": "superficie de hoja con nervaduras"
    },
    {
     "id": "APP-0103",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "reticulate dry leaf",
-    "img": "assets/anchors/p19_3.jpg"
+    "img": "assets/anchors/p19_3.jpg",
+    "subject_es": "hoja seca reticulada"
    }
   ],
   "palette": [
@@ -1754,28 +1886,32 @@
     "region": "Appalachia",
     "framing": "macro",
     "subject": "holly with red berries",
-    "img": "assets/anchors/p24_0.jpg"
+    "img": "assets/anchors/p24_0.jpg",
+    "subject_es": "acebo con frutos rojos"
    },
    {
     "id": "AND-0152",
     "region": "Andes",
     "framing": "paisaje",
     "subject": "páramo with flowering frailejones (Guasca)",
-    "img": "assets/anchors/p24_1.jpg"
+    "img": "assets/anchors/p24_1.jpg",
+    "subject_es": "páramo con frailejones en flor (Guasca)"
    },
    {
     "id": "APP-0253",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "pine cone with lichen on a twig",
-    "img": "assets/anchors/p24_2.jpg"
+    "img": "assets/anchors/p24_2.jpg",
+    "subject_es": "piña de pino con liquen en una ramita"
    },
    {
     "id": "AND-0154",
     "region": "Andes",
     "framing": "micro",
     "subject": "frailejón hairs and scales",
-    "img": "assets/anchors/p24_3.jpg"
+    "img": "assets/anchors/p24_3.jpg",
+    "subject_es": "vellos y escamas de frailejón"
    }
   ],
   "palette": [
@@ -1807,28 +1943,32 @@
     "region": "Appalachia",
     "framing": "planta",
     "subject": "oak with orange leaves",
-    "img": "assets/anchors/p31_0.jpg"
+    "img": "assets/anchors/p31_0.jpg",
+    "subject_es": "roble con hojas naranjas"
    },
    {
     "id": "AND-0138",
     "region": "Andes",
     "framing": "micro",
     "subject": "algarrobo wood",
-    "img": "assets/anchors/p31_1.jpg"
+    "img": "assets/anchors/p31_1.jpg",
+    "subject_es": "madera de algarrobo"
    },
    {
     "id": "APP-0289",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "fallen russet sprigs",
-    "img": "assets/anchors/p31_2.jpg"
+    "img": "assets/anchors/p31_2.jpg",
+    "subject_es": "ramitas rojizas caídas"
    },
    {
     "id": "AND-0018",
     "region": "Andes",
     "framing": "micro",
     "subject": "sporangia",
-    "img": "assets/anchors/p31_3.jpg"
+    "img": "assets/anchors/p31_3.jpg",
+    "subject_es": "esporangios"
    }
   ],
   "palette": [
@@ -1860,28 +2000,32 @@
     "region": "Andes",
     "framing": "micro",
     "subject": "lichen under UV light",
-    "img": "assets/anchors/p13_0.jpg"
+    "img": "assets/anchors/p13_0.jpg",
+    "subject_es": "liquen bajo luz ultravioleta"
    },
    {
     "id": "AND-0020",
     "region": "Andes",
     "framing": "micro",
     "subject": "star-shaped trichomes",
-    "img": "assets/anchors/p13_1.jpg"
+    "img": "assets/anchors/p13_1.jpg",
+    "subject_es": "tricomas estrellados"
    },
    {
     "id": "APP-0240",
     "region": "Appalachia",
     "framing": "paisaje",
     "subject": "road under trees",
-    "img": "assets/anchors/p13_2.jpg"
+    "img": "assets/anchors/p13_2.jpg",
+    "subject_es": "camino bajo los árboles"
    },
    {
     "id": "APP-0024",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "scorched leaf",
-    "img": "assets/anchors/p13_3.jpg"
+    "img": "assets/anchors/p13_3.jpg",
+    "subject_es": "hoja chamuscada"
    }
   ],
   "palette": [
@@ -1913,28 +2057,32 @@
     "region": "Appalachia",
     "framing": "planta",
     "subject": "bare branches",
-    "img": "assets/anchors/p11_0.jpg"
+    "img": "assets/anchors/p11_0.jpg",
+    "subject_es": "ramas desnudas"
    },
    {
     "id": "AND-0144",
     "region": "Andes",
     "framing": "micro",
     "subject": "wood fibers (green fluorescence)",
-    "img": "assets/anchors/p11_1.jpg"
+    "img": "assets/anchors/p11_1.jpg",
+    "subject_es": "fibras de madera (fluorescencia verde)"
    },
    {
     "id": "APP-0202",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "spotted red leaf",
-    "img": "assets/anchors/p11_2.jpg"
+    "img": "assets/anchors/p11_2.jpg",
+    "subject_es": "hoja roja moteada"
    },
    {
     "id": "AND-0098",
     "region": "Andes",
     "framing": "micro",
     "subject": "coiled rings in soil (SEM)",
-    "img": "assets/anchors/p11_3.jpg"
+    "img": "assets/anchors/p11_3.jpg",
+    "subject_es": "anillos enrollados en el suelo (MEB)"
    }
   ],
   "palette": [
@@ -1965,28 +2113,32 @@
     "region": "Andes",
     "framing": "micro",
     "subject": "large sori",
-    "img": "assets/anchors/p36_0.jpg"
+    "img": "assets/anchors/p36_0.jpg",
+    "subject_es": "soros grandes"
    },
    {
     "id": "APP-0064",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "decaying bark",
-    "img": "assets/anchors/p36_1.jpg"
+    "img": "assets/anchors/p36_1.jpg",
+    "subject_es": "corteza en descomposición"
    },
    {
     "id": "AND-0113",
     "region": "Andes",
     "framing": "paisaje",
     "subject": "cloudy high plateau",
-    "img": "assets/anchors/p36_2.jpg"
+    "img": "assets/anchors/p36_2.jpg",
+    "subject_es": "altiplano nublado"
    },
    {
     "id": "APP-0022",
     "region": "Appalachia",
     "framing": "macro",
     "subject": "spider web with insect",
-    "img": "assets/anchors/p36_3.jpg"
+    "img": "assets/anchors/p36_3.jpg",
+    "subject_es": "telaraña con insecto"
    }
   ],
   "palette": [
