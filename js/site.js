@@ -1,3 +1,4 @@
+const VERSION=25;
 const T={
  en:{nav_panels:'Exhibition',nav_exh:'Concept',nav_proc:'Process',nav_about:'Authors',read_full:'Read the full text',sub:'Optical and Postoptical Explorations across the Andes and the Appalachians',when:'Exhibited December 1 to 3, 2026',where:'Cyma Rubin Visualization Gallery, D. H. Hill Jr. Library, NC State University',enter:'Explore the panels',
  h_exh:'Concept',lead:'Inter-paisajes is a wraparound installation that brings the landscapes and native plants of the Andes and the Appalachians into view together.',
@@ -23,7 +24,7 @@ let lang=(()=>{try{return localStorage.getItem('ip_lang')}catch(e){return null}}
 const t=k=>(T[lang][k]||k);
 const BR={en:['Inter-landscapes','Inter-paisajes'],es:['Inter-paisajes','Inter-landscapes']};
 const brand=()=>BR[lang][0];
-function chrome(){const h=document.getElementById('hdr');if(h)h.innerHTML=`<a class="mark" href="index.html">${brand()}</a><nav><a href="index.html#panels" data-i="nav_panels"></a><a href="process.html" data-i="nav_proc"></a><a href="exhibition.html" data-i="nav_exh"></a><a href="about.html" data-i="nav_about"></a><span class="lang"><button data-l="en">EN</button><button data-l="es">ES</button></span></nav>`;const f=document.getElementById('ftr');if(f)f.innerHTML=`${BR[lang][0]} | ${BR[lang][1]} · NC State University`;}
+function chrome(){const h=document.getElementById('hdr');if(h)h.innerHTML=`<a class="mark" href="index.html">${brand()}</a><nav><a href="index.html#panels" data-i="nav_panels"></a><a href="process.html" data-i="nav_proc"></a><a href="exhibition.html" data-i="nav_exh"></a><a href="about.html" data-i="nav_about"></a><span class="lang"><button data-l="en">EN</button><button data-l="es">ES</button></span></nav>`;const f=document.getElementById('ftr');if(f)f.innerHTML=`${BR[lang][0]} | ${BR[lang][1]} · NC State University · ${lang==='es'?'Versión':'Version'} ${VERSION}`;}
 function apply(){chrome();document.documentElement.lang=lang;document.querySelectorAll('[data-i]').forEach(e=>e.textContent=t(e.dataset.i));
  document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===lang));
  if(window.render)window.render();}

@@ -292,7 +292,7 @@
   "anchors": [
    {
     "id": "None",
-    "region": "",
+    "region": "Andes",
     "framing": "macro",
     "subject": "red-stained fibers",
     "img": "assets/anchors/p03_0.jpg",
@@ -310,9 +310,9 @@
     "id": "None",
     "region": "Andes",
     "framing": "micro",
-    "subject": "wood tissue (fluorescence)",
+    "subject": "wood tissue (fluorescence microscopy)",
     "img": "assets/anchors/p03_2.jpg",
-    "subject_es": "tejido de madera (fluorescencia)"
+    "subject_es": "tejido de madera (microscopía de fluorescencia)"
    },
    {
     "id": "AND-0009",
@@ -356,7 +356,7 @@
    },
    {
     "id": "None",
-    "region": "",
+    "region": "Andes",
     "framing": "macro",
     "subject": "bright green leaves",
     "img": "assets/anchors/p02_1.jpg",
@@ -888,7 +888,7 @@
     "framing": "micro",
     "subject": "pineapple fiber in profile (SEM)",
     "img": "assets/anchors/p10_3.jpg",
-    "subject_es": "fibra de piña de perfil (MEB)"
+    "subject_es": "fibra de piña de perfil (SEM)"
    }
   ],
   "palette": [
@@ -1108,7 +1108,7 @@
     "framing": "micro",
     "subject": "silk cocoon (SEM)",
     "img": "assets/anchors/p29_2.jpg",
-    "subject_es": "capullo de seda (MEB)"
+    "subject_es": "capullo de seda (SEM)"
    },
    {
     "id": "APP-0148",
@@ -1433,7 +1433,7 @@
     "framing": "micro",
     "subject": "soil grains with fiber (SEM)",
     "img": "assets/anchors/p38_0.jpg",
-    "subject_es": "granos de suelo con fibra (MEB)"
+    "subject_es": "granos de suelo con fibra (SEM)"
    },
    {
     "id": "APP-0105",
@@ -2082,7 +2082,7 @@
     "framing": "micro",
     "subject": "coiled rings in soil (SEM)",
     "img": "assets/anchors/p11_3.jpg",
-    "subject_es": "anillos enrollados en el suelo (MEB)"
+    "subject_es": "anillos enrollados en el suelo (SEM)"
    }
   ],
   "palette": [
