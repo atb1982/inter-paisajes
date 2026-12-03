@@ -42,4 +42,5 @@ To return to an earlier version, ask Claude to restore it by number. Before each
 | 34 | c1860e3 | 2026-12-02 | Pop-ups for the room photos (with a link to the panel) and for each panel's photographs (larger, with description); colors show their hex value on hover and copy it on click; "Play from this panel" removed; VR icon on "View in 360°" |
 | 35 | 308b531 | 2026-12-02 | Process: step icons aligned with their titles (numbers removed); links to the catalog, the VR preview and the 360° view; an illustration for each part of Technology and AI |
 | 36 | 75f010b | 2026-12-02 | Home: authors' names under the subtitle, and the location after the dates |
-| 37 | (this commit) | 2026-12-02 | Reverted: Process steps back to the previous layout (number, title, text beside the icon); Technology and AI illustrations removed; location removed from the home hero; color swatches back to the previous small squares |
+| 37 | cf81515 | 2026-12-02 | Reverted: Process steps back to the previous layout (number, title, text beside the icon); Technology and AI illustrations removed; location removed from the home hero; color swatches back to the previous small squares |
+| 38 | (this commit) | 2026-12-02 | Byline without institution names: "An installation by Andrés Téllez & Sandra Suárez-Quintero" (home and Concept, both languages) |

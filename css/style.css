@@ -255,3 +255,4 @@ a.vbtn.vrb{display:inline-flex;align-items:center;gap:10px;padding-top:6px;paddi
 .hero .hby{font-size:clamp(14px,1.5vw,17px);font-weight:300;color:#ddd9ce;margin:14px auto 0;max-width:760px;line-height:1.5}
 .hero .when{color:#c9c6be;line-height:1.9;margin-bottom:34px}.hero .when span{display:block}
 .hero::after{background:radial-gradient(ellipse at center,#0b0c0be6 0%,#0b0c0bb3 50%,#0b0c0b40 100%)}
+.nw{white-space:nowrap}
