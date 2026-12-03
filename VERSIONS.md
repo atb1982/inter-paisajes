@@ -36,4 +36,5 @@ To return to an earlier version, ask Claude to restore it by number. Before each
 | 28 | afd281b | 2026-12-02 | Round 4: Technology and AI on Process; footer with contact, short link, reuse note and citation link; How to cite on Authors; link previews; ?lang=es links; grid view of the panels |
 | 29 | 8cae3aa | 2026-12-02 | Authors: email and LinkedIn for Andrés Téllez and Sandra Suárez-Quintero |
 | 30 | b88833a | 2026-12-02 | Images licensed under Creative Commons Attribution 4.0 (CC BY 4.0), in the footer and on Authors |
-| 31 | (this commit) | 2026-12-02 | Play mode: each panel turns once in 30 seconds, fades to black, and the next one follows; "Play the exhibition" on the Exhibition page and "Play from this panel" on each panel page |
+| 31 | 5274bd1 | 2026-12-02 | Play mode: each panel turns once in 30 seconds, fades to black, and the next one follows; "Play the exhibition" on the Exhibition page and "Play from this panel" on each panel page |
+| 32 | (this commit) | 2026-12-02 | VR viewer (vr.html): the 38 panels on a 360° wall, in the browser or a VR headset, with play mode; linked from the Exhibition page and each panel page |

@@ -11,7 +11,7 @@ function roomHTML(){const R=ROOM[lang],P=PANELS,p1=P[0],byN=n=>P.find(x=>x.n===n
  <div class="rcols"><div><p class="rlead">${R.lead}</p><a class="more" href="${CYMA}" target="_blank" rel="noopener">${R.link} ↗</a></div>
  <div><ol class="how">${R.how.map(([a,b])=>`<li><b>${a}</b><span>${b}</span></li>`).join('')}</ol><a class="more" href="process.html#made" style="margin:26px 0 0 44px;display:inline-block">${R.madelink} →</a></div></div>
 
- <p class="mh">${R.photos}</p><div class="rphotos">${ph}</div>`;}
+ <p class="mh">${R.photos}</p><div class="rphotos">${ph}</div><div class="visit"><div><h3>${t('vr_h')}</h3><p>${t('vr_text')}</p></div><a class="playall" href="vr.html">${t('vr_open')} →</a></div>`;}
 
 function madeHTML(){const R=ROOM[lang],p1=PANELS[0];
  const anch=p1.anchors.map((a,k)=>`<div class="ma"><div class="mi"><img loading="lazy" src="${a.img}" alt="${subj(a)}"><span class="nb">${k+1}</span></div><span class="ml">${[t(a.region),t(a.framing)].filter(Boolean).join(' · ')}</span></div>`).join('');
