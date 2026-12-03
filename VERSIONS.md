@@ -39,4 +39,5 @@ To return to an earlier version, ask Claude to restore it by number. Before each
 | 31 | 5274bd1 | 2026-12-02 | Play mode: each panel turns once in 30 seconds, fades to black, and the next one follows; "Play the exhibition" on the Exhibition page and "Play from this panel" on each panel page |
 | 32 | 5a321b3 | 2026-12-02 | VR viewer (vr.html): the 38 panels on a 360° wall, in the browser or a VR headset, with play mode; linked from the Exhibition page and each panel page |
 | 33 | eef71d5 | 2026-12-02 | Fix: the "Open the 360° view" button on the Exhibition page showed the Play label |
-| 34 | (this commit) | 2026-12-02 | Pop-ups for the room photos (with a link to the panel) and for each panel's photographs (larger, with description); colors show their hex value on hover and copy it on click; "Play from this panel" removed; VR icon on "View in 360°" |
+| 34 | c1860e3 | 2026-12-02 | Pop-ups for the room photos (with a link to the panel) and for each panel's photographs (larger, with description); colors show their hex value on hover and copy it on click; "Play from this panel" removed; VR icon on "View in 360°" |
+| 35 | (this commit) | 2026-12-02 | Process: step icons aligned with their titles (numbers removed); links to the catalog, the VR preview and the 360° view; an illustration for each part of Technology and AI |

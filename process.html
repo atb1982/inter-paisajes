@@ -8,19 +8,19 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%230b0c0b%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%277%27 fill=%27none%27 stroke=%27%23ece9e1%27 stroke-width=%272.5%27/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=34"></head><body>
+<link rel="stylesheet" href="css/style.css?v=35"></head><body>
 <header class="top" id="hdr"></header>
 <section class="paper"><div class="wrap page"><h2 data-i="nav_proc"></h2><div class="prose"><p class="lead" id="intro"></p></div><div class="steps" id="steps"></div></div></section>
 <section class="dark" id="made"><div class="wrap" id="madew"></div></section>
 <section class="paper" id="tech"><div class="wrap"><h2 id="th"></h2><p class="lead tlead" id="ti"></p><div class="tgrid" id="tg"></div></div></section>
 <section class="dark"><div class="wrap"><h2 id="ph"></h2><p class="intro" id="pi"></p><div class="mosaic" id="mos"></div></div></section>
 <footer id="ftr"></footer>
-<script src="js/text.js?v=34"></script><script src="js/site.js?v=34"></script><script src="js/room.js?v=34"></script>
+<script src="js/text.js?v=35"></script><script src="js/site.js?v=35"></script><script src="js/room.js?v=35"></script>
 <script>
 let PANELS=[];
-window.render=function(){const X=PROC[lang],TT=TECH[lang];document.getElementById('th').textContent=TT.h;document.getElementById('ti').textContent=TT.intro;document.getElementById('tg').innerHTML=TT.items.map(([a,b])=>`<div><h3>${a}</h3><p>${b}</p></div>`).join('');document.title=X.h+' | '+brand();
+window.render=function(){const X=PROC[lang],TT=TECH[lang];document.getElementById('th').textContent=TT.h;document.getElementById('ti').textContent=TT.intro;document.getElementById('tg').innerHTML=TT.items.map(([a,b],i)=>`<div><div class="till">${techSVG(i)}</div><h3>${a}</h3><p>${b}</p></div>`).join('');document.title=X.h+' | '+brand();
  document.getElementById('intro').textContent=X.intro;
- document.getElementById('steps').innerHTML=X.steps.map((s,i)=>`<div class="step"><div class="ico">${ICONS[i]}</div><div><div class="num">${pad(i+1)}</div><h3>${s[0]}</h3><p>${s[1]}</p>${s[2]?`<a class="more" href="${s[2]}" target="_blank" rel="noopener">${s[3]} →</a>`:''}</div></div>`).join('');
+ document.getElementById('steps').innerHTML=X.steps.map((s,i)=>`<div class="step"><div class="ico">${ICONS[i]}</div><h3>${s[0]}</h3><div class="sb"><p>${s[1]}</p>${s[2]?`<a class="more" href="${s[2]}" target="_blank" rel="noopener">${s[3]} →</a>`:''}</div></div>`).join('');
  document.getElementById('ph').textContent=X.photos;document.getElementById('pi').textContent=X.photos_i;
  if(PANELS.length){document.getElementById('madew').innerHTML=madeHTML();if(location.hash==='#made'&&!window._jumped){window._jumped=1;setTimeout(()=>document.getElementById('made').scrollIntoView(),60);}const seen=new Set(),out=[];PANELS.forEach(p=>p.anchors.forEach(a=>{if(!seen.has(a.id)){seen.add(a.id);out.push([a,p])}}));
   document.getElementById('mos').innerHTML=out.map(([a,p])=>`<figure><a href="panel.html?n=${p.n}"><img loading="lazy" src="${a.img}" alt=""></a><figcaption>${[a.region&&t(a.region),a.framing&&t(a.framing)].filter(Boolean).join(' · ')}</figcaption></figure>`).join('');}};
