@@ -100,33 +100,3 @@ es:{h:'Cómo citar',c:'Téllez, A. y Suárez-Quintero, S. (2026). <i>Inter-paisa
 
 const CONTACT=[{email:'fatellez@ncsu.edu',li:'https://www.linkedin.com/in/andrestellez/'},{email:'sandral.suarez@utadeo.edu.co',li:'https://www.linkedin.com/in/sandra-liliana-su%C3%A1rez-quintero-572489211/'}];
 
-const TSVGL={en:['photograph','7 generated frames','photograph','catalog','VR preview','website','our photographs','LoRA','point','line','texture','pattern','32 frames','15,360 × 1,080 px','top view'],
- es:['fotografía','7 cuadros generados','fotografía','catálogo','vista previa','sitio web','nuestras fotografías','LoRA','punto','línea','textura','patrón','32 cuadros','15.360 × 1.080 px','vista superior']};
-function techSVG(i){const L=TSVGL[lang],ink='#1d1d1b',mu='#6b6b68',lt='#dfe4ea',md='#a9a9a6',tx=(x,y,s,a)=>`<text x="${x}" y="${y}" text-anchor="${a||'middle'}" font-size="11" fill="${mu}" stroke="none" font-family="Lato,sans-serif" letter-spacing=".04em">${s}</text>`;
- const head=`<svg viewBox="0 0 340 132" role="img" aria-hidden="true" fill="none" stroke="${ink}" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">`;let b='';
- if(i===0){const mt=(x,o)=>`<path d="M${x+4} ${78}l${12} -18l10 10l12 -20l18 28" opacity="${o}"/>`,cl=(x,w,o)=>`<g opacity="${o}"><circle cx="${x+w*.3}" cy="50" r="${w*.16}"/><circle cx="${x+w*.7}" cy="62" r="${w*.2}"/><circle cx="${x+w*.35}" cy="80" r="${w*.12}"/></g>`;
-  b+=`<rect x="10" y="22" width="62" height="78" fill="${lt}"/>${mt(10,1)}<circle cx="58" cy="38" r="5"/>`;
-  for(let k=1;k<=7;k++){const x=78+(k-1)*25;b+=`<rect x="${x}" y="22" width="21" height="78" stroke="${md}" stroke-dasharray="3 3"/><path d="M${x+4} 80l6.5 -11l6.5 11" opacity="${(1-k/8).toFixed(2)}"/><circle cx="${x+10.5}" cy="46" r="5" opacity="${(k/8).toFixed(2)}"/>`;}
-  b+=`<rect x="256" y="22" width="62" height="78" fill="${lt}"/>${cl(256,62,1)}`+tx(41,120,L[0])+tx(165,120,L[1])+tx(287,120,L[2]);}
- if(i===1){b+=`<rect x="14" y="18" width="92" height="70"/><path d="M14 30h92" /><circle cx="21" cy="24" r="1.6"/><circle cx="27" cy="24" r="1.6"/>`;
-  for(let r=0;r<2;r++)for(let c=0;c<3;c++)b+=`<rect x="${22+c*27}" y="${38+r*24}" width="22" height="18" fill="${lt}" stroke="${md}"/>`;
-  b+=`<ellipse cx="170" cy="40" rx="48" ry="12"/><path d="M122 40v38M218 40v38"/><path d="M122 78a48 12 0 0 0 96 0" /><path d="M155 62h30a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-8l-4-4h-6l-4 4h-8a3 3 0 0 1-3-3v-8a3 3 0 0 1 3-3z"/>`;
-  b+=`<rect x="234" y="18" width="92" height="70"/><path d="M234 30h92"/><rect x="242" y="38" width="76" height="12" fill="${lt}" stroke="${md}"/><path d="M242 60h60M242 68h70M242 76h48" stroke="${md}"/>`;
-  b+=tx(60,112,L[3])+tx(170,112,L[4])+tx(280,112,L[5]);}
- if(i===2){b+=`<rect x="22" y="38" width="54" height="40" fill="${lt}" stroke="${md}"/><rect x="16" y="32" width="54" height="40" fill="${lt}" stroke="${md}"/><rect x="10" y="26" width="54" height="40" fill="#fff"/><path d="M14 60l12-14l8 8l10-14l16 20"/>`;
-  b+=`<path d="M84 52h22" /><path d="M101 47l5 5l-5 5"/>`;
-  const nd=[[122,34],[122,70],[152,52],[182,34],[182,70]];[[0,2],[1,2],[2,3],[2,4]].forEach(([a,c])=>b+=`<path d="M${nd[a][0]} ${nd[a][1]}L${nd[c][0]} ${nd[c][1]}" stroke="${md}"/>`);nd.forEach(([x,y])=>b+=`<circle cx="${x}" cy="${y}" r="6" fill="#fff"/>`);
-  b+=`<path d="M194 52h16"/><path d="M205 47l5 5l-5 5"/>`;
-  const tl=[[222,14],[282,14],[222,66],[282,66]];tl.forEach(([x,y])=>b+=`<rect x="${x}" y="${y}" width="36" height="30"/>`);
-  b+=`<circle cx="240" cy="29" r="4" fill="${ink}"/><path d="M290 38l20-18"/>`;
-  for(let k=0;k<6;k++)b+=`<path d="M${228+k*5} ${90}l4 -16" stroke-width="1"/>`;
-  for(let r=0;r<3;r++)for(let c=0;c<3;c++)b+=`<rect x="${288+c*9}" y="${71+r*8}" width="5" height="5" fill="${ink}" stroke="none"/>`;
-  b+=tx(6,100,L[6],'start')+tx(152,92,L[7])+tx(240,58,L[8])+tx(300,58,L[9])+tx(240,110,L[10])+tx(300,110,L[11]);}
- if(i===3){const C=['#424836','#5f8051','#79997b','#7d8627','#b3691c','#665849','#718aaf','#485148'];
-  for(let k=0;k<32;k++){const a0=-Math.PI/2+k*Math.PI*2/32,a1=a0+Math.PI*2/32-0.03,cx=70,cy=60,rx=56,ry=26;
-   b+=`<path d="M${(cx+rx*Math.cos(a0)).toFixed(1)} ${(cy+ry*Math.sin(a0)).toFixed(1)}A${rx} ${ry} 0 0 1 ${(cx+rx*Math.cos(a1)).toFixed(1)} ${(cy+ry*Math.sin(a1)).toFixed(1)}" stroke="${C[k>>2]}" stroke-width="7" stroke-linecap="butt"/>`;}
-  b+=`<circle cx="70" cy="56" r="3" fill="${ink}" stroke="none"/><path d="M66 66q4-6 8 0" />`+tx(70,108,L[14]);
-  for(let k=0;k<32;k++)b+=`<rect x="${150+k*5.5}" y="52" width="5.5" height="18" fill="${C[k>>2]}" stroke="none"/>`;
-  b+=`<rect x="150" y="52" width="176" height="18" stroke="${ink}"/>`;[0,8,16,24].forEach(k=>b+=`<rect x="${150+k*5.5}" y="52" width="5.5" height="18" stroke="#fff" stroke-width="1.2"/>`);
-  b+=`<path d="M324 46c0-22-172-22-172 0" stroke="${md}"/><path d="M148 41l4 5l5-4" stroke="${md}"/>`+tx(238,24,L[12])+tx(238,90,L[13]);}
- return head+b+'</svg>';}
