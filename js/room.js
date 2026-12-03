@@ -5,7 +5,7 @@ function ringSVG(R){const cx=150,cy=150,r=96,seg=360/32,pt=(a,rr)=>[cx+rr*Math.c
  s+=`<circle cx="150" cy="140" r="7" fill="#8d8b84"/><path d="M137 168q13-22 26 0" fill="#8d8b84"/><text x="150" y="190" text-anchor="middle" font-size="13" fill="#8d8b84">${R.you}</text>`;
  return `<svg viewBox="0 0 300 300" role="img" aria-label="${R.ring}"><defs><marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8d8b84"/></marker></defs>${s}</svg>`;}
 function roomHTML(){const R=ROOM[lang],P=PANELS,p1=P[0],byN=n=>P.find(x=>x.n===n);
- const ph=ROOMPH.map(([n,f])=>{const p=byN(n);return p?`<a class="rp" href="panel.html?n=${n}"><img loading="lazy" src="assets/installation/${f}" alt="${name(p)}"><span><b>${pad(n)}</b> ${name(p)}</span></a>`:''}).join('');
+ const ph=ROOMPH.map(([n,f])=>{const p=byN(n);return p?`<button class="rp" data-n="${n}" data-f="${f.replace('.jpg','-lg.jpg')}"><img loading="lazy" src="assets/installation/${f}" alt="${name(p)}"><span><b>${pad(n)}</b> ${name(p)}</span></button>`:''}).join('');
  return `<h2>${R.h}</h2>
  <figure class="rwide"><img src="assets/installation/room-38.jpg" alt="${R.wide}"><figcaption>${R.wide}</figcaption></figure>
  <div class="rcols"><div><p class="rlead">${R.lead}</p><a class="more" href="${CYMA}" target="_blank" rel="noopener">${R.link} ↗</a></div>
@@ -22,3 +22,6 @@ function madeHTML(){const R=ROOM[lang],p1=PANELS[0];
   <div class="mrow"><div class="mleft"><p class="mh">${R.strip}</p><div class="mscroll"><div class="mstrip" style="background-image:url(${p1.strip})">${cells}</div><div class="mbr">${br}</div></div><p class="hint">${R.scroll}</p></div>
   <div class="mring"><p class="mh">${R.ring}</p>${ringSVG(R)}</div></div>
   <figcaption><a href="panel.html?n=1">${pad(1)} ${name(p1)}</a>. ${R.cap}</figcaption></figure>`;}
+
+function wireRoom(){document.querySelectorAll('.rp[data-n]').forEach(b=>b.onclick=()=>{const n=+b.dataset.n,p=PANELS.find(x=>x.n===n);
+ lightbox('assets/installation/'+b.dataset.f,`<span class="lbn">${pad(n)}</span>${name(p)}<a class="lbl" href="panel.html?n=${n}">${t('see_panel')} →</a>`);});}

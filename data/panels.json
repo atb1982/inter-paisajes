@@ -12,7 +12,8 @@
     "framing": "paisaje",
     "subject": "rocky slope with pines",
     "img": "assets/anchors/p04_0.jpg",
-    "subject_es": "ladera rocosa con pinos"
+    "subject_es": "ladera rocosa con pinos",
+    "lg": "assets/anchors-lg/p04_0.jpg"
    },
    {
     "id": "AND-0024",
@@ -20,7 +21,8 @@
     "framing": "micro",
     "subject": "scales on a leaf",
     "img": "assets/anchors/p04_1.jpg",
-    "subject_es": "escamas sobre una hoja"
+    "subject_es": "escamas sobre una hoja",
+    "lg": "assets/anchors-lg/p04_1.jpg"
    },
    {
     "id": "APP-0010",
@@ -28,7 +30,8 @@
     "framing": "macro",
     "subject": "red and green leaf with vein",
     "img": "assets/anchors/p04_2.jpg",
-    "subject_es": "hoja roja y verde con nervadura"
+    "subject_es": "hoja roja y verde con nervadura",
+    "lg": "assets/anchors-lg/p04_2.jpg"
    },
    {
     "id": "APP-0244",
@@ -36,7 +39,8 @@
     "framing": "paisaje",
     "subject": "Blue Ridge Mountains",
     "img": "assets/anchors/p04_3.jpg",
-    "subject_es": "montañas Blue Ridge"
+    "subject_es": "montañas Blue Ridge",
+    "lg": "assets/anchors-lg/p04_3.jpg"
    }
   ],
   "palette": [
@@ -69,7 +73,8 @@
     "framing": "planta",
     "subject": "lichen on trunk",
     "img": "assets/anchors/p05_0.jpg",
-    "subject_es": "liquen en un tronco"
+    "subject_es": "liquen en un tronco",
+    "lg": "assets/anchors-lg/p05_0.jpg"
    },
    {
     "id": "AND-0003",
@@ -77,7 +82,8 @@
     "framing": "micro",
     "subject": "star-shaped trichomes",
     "img": "assets/anchors/p05_1.jpg",
-    "subject_es": "tricomas estrellados"
+    "subject_es": "tricomas estrellados",
+    "lg": "assets/anchors-lg/p05_1.jpg"
    },
    {
     "id": "APP-0180",
@@ -85,7 +91,8 @@
     "framing": "macro",
     "subject": "turkey tail",
     "img": "assets/anchors/p05_2.jpg",
-    "subject_es": "cola de pavo"
+    "subject_es": "cola de pavo",
+    "lg": "assets/anchors-lg/p05_2.jpg"
    },
    {
     "id": "AND-0002",
@@ -93,7 +100,8 @@
     "framing": "micro",
     "subject": "droplet on hairy leaf",
     "img": "assets/anchors/p05_3.jpg",
-    "subject_es": "gota sobre una hoja vellosa"
+    "subject_es": "gota sobre una hoja vellosa",
+    "lg": "assets/anchors-lg/p05_3.jpg"
    }
   ],
   "palette": [
@@ -126,7 +134,8 @@
     "framing": "macro",
     "subject": "dried specimen on leaf",
     "img": "assets/anchors/p35_0.jpg",
-    "subject_es": "espécimen seco sobre una hoja"
+    "subject_es": "espécimen seco sobre una hoja",
+    "lg": "assets/anchors-lg/p35_0.jpg"
    },
    {
     "id": "APP-0268",
@@ -134,7 +143,8 @@
     "framing": "paisaje",
     "subject": "forest with leaf litter and shadows",
     "img": "assets/anchors/p35_1.jpg",
-    "subject_es": "bosque con hojarasca y sombras"
+    "subject_es": "bosque con hojarasca y sombras",
+    "lg": "assets/anchors-lg/p35_1.jpg"
    },
    {
     "id": "APP-0001",
@@ -142,7 +152,8 @@
     "framing": "macro",
     "subject": "wood splinters on soil",
     "img": "assets/anchors/p35_2.jpg",
-    "subject_es": "astillas de madera en el suelo"
+    "subject_es": "astillas de madera en el suelo",
+    "lg": "assets/anchors-lg/p35_2.jpg"
    },
    {
     "id": "APP-0193",
@@ -150,7 +161,8 @@
     "framing": "macro",
     "subject": "red maple leaf",
     "img": "assets/anchors/p35_3.jpg",
-    "subject_es": "hoja de arce rojo"
+    "subject_es": "hoja de arce rojo",
+    "lg": "assets/anchors-lg/p35_3.jpg"
    }
   ],
   "palette": [
@@ -183,7 +195,8 @@
     "framing": "macro",
     "subject": "crustose lichen",
     "img": "assets/anchors/p23_0.jpg",
-    "subject_es": "liquen costroso"
+    "subject_es": "liquen costroso",
+    "lg": "assets/anchors-lg/p23_0.jpg"
    },
    {
     "id": "AND-0019",
@@ -191,7 +204,8 @@
     "framing": "micro",
     "subject": "sporangia",
     "img": "assets/anchors/p23_1.jpg",
-    "subject_es": "esporangios"
+    "subject_es": "esporangios",
+    "lg": "assets/anchors-lg/p23_1.jpg"
    },
    {
     "id": "APP-0019",
@@ -199,7 +213,8 @@
     "framing": "macro",
     "subject": "green leaf with dots",
     "img": "assets/anchors/p23_2.jpg",
-    "subject_es": "hoja verde con puntos"
+    "subject_es": "hoja verde con puntos",
+    "lg": "assets/anchors-lg/p23_2.jpg"
    },
    {
     "id": "AND-0026",
@@ -207,7 +222,8 @@
     "framing": "micro",
     "subject": "lichen surface",
     "img": "assets/anchors/p23_3.jpg",
-    "subject_es": "superficie de liquen"
+    "subject_es": "superficie de liquen",
+    "lg": "assets/anchors-lg/p23_3.jpg"
    }
   ],
   "palette": [
@@ -239,7 +255,8 @@
     "framing": "paisaje",
     "subject": "river and sloping rock",
     "img": "assets/anchors/p26_0.jpg",
-    "subject_es": "río y roca inclinada"
+    "subject_es": "río y roca inclinada",
+    "lg": "assets/anchors-lg/p26_0.jpg"
    },
    {
     "id": "APP-0278",
@@ -247,7 +264,8 @@
     "framing": "paisaje",
     "subject": "rapids with rocks and branches",
     "img": "assets/anchors/p26_1.jpg",
-    "subject_es": "rápidos con rocas y ramas"
+    "subject_es": "rápidos con rocas y ramas",
+    "lg": "assets/anchors-lg/p26_1.jpg"
    },
    {
     "id": "AND-0112",
@@ -255,7 +273,8 @@
     "framing": "paisaje",
     "subject": "Andean lake (Cucunubá)",
     "img": "assets/anchors/p26_2.jpg",
-    "subject_es": "laguna andina (Cucunubá)"
+    "subject_es": "laguna andina (Cucunubá)",
+    "lg": "assets/anchors-lg/p26_2.jpg"
    },
    {
     "id": "AND-0115",
@@ -263,7 +282,8 @@
     "framing": "paisaje",
     "subject": "Tominé reservoir",
     "img": "assets/anchors/p26_3.jpg",
-    "subject_es": "embalse de Tominé"
+    "subject_es": "embalse de Tominé",
+    "lg": "assets/anchors-lg/p26_3.jpg"
    }
   ],
   "palette": [
@@ -304,7 +324,8 @@
     "framing": "micro",
     "subject": "wood grain (backlit)",
     "img": "assets/anchors/p03_1.jpg",
-    "subject_es": "veta de madera (a contraluz)"
+    "subject_es": "veta de madera (a contraluz)",
+    "lg": "assets/anchors-lg/p03_1.jpg"
    },
    {
     "id": "None",
@@ -320,7 +341,8 @@
     "framing": "micro",
     "subject": "stem with trichomes",
     "img": "assets/anchors/p03_3.jpg",
-    "subject_es": "tallo con tricomas"
+    "subject_es": "tallo con tricomas",
+    "lg": "assets/anchors-lg/p03_3.jpg"
    }
   ],
   "palette": [
@@ -352,7 +374,8 @@
     "framing": "planta",
     "subject": "red maple canopy",
     "img": "assets/anchors/p02_0.jpg",
-    "subject_es": "dosel de arce rojo"
+    "subject_es": "dosel de arce rojo",
+    "lg": "assets/anchors-lg/p02_0.jpg"
    },
    {
     "id": "None",
@@ -368,7 +391,8 @@
     "framing": "macro",
     "subject": "backlit oak leaves",
     "img": "assets/anchors/p02_2.jpg",
-    "subject_es": "hojas de roble a contraluz"
+    "subject_es": "hojas de roble a contraluz",
+    "lg": "assets/anchors-lg/p02_2.jpg"
    },
    {
     "id": "AND-0001",
@@ -376,7 +400,8 @@
     "framing": "micro",
     "subject": "leaf surface with veins",
     "img": "assets/anchors/p02_3.jpg",
-    "subject_es": "superficie de hoja con nervaduras"
+    "subject_es": "superficie de hoja con nervaduras",
+    "lg": "assets/anchors-lg/p02_3.jpg"
    }
   ],
   "palette": [
@@ -409,7 +434,8 @@
     "framing": "planta",
     "subject": "broken trunk against sky",
     "img": "assets/anchors/p09_0.jpg",
-    "subject_es": "tronco quebrado contra el cielo"
+    "subject_es": "tronco quebrado contra el cielo",
+    "lg": "assets/anchors-lg/p09_0.jpg"
    },
    {
     "id": "APP-0124",
@@ -417,7 +443,8 @@
     "framing": "planta",
     "subject": "hanging vine against sky",
     "img": "assets/anchors/p09_1.jpg",
-    "subject_es": "enredadera colgante contra el cielo"
+    "subject_es": "enredadera colgante contra el cielo",
+    "lg": "assets/anchors-lg/p09_1.jpg"
    },
    {
     "id": "APP-0119",
@@ -425,7 +452,8 @@
     "framing": "paisaje",
     "subject": "autumn hillside with conifers",
     "img": "assets/anchors/p09_2.jpg",
-    "subject_es": "ladera otoñal con coníferas"
+    "subject_es": "ladera otoñal con coníferas",
+    "lg": "assets/anchors-lg/p09_2.jpg"
    },
    {
     "id": "APP-0118",
@@ -433,7 +461,8 @@
     "framing": "planta",
     "subject": "bare branches",
     "img": "assets/anchors/p09_3.jpg",
-    "subject_es": "ramas desnudas"
+    "subject_es": "ramas desnudas",
+    "lg": "assets/anchors-lg/p09_3.jpg"
    }
   ],
   "palette": [
@@ -482,7 +511,8 @@
     "framing": "micro",
     "subject": "lichen under UV light",
     "img": "assets/anchors/p06_2.jpg",
-    "subject_es": "liquen bajo luz ultravioleta"
+    "subject_es": "liquen bajo luz ultravioleta",
+    "lg": "assets/anchors-lg/p06_2.jpg"
    },
    {
     "id": "APP-0161",
@@ -523,7 +553,8 @@
     "framing": "macro",
     "subject": "fallen russet sprigs",
     "img": "assets/anchors/p25_0.jpg",
-    "subject_es": "ramitas rojizas caídas"
+    "subject_es": "ramitas rojizas caídas",
+    "lg": "assets/anchors-lg/p25_0.jpg"
    },
    {
     "id": "APP-0283",
@@ -531,7 +562,8 @@
     "framing": "macro",
     "subject": "moss on bark",
     "img": "assets/anchors/p25_1.jpg",
-    "subject_es": "musgo sobre corteza"
+    "subject_es": "musgo sobre corteza",
+    "lg": "assets/anchors-lg/p25_1.jpg"
    },
    {
     "id": "APP-0286",
@@ -539,7 +571,8 @@
     "framing": "paisaje",
     "subject": "fern-covered branch over the river",
     "img": "assets/anchors/p25_2.jpg",
-    "subject_es": "rama cubierta de helechos sobre el río"
+    "subject_es": "rama cubierta de helechos sobre el río",
+    "lg": "assets/anchors-lg/p25_2.jpg"
    },
    {
     "id": "APP-0277",
@@ -547,7 +580,8 @@
     "framing": "planta",
     "subject": "water and mossy rock",
     "img": "assets/anchors/p25_3.jpg",
-    "subject_es": "agua y roca con musgo"
+    "subject_es": "agua y roca con musgo",
+    "lg": "assets/anchors-lg/p25_3.jpg"
    }
   ],
   "palette": [
@@ -579,7 +613,8 @@
     "framing": "macro",
     "subject": "red maple leaf",
     "img": "assets/anchors/p22_0.jpg",
-    "subject_es": "hoja de arce rojo"
+    "subject_es": "hoja de arce rojo",
+    "lg": "assets/anchors-lg/p22_0.jpg"
    },
    {
     "id": "APP-0178",
@@ -587,7 +622,8 @@
     "framing": "macro",
     "subject": "pine seedling",
     "img": "assets/anchors/p22_1.jpg",
-    "subject_es": "plántula de pino"
+    "subject_es": "plántula de pino",
+    "lg": "assets/anchors-lg/p22_1.jpg"
    },
    {
     "id": "AND-0020",
@@ -595,7 +631,8 @@
     "framing": "micro",
     "subject": "star-shaped trichomes",
     "img": "assets/anchors/p22_2.jpg",
-    "subject_es": "tricomas estrellados"
+    "subject_es": "tricomas estrellados",
+    "lg": "assets/anchors-lg/p22_2.jpg"
    },
    {
     "id": "APP-0039",
@@ -603,7 +640,8 @@
     "framing": "macro",
     "subject": "flower stamens",
     "img": "assets/anchors/p22_3.jpg",
-    "subject_es": "estambres de flor"
+    "subject_es": "estambres de flor",
+    "lg": "assets/anchors-lg/p22_3.jpg"
    }
   ],
   "palette": [
@@ -636,7 +674,8 @@
     "framing": "paisaje",
     "subject": "rocky slope with pines",
     "img": "assets/anchors/p27_0.jpg",
-    "subject_es": "ladera rocosa con pinos"
+    "subject_es": "ladera rocosa con pinos",
+    "lg": "assets/anchors-lg/p27_0.jpg"
    },
    {
     "id": "APP-0007",
@@ -644,7 +683,8 @@
     "framing": "macro",
     "subject": "succulent rosette",
     "img": "assets/anchors/p27_1.jpg",
-    "subject_es": "roseta suculenta"
+    "subject_es": "roseta suculenta",
+    "lg": "assets/anchors-lg/p27_1.jpg"
    },
    {
     "id": "AND-0152",
@@ -652,7 +692,8 @@
     "framing": "paisaje",
     "subject": "páramo with flowering frailejones (Guasca)",
     "img": "assets/anchors/p27_2.jpg",
-    "subject_es": "páramo con frailejones en flor (Guasca)"
+    "subject_es": "páramo con frailejones en flor (Guasca)",
+    "lg": "assets/anchors-lg/p27_2.jpg"
    },
    {
     "id": "AND-0004",
@@ -660,7 +701,8 @@
     "framing": "micro",
     "subject": "moss leaf",
     "img": "assets/anchors/p27_3.jpg",
-    "subject_es": "hoja de musgo"
+    "subject_es": "hoja de musgo",
+    "lg": "assets/anchors-lg/p27_3.jpg"
    }
   ],
   "palette": [
@@ -693,7 +735,8 @@
     "framing": "planta",
     "subject": "multicolor leaves and trunk",
     "img": "assets/anchors/p15_0.jpg",
-    "subject_es": "hojas multicolores y tronco"
+    "subject_es": "hojas multicolores y tronco",
+    "lg": "assets/anchors-lg/p15_0.jpg"
    },
    {
     "id": "AND-0134",
@@ -701,7 +744,8 @@
     "framing": "micro",
     "subject": "red-stained fibers (40x)",
     "img": "assets/anchors/p15_1.jpg",
-    "subject_es": "fibras teñidas de rojo (40x)"
+    "subject_es": "fibras teñidas de rojo (40x)",
+    "lg": "assets/anchors-lg/p15_1.jpg"
    },
    {
     "id": "APP-0201",
@@ -709,7 +753,8 @@
     "framing": "macro",
     "subject": "spotted red leaf",
     "img": "assets/anchors/p15_2.jpg",
-    "subject_es": "hoja roja moteada"
+    "subject_es": "hoja roja moteada",
+    "lg": "assets/anchors-lg/p15_2.jpg"
    },
    {
     "id": "AND-0010",
@@ -717,7 +762,8 @@
     "framing": "micro",
     "subject": "droplet on hairy leaf",
     "img": "assets/anchors/p15_3.jpg",
-    "subject_es": "gota sobre una hoja vellosa"
+    "subject_es": "gota sobre una hoja vellosa",
+    "lg": "assets/anchors-lg/p15_3.jpg"
    }
   ],
   "palette": [
@@ -750,7 +796,8 @@
     "framing": "macro",
     "subject": "red leaves on branch",
     "img": "assets/anchors/p17_0.jpg",
-    "subject_es": "hojas rojas en una rama"
+    "subject_es": "hojas rojas en una rama",
+    "lg": "assets/anchors-lg/p17_0.jpg"
    },
    {
     "id": "AND-0109",
@@ -758,7 +805,8 @@
     "framing": "paisaje",
     "subject": "branch over mist",
     "img": "assets/anchors/p17_1.jpg",
-    "subject_es": "rama sobre la niebla"
+    "subject_es": "rama sobre la niebla",
+    "lg": "assets/anchors-lg/p17_1.jpg"
    },
    {
     "id": "APP-0021",
@@ -766,7 +814,8 @@
     "framing": "macro",
     "subject": "bark with spider web",
     "img": "assets/anchors/p17_2.jpg",
-    "subject_es": "corteza con telaraña"
+    "subject_es": "corteza con telaraña",
+    "lg": "assets/anchors-lg/p17_2.jpg"
    },
    {
     "id": "AND-0014",
@@ -774,7 +823,8 @@
     "framing": "micro",
     "subject": "fern sori",
     "img": "assets/anchors/p17_3.jpg",
-    "subject_es": "soros de helecho"
+    "subject_es": "soros de helecho",
+    "lg": "assets/anchors-lg/p17_3.jpg"
    }
   ],
   "palette": [
@@ -807,7 +857,8 @@
     "framing": "micro",
     "subject": "foliose lichen",
     "img": "assets/anchors/p28_0.jpg",
-    "subject_es": "liquen foliáceo"
+    "subject_es": "liquen foliáceo",
+    "lg": "assets/anchors-lg/p28_0.jpg"
    },
    {
     "id": "APP-0017",
@@ -815,7 +866,8 @@
     "framing": "macro",
     "subject": "seed head with threads",
     "img": "assets/anchors/p28_1.jpg",
-    "subject_es": "cabezuela de semillas con hilos"
+    "subject_es": "cabezuela de semillas con hilos",
+    "lg": "assets/anchors-lg/p28_1.jpg"
    },
    {
     "id": "AND-0027",
@@ -823,7 +875,8 @@
     "framing": "micro",
     "subject": "fruticose lichen",
     "img": "assets/anchors/p28_2.jpg",
-    "subject_es": "liquen fruticoso"
+    "subject_es": "liquen fruticoso",
+    "lg": "assets/anchors-lg/p28_2.jpg"
    },
    {
     "id": "APP-0028",
@@ -831,7 +884,8 @@
     "framing": "macro",
     "subject": "dry fern sori",
     "img": "assets/anchors/p28_3.jpg",
-    "subject_es": "soros secos de helecho"
+    "subject_es": "soros secos de helecho",
+    "lg": "assets/anchors-lg/p28_3.jpg"
    }
   ],
   "palette": [
@@ -864,7 +918,8 @@
     "framing": "macro",
     "subject": "green leaf with pink vein",
     "img": "assets/anchors/p10_0.jpg",
-    "subject_es": "hoja verde con nervadura rosada"
+    "subject_es": "hoja verde con nervadura rosada",
+    "lg": "assets/anchors-lg/p10_0.jpg"
    },
    {
     "id": "AND-0113",
@@ -872,7 +927,8 @@
     "framing": "paisaje",
     "subject": "cloudy high plateau",
     "img": "assets/anchors/p10_1.jpg",
-    "subject_es": "altiplano nublado"
+    "subject_es": "altiplano nublado",
+    "lg": "assets/anchors-lg/p10_1.jpg"
    },
    {
     "id": "APP-0085",
@@ -880,7 +936,8 @@
     "framing": "macro",
     "subject": "hairy stem",
     "img": "assets/anchors/p10_2.jpg",
-    "subject_es": "tallo velloso"
+    "subject_es": "tallo velloso",
+    "lg": "assets/anchors-lg/p10_2.jpg"
    },
    {
     "id": "AND-0124",
@@ -888,7 +945,8 @@
     "framing": "micro",
     "subject": "pineapple fiber in profile (SEM)",
     "img": "assets/anchors/p10_3.jpg",
-    "subject_es": "fibra de piña de perfil (SEM)"
+    "subject_es": "fibra de piña de perfil (SEM)",
+    "lg": "assets/anchors-lg/p10_3.jpg"
    }
   ],
   "palette": [
@@ -921,7 +979,8 @@
     "framing": "micro",
     "subject": "wood tissue (fluorescence)",
     "img": "assets/anchors/p37_0.jpg",
-    "subject_es": "tejido de madera (fluorescencia)"
+    "subject_es": "tejido de madera (fluorescencia)",
+    "lg": "assets/anchors-lg/p37_0.jpg"
    },
    {
     "id": "APP-0103",
@@ -929,7 +988,8 @@
     "framing": "macro",
     "subject": "reticulate dry leaf",
     "img": "assets/anchors/p37_1.jpg",
-    "subject_es": "hoja seca reticulada"
+    "subject_es": "hoja seca reticulada",
+    "lg": "assets/anchors-lg/p37_1.jpg"
    },
    {
     "id": "AND-0016",
@@ -937,7 +997,8 @@
     "framing": "micro",
     "subject": "sori on frond",
     "img": "assets/anchors/p37_2.jpg",
-    "subject_es": "soros en una fronda"
+    "subject_es": "soros en una fronda",
+    "lg": "assets/anchors-lg/p37_2.jpg"
    },
    {
     "id": "APP-0177",
@@ -945,7 +1006,8 @@
     "framing": "planta",
     "subject": "trunk toward red canopy",
     "img": "assets/anchors/p37_3.jpg",
-    "subject_es": "tronco hacia un dosel rojo"
+    "subject_es": "tronco hacia un dosel rojo",
+    "lg": "assets/anchors-lg/p37_3.jpg"
    }
   ],
   "palette": [
@@ -978,7 +1040,8 @@
     "framing": "paisaje",
     "subject": "autumn hillside with conifers",
     "img": "assets/anchors/p07_0.jpg",
-    "subject_es": "ladera otoñal con coníferas"
+    "subject_es": "ladera otoñal con coníferas",
+    "lg": "assets/anchors-lg/p07_0.jpg"
    },
    {
     "id": "APP-0244",
@@ -986,7 +1049,8 @@
     "framing": "paisaje",
     "subject": "Blue Ridge Mountains",
     "img": "assets/anchors/p07_1.jpg",
-    "subject_es": "montañas Blue Ridge"
+    "subject_es": "montañas Blue Ridge",
+    "lg": "assets/anchors-lg/p07_1.jpg"
    },
    {
     "id": "AND-0026",
@@ -1002,7 +1066,8 @@
     "framing": "planta",
     "subject": "oak branches against sky",
     "img": "assets/anchors/p07_3.jpg",
-    "subject_es": "ramas de roble contra el cielo"
+    "subject_es": "ramas de roble contra el cielo",
+    "lg": "assets/anchors-lg/p07_3.jpg"
    }
   ],
   "palette": [
@@ -1035,7 +1100,8 @@
     "framing": "micro",
     "subject": "red leaf with crack network",
     "img": "assets/anchors/p12_0.jpg",
-    "subject_es": "hoja roja con red de grietas"
+    "subject_es": "hoja roja con red de grietas",
+    "lg": "assets/anchors-lg/p12_0.jpg"
    },
    {
     "id": "APP-0020",
@@ -1043,7 +1109,8 @@
     "framing": "macro",
     "subject": "spider web on leaf",
     "img": "assets/anchors/p12_1.jpg",
-    "subject_es": "telaraña sobre una hoja"
+    "subject_es": "telaraña sobre una hoja",
+    "lg": "assets/anchors-lg/p12_1.jpg"
    },
    {
     "id": "APP-0045",
@@ -1051,7 +1118,8 @@
     "framing": "macro",
     "subject": "hairy orange leaf",
     "img": "assets/anchors/p12_2.jpg",
-    "subject_es": "hoja naranja vellosa"
+    "subject_es": "hoja naranja vellosa",
+    "lg": "assets/anchors-lg/p12_2.jpg"
    },
    {
     "id": "AND-0131",
@@ -1059,7 +1127,8 @@
     "framing": "macro",
     "subject": "leaf with hole (backlit)",
     "img": "assets/anchors/p12_3.jpg",
-    "subject_es": "hoja con un agujero (a contraluz)"
+    "subject_es": "hoja con un agujero (a contraluz)",
+    "lg": "assets/anchors-lg/p12_3.jpg"
    }
   ],
   "palette": [
@@ -1092,7 +1161,8 @@
     "framing": "micro",
     "subject": "droplet on hairy leaf",
     "img": "assets/anchors/p29_0.jpg",
-    "subject_es": "gota sobre una hoja vellosa"
+    "subject_es": "gota sobre una hoja vellosa",
+    "lg": "assets/anchors-lg/p29_0.jpg"
    },
    {
     "id": "APP-0157",
@@ -1100,7 +1170,8 @@
     "framing": "planta",
     "subject": "dark leaf against sky",
     "img": "assets/anchors/p29_1.jpg",
-    "subject_es": "hoja oscura contra el cielo"
+    "subject_es": "hoja oscura contra el cielo",
+    "lg": "assets/anchors-lg/p29_1.jpg"
    },
    {
     "id": "AND-0121",
@@ -1108,7 +1179,8 @@
     "framing": "micro",
     "subject": "silk cocoon (SEM)",
     "img": "assets/anchors/p29_2.jpg",
-    "subject_es": "capullo de seda (SEM)"
+    "subject_es": "capullo de seda (SEM)",
+    "lg": "assets/anchors-lg/p29_2.jpg"
    },
    {
     "id": "APP-0148",
@@ -1116,7 +1188,8 @@
     "framing": "macro",
     "subject": "fungi in trunk",
     "img": "assets/anchors/p29_3.jpg",
-    "subject_es": "hongos en un tronco"
+    "subject_es": "hongos en un tronco",
+    "lg": "assets/anchors-lg/p29_3.jpg"
    }
   ],
   "palette": [
@@ -1149,7 +1222,8 @@
     "framing": "micro",
     "subject": "algarrobo wood with markers",
     "img": "assets/anchors/p18_0.jpg",
-    "subject_es": "madera de algarrobo con marcadores"
+    "subject_es": "madera de algarrobo con marcadores",
+    "lg": "assets/anchors-lg/p18_0.jpg"
    },
    {
     "id": "AND-0108",
@@ -1165,7 +1239,8 @@
     "framing": "macro",
     "subject": "orange leaf",
     "img": "assets/anchors/p18_2.jpg",
-    "subject_es": "hoja naranja"
+    "subject_es": "hoja naranja",
+    "lg": "assets/anchors-lg/p18_2.jpg"
    },
    {
     "id": "APP-0221",
@@ -1173,7 +1248,8 @@
     "framing": "paisaje",
     "subject": "understory with trunk",
     "img": "assets/anchors/p18_3.jpg",
-    "subject_es": "sotobosque con tronco"
+    "subject_es": "sotobosque con tronco",
+    "lg": "assets/anchors-lg/p18_3.jpg"
    }
   ],
   "palette": [
@@ -1206,7 +1282,8 @@
     "framing": "planta",
     "subject": "cloud forest (Chicaque)",
     "img": "assets/anchors/p34_0.jpg",
-    "subject_es": "bosque de niebla (Chicaque)"
+    "subject_es": "bosque de niebla (Chicaque)",
+    "lg": "assets/anchors-lg/p34_0.jpg"
    },
    {
     "id": "APP-0152",
@@ -1214,7 +1291,8 @@
     "framing": "planta",
     "subject": "oak leaves against sky",
     "img": "assets/anchors/p34_1.jpg",
-    "subject_es": "hojas de roble contra el cielo"
+    "subject_es": "hojas de roble contra el cielo",
+    "lg": "assets/anchors-lg/p34_1.jpg"
    },
    {
     "id": "APP-0125",
@@ -1222,7 +1300,8 @@
     "framing": "planta",
     "subject": "conifer and golden tree",
     "img": "assets/anchors/p34_2.jpg",
-    "subject_es": "conífera y árbol dorado"
+    "subject_es": "conífera y árbol dorado",
+    "lg": "assets/anchors-lg/p34_2.jpg"
    },
    {
     "id": "APP-0272",
@@ -1230,7 +1309,8 @@
     "framing": "planta",
     "subject": "backlit leaf litter",
     "img": "assets/anchors/p34_3.jpg",
-    "subject_es": "hojarasca a contraluz"
+    "subject_es": "hojarasca a contraluz",
+    "lg": "assets/anchors-lg/p34_3.jpg"
    }
   ],
   "palette": [
@@ -1263,7 +1343,8 @@
     "framing": "paisaje",
     "subject": "Andean lake (Cucunubá)",
     "img": "assets/anchors/p33_0.jpg",
-    "subject_es": "laguna andina (Cucunubá)"
+    "subject_es": "laguna andina (Cucunubá)",
+    "lg": "assets/anchors-lg/p33_0.jpg"
    },
    {
     "id": "APP-0180",
@@ -1271,7 +1352,8 @@
     "framing": "macro",
     "subject": "turkey tail",
     "img": "assets/anchors/p33_1.jpg",
-    "subject_es": "cola de pavo"
+    "subject_es": "cola de pavo",
+    "lg": "assets/anchors-lg/p33_1.jpg"
    },
    {
     "id": "AND-0114",
@@ -1279,7 +1361,8 @@
     "framing": "paisaje",
     "subject": "páramo in rain (Guasca)",
     "img": "assets/anchors/p33_2.jpg",
-    "subject_es": "páramo bajo la lluvia (Guasca)"
+    "subject_es": "páramo bajo la lluvia (Guasca)",
+    "lg": "assets/anchors-lg/p33_2.jpg"
    },
    {
     "id": "APP-0078",
@@ -1287,7 +1370,8 @@
     "framing": "macro",
     "subject": "red leaf edge",
     "img": "assets/anchors/p33_3.jpg",
-    "subject_es": "borde de una hoja roja"
+    "subject_es": "borde de una hoja roja",
+    "lg": "assets/anchors-lg/p33_3.jpg"
    }
   ],
   "palette": [
@@ -1320,7 +1404,8 @@
     "framing": "macro",
     "subject": "rolled dry leaf",
     "img": "assets/anchors/p20_0.jpg",
-    "subject_es": "hoja seca enrollada"
+    "subject_es": "hoja seca enrollada",
+    "lg": "assets/anchors-lg/p20_0.jpg"
    },
    {
     "id": "AND-0135",
@@ -1328,7 +1413,8 @@
     "framing": "macro",
     "subject": "wood grain (backlit)",
     "img": "assets/anchors/p20_1.jpg",
-    "subject_es": "veta de madera (a contraluz)"
+    "subject_es": "veta de madera (a contraluz)",
+    "lg": "assets/anchors-lg/p20_1.jpg"
    },
    {
     "id": "APP-0033",
@@ -1336,7 +1422,8 @@
     "framing": "macro",
     "subject": "hairy green surface",
     "img": "assets/anchors/p20_2.jpg",
-    "subject_es": "superficie verde vellosa"
+    "subject_es": "superficie verde vellosa",
+    "lg": "assets/anchors-lg/p20_2.jpg"
    },
    {
     "id": "APP-0035",
@@ -1344,7 +1431,8 @@
     "framing": "macro",
     "subject": "wood grain",
     "img": "assets/anchors/p20_3.jpg",
-    "subject_es": "veta de madera"
+    "subject_es": "veta de madera",
+    "lg": "assets/anchors-lg/p20_3.jpg"
    }
   ],
   "palette": [
@@ -1376,7 +1464,8 @@
     "framing": "planta",
     "subject": "backlit magnolia leaves",
     "img": "assets/anchors/p32_0.jpg",
-    "subject_es": "hojas de magnolia a contraluz"
+    "subject_es": "hojas de magnolia a contraluz",
+    "lg": "assets/anchors-lg/p32_0.jpg"
    },
    {
     "id": "APP-0288",
@@ -1384,7 +1473,8 @@
     "framing": "paisaje",
     "subject": "pine trunks in a row",
     "img": "assets/anchors/p32_1.jpg",
-    "subject_es": "troncos de pino en fila"
+    "subject_es": "troncos de pino en fila",
+    "lg": "assets/anchors-lg/p32_1.jpg"
    },
    {
     "id": "AND-0056",
@@ -1392,7 +1482,8 @@
     "framing": "micro",
     "subject": "moss shoot (fluorescence)",
     "img": "assets/anchors/p32_2.jpg",
-    "subject_es": "brote de musgo (fluorescencia)"
+    "subject_es": "brote de musgo (fluorescencia)",
+    "lg": "assets/anchors-lg/p32_2.jpg"
    },
    {
     "id": "APP-0021",
@@ -1400,7 +1491,8 @@
     "framing": "macro",
     "subject": "bark with spider web",
     "img": "assets/anchors/p32_3.jpg",
-    "subject_es": "corteza con telaraña"
+    "subject_es": "corteza con telaraña",
+    "lg": "assets/anchors-lg/p32_3.jpg"
    }
   ],
   "palette": [
@@ -1441,7 +1533,8 @@
     "framing": "macro",
     "subject": "red leaf with spots",
     "img": "assets/anchors/p38_1.jpg",
-    "subject_es": "hoja roja con manchas"
+    "subject_es": "hoja roja con manchas",
+    "lg": "assets/anchors-lg/p38_1.jpg"
    },
    {
     "id": "APP-0025",
@@ -1449,7 +1542,8 @@
     "framing": "macro",
     "subject": "scorched leaf edge",
     "img": "assets/anchors/p38_2.jpg",
-    "subject_es": "borde de hoja chamuscado"
+    "subject_es": "borde de hoja chamuscado",
+    "lg": "assets/anchors-lg/p38_2.jpg"
    },
    {
     "id": "APP-0260",
@@ -1457,7 +1551,8 @@
     "framing": "micro",
     "subject": "lichen apothecia",
     "img": "assets/anchors/p38_3.jpg",
-    "subject_es": "apotecios de liquen"
+    "subject_es": "apotecios de liquen",
+    "lg": "assets/anchors-lg/p38_3.jpg"
    }
   ],
   "palette": [
@@ -1490,7 +1585,8 @@
     "framing": "paisaje",
     "subject": "páramo with flowering frailejones (Guasca)",
     "img": "assets/anchors/p30_0.jpg",
-    "subject_es": "páramo con frailejones en flor (Guasca)"
+    "subject_es": "páramo con frailejones en flor (Guasca)",
+    "lg": "assets/anchors-lg/p30_0.jpg"
    },
    {
     "id": "APP-0254",
@@ -1498,7 +1594,8 @@
     "framing": "macro",
     "subject": "sweetgum seed ball",
     "img": "assets/anchors/p30_1.jpg",
-    "subject_es": "fruto de liquidámbar"
+    "subject_es": "fruto de liquidámbar",
+    "lg": "assets/anchors-lg/p30_1.jpg"
    },
    {
     "id": "AND-0153",
@@ -1506,7 +1603,8 @@
     "framing": "micro",
     "subject": "frailejón hairs",
     "img": "assets/anchors/p30_2.jpg",
-    "subject_es": "vellos de frailejón"
+    "subject_es": "vellos de frailejón",
+    "lg": "assets/anchors-lg/p30_2.jpg"
    },
    {
     "id": "APP-0282",
@@ -1514,7 +1612,8 @@
     "framing": "macro",
     "subject": "pink sweetgum leaf",
     "img": "assets/anchors/p30_3.jpg",
-    "subject_es": "hoja rosada de liquidámbar"
+    "subject_es": "hoja rosada de liquidámbar",
+    "lg": "assets/anchors-lg/p30_3.jpg"
    }
   ],
   "palette": [
@@ -1546,7 +1645,8 @@
     "framing": "macro",
     "subject": "dry and green cypress foliage",
     "img": "assets/anchors/p16_0.jpg",
-    "subject_es": "follaje de ciprés seco y verde"
+    "subject_es": "follaje de ciprés seco y verde",
+    "lg": "assets/anchors-lg/p16_0.jpg"
    },
    {
     "id": "APP-0190",
@@ -1554,7 +1654,8 @@
     "framing": "planta",
     "subject": "lichen on trunk",
     "img": "assets/anchors/p16_1.jpg",
-    "subject_es": "liquen en un tronco"
+    "subject_es": "liquen en un tronco",
+    "lg": "assets/anchors-lg/p16_1.jpg"
    },
    {
     "id": "APP-0088",
@@ -1562,7 +1663,8 @@
     "framing": "macro",
     "subject": "vein with hooks",
     "img": "assets/anchors/p16_2.jpg",
-    "subject_es": "nervadura con ganchos"
+    "subject_es": "nervadura con ganchos",
+    "lg": "assets/anchors-lg/p16_2.jpg"
    },
    {
     "id": "AND-0012",
@@ -1570,7 +1672,8 @@
     "framing": "micro",
     "subject": "fern frond",
     "img": "assets/anchors/p16_3.jpg",
-    "subject_es": "fronda de helecho"
+    "subject_es": "fronda de helecho",
+    "lg": "assets/anchors-lg/p16_3.jpg"
    }
   ],
   "palette": [
@@ -1603,7 +1706,8 @@
     "framing": "paisaje",
     "subject": "branch over mist",
     "img": "assets/anchors/p14_0.jpg",
-    "subject_es": "rama sobre la niebla"
+    "subject_es": "rama sobre la niebla",
+    "lg": "assets/anchors-lg/p14_0.jpg"
    },
    {
     "id": "APP-0118",
@@ -1611,7 +1715,8 @@
     "framing": "planta",
     "subject": "bare branches",
     "img": "assets/anchors/p14_1.jpg",
-    "subject_es": "ramas desnudas"
+    "subject_es": "ramas desnudas",
+    "lg": "assets/anchors-lg/p14_1.jpg"
    },
    {
     "id": "AND-0027",
@@ -1619,7 +1724,8 @@
     "framing": "micro",
     "subject": "fruticose lichen",
     "img": "assets/anchors/p14_2.jpg",
-    "subject_es": "liquen fruticoso"
+    "subject_es": "liquen fruticoso",
+    "lg": "assets/anchors-lg/p14_2.jpg"
    },
    {
     "id": "APP-0066",
@@ -1627,7 +1733,8 @@
     "framing": "macro",
     "subject": "cypress foliage",
     "img": "assets/anchors/p14_3.jpg",
-    "subject_es": "follaje de ciprés"
+    "subject_es": "follaje de ciprés",
+    "lg": "assets/anchors-lg/p14_3.jpg"
    }
   ],
   "palette": [
@@ -1660,7 +1767,8 @@
     "framing": "planta",
     "subject": "red maple canopy",
     "img": "assets/anchors/p08_0.jpg",
-    "subject_es": "dosel de arce rojo"
+    "subject_es": "dosel de arce rojo",
+    "lg": "assets/anchors-lg/p08_0.jpg"
    },
    {
     "id": "APP-0145",
@@ -1668,7 +1776,8 @@
     "framing": "macro",
     "subject": "backlit oak leaves",
     "img": "assets/anchors/p08_1.jpg",
-    "subject_es": "hojas de roble a contraluz"
+    "subject_es": "hojas de roble a contraluz",
+    "lg": "assets/anchors-lg/p08_1.jpg"
    },
    {
     "id": "APP-0177",
@@ -1676,7 +1785,8 @@
     "framing": "planta",
     "subject": "trunk toward red canopy",
     "img": "assets/anchors/p08_2.jpg",
-    "subject_es": "tronco hacia un dosel rojo"
+    "subject_es": "tronco hacia un dosel rojo",
+    "lg": "assets/anchors-lg/p08_2.jpg"
    },
    {
     "id": "APP-0080",
@@ -1684,7 +1794,8 @@
     "framing": "macro",
     "subject": "orange leaf with vein network",
     "img": "assets/anchors/p08_3.jpg",
-    "subject_es": "hoja naranja con red de nervaduras"
+    "subject_es": "hoja naranja con red de nervaduras",
+    "lg": "assets/anchors-lg/p08_3.jpg"
    }
   ],
   "palette": [
@@ -1717,7 +1828,8 @@
     "framing": "paisaje",
     "subject": "rocky slope with pines",
     "img": "assets/anchors/p01_0.jpg",
-    "subject_es": "ladera rocosa con pinos"
+    "subject_es": "ladera rocosa con pinos",
+    "lg": "assets/anchors-lg/p01_0.jpg"
    },
    {
     "id": "AND-0112",
@@ -1725,7 +1837,8 @@
     "framing": "paisaje",
     "subject": "Andean lake (Cucunubá)",
     "img": "assets/anchors/p01_1.jpg",
-    "subject_es": "laguna andina (Cucunubá)"
+    "subject_es": "laguna andina (Cucunubá)",
+    "lg": "assets/anchors-lg/p01_1.jpg"
    },
    {
     "id": "APP-0244",
@@ -1733,7 +1846,8 @@
     "framing": "paisaje",
     "subject": "Blue Ridge Mountains",
     "img": "assets/anchors/p01_2.jpg",
-    "subject_es": "montañas Blue Ridge"
+    "subject_es": "montañas Blue Ridge",
+    "lg": "assets/anchors-lg/p01_2.jpg"
    },
    {
     "id": "AND-0106",
@@ -1741,7 +1855,8 @@
     "framing": "paisaje",
     "subject": "Andean valley",
     "img": "assets/anchors/p01_3.jpg",
-    "subject_es": "valle andino"
+    "subject_es": "valle andino",
+    "lg": "assets/anchors-lg/p01_3.jpg"
    }
   ],
   "palette": [
@@ -1774,7 +1889,8 @@
     "framing": "macro",
     "subject": "fungi in trunk",
     "img": "assets/anchors/p21_0.jpg",
-    "subject_es": "hongos en un tronco"
+    "subject_es": "hongos en un tronco",
+    "lg": "assets/anchors-lg/p21_0.jpg"
    },
    {
     "id": "AND-0139",
@@ -1782,7 +1898,8 @@
     "framing": "macro",
     "subject": "woody capsule",
     "img": "assets/anchors/p21_1.jpg",
-    "subject_es": "cápsula leñosa"
+    "subject_es": "cápsula leñosa",
+    "lg": "assets/anchors-lg/p21_1.jpg"
    },
    {
     "id": "AND-0010",
@@ -1790,7 +1907,8 @@
     "framing": "micro",
     "subject": "droplet on hairy leaf",
     "img": "assets/anchors/p21_2.jpg",
-    "subject_es": "gota sobre una hoja vellosa"
+    "subject_es": "gota sobre una hoja vellosa",
+    "lg": "assets/anchors-lg/p21_2.jpg"
    },
    {
     "id": "APP-0212",
@@ -1798,7 +1916,8 @@
     "framing": "macro",
     "subject": "oak galls",
     "img": "assets/anchors/p21_3.jpg",
-    "subject_es": "agallas de roble"
+    "subject_es": "agallas de roble",
+    "lg": "assets/anchors-lg/p21_3.jpg"
    }
   ],
   "palette": [
@@ -1831,7 +1950,8 @@
     "framing": "micro",
     "subject": "stem with trichomes",
     "img": "assets/anchors/p19_0.jpg",
-    "subject_es": "tallo con tricomas"
+    "subject_es": "tallo con tricomas",
+    "lg": "assets/anchors-lg/p19_0.jpg"
    },
    {
     "id": "APP-0069",
@@ -1839,7 +1959,8 @@
     "framing": "macro",
     "subject": "red and green leaf with stalk",
     "img": "assets/anchors/p19_1.jpg",
-    "subject_es": "hoja roja y verde con pecíolo"
+    "subject_es": "hoja roja y verde con pecíolo",
+    "lg": "assets/anchors-lg/p19_1.jpg"
    },
    {
     "id": "AND-0001",
@@ -1847,7 +1968,8 @@
     "framing": "micro",
     "subject": "leaf surface with veins",
     "img": "assets/anchors/p19_2.jpg",
-    "subject_es": "superficie de hoja con nervaduras"
+    "subject_es": "superficie de hoja con nervaduras",
+    "lg": "assets/anchors-lg/p19_2.jpg"
    },
    {
     "id": "APP-0103",
@@ -1855,7 +1977,8 @@
     "framing": "macro",
     "subject": "reticulate dry leaf",
     "img": "assets/anchors/p19_3.jpg",
-    "subject_es": "hoja seca reticulada"
+    "subject_es": "hoja seca reticulada",
+    "lg": "assets/anchors-lg/p19_3.jpg"
    }
   ],
   "palette": [
@@ -1887,7 +2010,8 @@
     "framing": "macro",
     "subject": "holly with red berries",
     "img": "assets/anchors/p24_0.jpg",
-    "subject_es": "acebo con frutos rojos"
+    "subject_es": "acebo con frutos rojos",
+    "lg": "assets/anchors-lg/p24_0.jpg"
    },
    {
     "id": "AND-0152",
@@ -1895,7 +2019,8 @@
     "framing": "paisaje",
     "subject": "páramo with flowering frailejones (Guasca)",
     "img": "assets/anchors/p24_1.jpg",
-    "subject_es": "páramo con frailejones en flor (Guasca)"
+    "subject_es": "páramo con frailejones en flor (Guasca)",
+    "lg": "assets/anchors-lg/p24_1.jpg"
    },
    {
     "id": "APP-0253",
@@ -1903,7 +2028,8 @@
     "framing": "macro",
     "subject": "pine cone with lichen on a twig",
     "img": "assets/anchors/p24_2.jpg",
-    "subject_es": "piña de pino con liquen en una ramita"
+    "subject_es": "piña de pino con liquen en una ramita",
+    "lg": "assets/anchors-lg/p24_2.jpg"
    },
    {
     "id": "AND-0154",
@@ -1911,7 +2037,8 @@
     "framing": "micro",
     "subject": "frailejón hairs and scales",
     "img": "assets/anchors/p24_3.jpg",
-    "subject_es": "vellos y escamas de frailejón"
+    "subject_es": "vellos y escamas de frailejón",
+    "lg": "assets/anchors-lg/p24_3.jpg"
    }
   ],
   "palette": [
@@ -1944,7 +2071,8 @@
     "framing": "planta",
     "subject": "oak with orange leaves",
     "img": "assets/anchors/p31_0.jpg",
-    "subject_es": "roble con hojas naranjas"
+    "subject_es": "roble con hojas naranjas",
+    "lg": "assets/anchors-lg/p31_0.jpg"
    },
    {
     "id": "AND-0138",
@@ -1952,7 +2080,8 @@
     "framing": "micro",
     "subject": "algarrobo wood",
     "img": "assets/anchors/p31_1.jpg",
-    "subject_es": "madera de algarrobo"
+    "subject_es": "madera de algarrobo",
+    "lg": "assets/anchors-lg/p31_1.jpg"
    },
    {
     "id": "APP-0289",
@@ -1960,7 +2089,8 @@
     "framing": "macro",
     "subject": "fallen russet sprigs",
     "img": "assets/anchors/p31_2.jpg",
-    "subject_es": "ramitas rojizas caídas"
+    "subject_es": "ramitas rojizas caídas",
+    "lg": "assets/anchors-lg/p31_2.jpg"
    },
    {
     "id": "AND-0018",
@@ -1968,7 +2098,8 @@
     "framing": "micro",
     "subject": "sporangia",
     "img": "assets/anchors/p31_3.jpg",
-    "subject_es": "esporangios"
+    "subject_es": "esporangios",
+    "lg": "assets/anchors-lg/p31_3.jpg"
    }
   ],
   "palette": [
@@ -2001,7 +2132,8 @@
     "framing": "micro",
     "subject": "lichen under UV light",
     "img": "assets/anchors/p13_0.jpg",
-    "subject_es": "liquen bajo luz ultravioleta"
+    "subject_es": "liquen bajo luz ultravioleta",
+    "lg": "assets/anchors-lg/p13_0.jpg"
    },
    {
     "id": "AND-0020",
@@ -2009,7 +2141,8 @@
     "framing": "micro",
     "subject": "star-shaped trichomes",
     "img": "assets/anchors/p13_1.jpg",
-    "subject_es": "tricomas estrellados"
+    "subject_es": "tricomas estrellados",
+    "lg": "assets/anchors-lg/p13_1.jpg"
    },
    {
     "id": "APP-0240",
@@ -2017,7 +2150,8 @@
     "framing": "paisaje",
     "subject": "road under trees",
     "img": "assets/anchors/p13_2.jpg",
-    "subject_es": "camino bajo los árboles"
+    "subject_es": "camino bajo los árboles",
+    "lg": "assets/anchors-lg/p13_2.jpg"
    },
    {
     "id": "APP-0024",
@@ -2025,7 +2159,8 @@
     "framing": "macro",
     "subject": "scorched leaf",
     "img": "assets/anchors/p13_3.jpg",
-    "subject_es": "hoja chamuscada"
+    "subject_es": "hoja chamuscada",
+    "lg": "assets/anchors-lg/p13_3.jpg"
    }
   ],
   "palette": [
@@ -2058,7 +2193,8 @@
     "framing": "planta",
     "subject": "bare branches",
     "img": "assets/anchors/p11_0.jpg",
-    "subject_es": "ramas desnudas"
+    "subject_es": "ramas desnudas",
+    "lg": "assets/anchors-lg/p11_0.jpg"
    },
    {
     "id": "AND-0144",
@@ -2066,7 +2202,8 @@
     "framing": "micro",
     "subject": "wood fibers (green fluorescence)",
     "img": "assets/anchors/p11_1.jpg",
-    "subject_es": "fibras de madera (fluorescencia verde)"
+    "subject_es": "fibras de madera (fluorescencia verde)",
+    "lg": "assets/anchors-lg/p11_1.jpg"
    },
    {
     "id": "APP-0202",
@@ -2074,7 +2211,8 @@
     "framing": "macro",
     "subject": "spotted red leaf",
     "img": "assets/anchors/p11_2.jpg",
-    "subject_es": "hoja roja moteada"
+    "subject_es": "hoja roja moteada",
+    "lg": "assets/anchors-lg/p11_2.jpg"
    },
    {
     "id": "AND-0098",
@@ -2082,7 +2220,8 @@
     "framing": "micro",
     "subject": "coiled rings in soil (SEM)",
     "img": "assets/anchors/p11_3.jpg",
-    "subject_es": "anillos enrollados en el suelo (SEM)"
+    "subject_es": "anillos enrollados en el suelo (SEM)",
+    "lg": "assets/anchors-lg/p11_3.jpg"
    }
   ],
   "palette": [
@@ -2114,7 +2253,8 @@
     "framing": "micro",
     "subject": "large sori",
     "img": "assets/anchors/p36_0.jpg",
-    "subject_es": "soros grandes"
+    "subject_es": "soros grandes",
+    "lg": "assets/anchors-lg/p36_0.jpg"
    },
    {
     "id": "APP-0064",
@@ -2122,7 +2262,8 @@
     "framing": "macro",
     "subject": "decaying bark",
     "img": "assets/anchors/p36_1.jpg",
-    "subject_es": "corteza en descomposición"
+    "subject_es": "corteza en descomposición",
+    "lg": "assets/anchors-lg/p36_1.jpg"
    },
    {
     "id": "AND-0113",
@@ -2130,7 +2271,8 @@
     "framing": "paisaje",
     "subject": "cloudy high plateau",
     "img": "assets/anchors/p36_2.jpg",
-    "subject_es": "altiplano nublado"
+    "subject_es": "altiplano nublado",
+    "lg": "assets/anchors-lg/p36_2.jpg"
    },
    {
     "id": "APP-0022",
@@ -2138,7 +2280,8 @@
     "framing": "macro",
     "subject": "spider web with insect",
     "img": "assets/anchors/p36_3.jpg",
-    "subject_es": "telaraña con insecto"
+    "subject_es": "telaraña con insecto",
+    "lg": "assets/anchors-lg/p36_3.jpg"
    }
   ],
   "palette": [
