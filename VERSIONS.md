@@ -2,7 +2,7 @@
 
 Each published change to the site gets a version number. The current number appears in the footer of every page ("Version N" / "Versión N").
 
-To return to an earlier version, ask Claude to restore it by number. Version 25, the last version before the new structure (Exhibition page, shorter home page), is also kept in the branch `backup-v25`.
+To return to an earlier version, ask Claude to restore it by number. Before each new version, the previous one is saved in a branch named `backup-vN` (for example, `backup-v29`).
 
 | Version | Commit | Date | Change |
 | --- | --- | --- | --- |
@@ -34,4 +34,5 @@ To return to an earlier version, ask Claude to restore it by number. Version 25,
 | 26 | 8709040 | 2026-12-02 | New structure: Exhibition page with the room and the 38 panels; shorter home page with three doors; Concept moved to concept.html; "How a panel is made" moved to Process; step 7 removed |
 | 27 | d3352ca | 2026-12-02 | Home button reads "Explore the exhibition"; panel pages show the whole panel at a glance, and open a full-size looping viewer on click |
 | 28 | afd281b | 2026-12-02 | Round 4: Technology and AI on Process; footer with contact, short link, reuse note and citation link; How to cite on Authors; link previews; ?lang=es links; grid view of the panels |
-| 29 | (this commit) | 2026-12-02 | Authors: email and LinkedIn for Andrés Téllez and Sandra Suárez-Quintero |
+| 29 | 8cae3aa | 2026-12-02 | Authors: email and LinkedIn for Andrés Téllez and Sandra Suárez-Quintero |
+| 30 | (this commit) | 2026-12-02 | Images licensed under Creative Commons Attribution 4.0 (CC BY 4.0), in the footer and on Authors |
